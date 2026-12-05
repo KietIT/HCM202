@@ -15,14 +15,16 @@
     <a class="brand" href="#home"><img src="assets/mark.svg" alt="" width="39" height="39"><span>HCM202<small>Sổ tay ôn tập</small></span></a>
     <nav aria-label="Điều hướng chính"><a href="#home">Tổng quan</a><a href="#games">Mini game</a><a href="#exam">Luyện đề</a><a href="#chapters">Giáo trình</a></nav>
     <a class="history-link" href="#history">Lịch sử</a>
+    <button id="note-toggle" type="button" aria-controls="notebook" aria-expanded="true">Ẩn ghi chú</button>
   </div></header>
   <div class="study-layout">
     <main id="main" tabindex="-1"><p>Đang mở sổ tay…</p></main>
-    <aside class="notebook" aria-labelledby="notebook-label">
+    <aside id="notebook" class="notebook" aria-labelledby="notebook-label">
       <div class="notebook-heading">
         <h2 id="notebook-label">Ghi chú</h2>
         <button id="note-expand" type="button" aria-expanded="false" aria-controls="note-fields">Mở rộng</button>
         <button id="note-new" type="button" aria-label="Tạo ghi chú mới">+ Mới</button>
+        <button id="note-hide" type="button" aria-label="Ẩn khung ghi chú" aria-controls="notebook" title="Ẩn khung ghi chú">×</button>
       </div>
       <div id="note-fields">
         <label for="note-picker">Sổ ghi chú</label>

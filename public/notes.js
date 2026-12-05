@@ -4,6 +4,8 @@ const title = document.querySelector('#note-title');
 const body = document.querySelector('#note-body');
 const status = document.querySelector('#note-status');
 const expand = document.querySelector('#note-expand');
+const toggle = document.querySelector('#note-toggle');
+const visibilityKey = 'hcm202-notes-v1:hidden';
 const prefix = 'hcm202-notes-v1:page:';
 const selectedKey = 'hcm202-notes-v1:selected';
 const notes = new Map();
@@ -78,6 +80,21 @@ function setExpanded(open) {
   expand.textContent = open ? 'Thu gọn' : 'Mở rộng';
 }
 
+function showNotebook(visible) {
+  notebook.hidden = !visible;
+  toggle.setAttribute('aria-expanded', String(visible));
+  toggle.textContent = visible ? 'Ẩn ghi chú' : 'Hiện ghi chú';
+}
+
+function toggleNotebook() {
+  showNotebook(notebook.hidden);
+  try {
+    localStorage.setItem(visibilityKey, String(notebook.hidden));
+  } catch { /* Visibility still applies to this tab. */ }
+  if (notebook.hidden) toggle.focus({ preventScroll: true });
+  else body.focus({ preventScroll: true });
+}
+
 try {
   for (const key of Object.keys(localStorage)) {
     if (!key.startsWith(prefix)) continue;
@@ -86,6 +103,7 @@ try {
     if (note) notes.set(id, note);
   }
   currentId = localStorage.getItem(selectedKey);
+  showNotebook(localStorage.getItem(visibilityKey) !== 'true');
 } catch { storageError(); }
 if (!notes.size) notes.set('first', { title: '', body: '', created: 0 });
 showNote(notes.has(currentId) ? currentId : notes.keys().next().value);
@@ -94,6 +112,8 @@ title.addEventListener('input', () => saveField('title', title.value));
 body.addEventListener('input', () => saveField('body', body.value));
 picker.addEventListener('change', () => selectNote(picker.value));
 expand.addEventListener('click', () => setExpanded(!notebook.classList.contains('expanded')));
+toggle.addEventListener('click', toggleNotebook);
+document.querySelector('#note-hide').addEventListener('click', toggleNotebook);
 document.querySelector('#note-new').addEventListener('click', () => {
   const id = crypto.randomUUID();
   notes.set(id, { title: '', body: '', created: Date.now() });
