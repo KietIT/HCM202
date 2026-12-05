@@ -31,7 +31,7 @@ export function newSession(source, mode, questions, count) {
 
 const prefix = 'hcm202-v2:';
 export const sessionKey = (source, mode, retry=false) => mode==='exam' ? 'exam' : (retry?'review-':'practice-')+source;
-export const state = { sessions: {}, seen: new Set(), history: [], last: '', saved: true };
+export const state = { sessions: {}, seen: new Set(), mistakes: new Set(), history: [], last: '', saved: true };
 
 function write(key, value) {
   try {
@@ -55,6 +55,21 @@ export function markStudied(id) {
   write('seen:'+id,1);
 }
 
+export function recordMistake(question, response) {
+  if (response == null || isCorrect(question,response) || state.mistakes.has(question.id)) return;
+  state.mistakes.add(question.id);
+  write('mistake:'+question.id,1);
+}
+
+export function collectMistakes(session, questionMap, finished) {
+  for (const [id,response] of Object.entries(session.responses)) {
+    const question=questionMap.get(id);
+    if (question && (finished || (session.mode==='practice' && session.checked[id]))) {
+      recordMistake(question,response);
+    }
+  }
+}
+
 export function archiveSession(key, session) {
   delete state.sessions[key];
   write('session:'+key,null);
@@ -75,6 +90,7 @@ export function readState(usable, questionMap) {
     for (const key of Object.keys(localStorage).filter(k=>k.startsWith(prefix))) {
       const suffix=key.slice(prefix.length);
       if (suffix.startsWith('seen:')) { state.seen.add(suffix.slice(5)); continue; }
+      if (suffix.startsWith('mistake:')) { state.mistakes.add(suffix.slice(8)); continue; }
       const value=JSON.parse(localStorage.getItem(key));
       if (suffix==='last') state.last=value;
       if (suffix.startsWith('session:') && validate(value)) state.sessions[suffix.slice(8)]=value;
@@ -108,6 +124,10 @@ export function readState(usable, questionMap) {
     }
     if (state.saved) localStorage.removeItem('hcm202-study-v1');
   } catch { state.saved=false; }
+  finally {
+    for (const s of state.history) collectMistakes(s,questionMap,true);
+    for (const s of Object.values(state.sessions)) collectMistakes(s,questionMap,false);
+  }
 }
 
 export function syncChange(event, usable) {
@@ -120,6 +140,8 @@ export function syncChange(event, usable) {
     else delete state.sessions[slot];
   } else if (key.startsWith('seen:')) {
     if (value) state.seen.add(key.slice(5));
+  } else if (key.startsWith('mistake:')) {
+    if (value) state.mistakes.add(key.slice(8));
   } else if (key.startsWith('result:')) {
     state.history=state.history.filter(s=>s.id!==key.slice(7));
     if (usable(value)) state.history.push(value);

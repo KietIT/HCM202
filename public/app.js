@@ -1,4 +1,4 @@
-import { allGames, officialId, quizletUrl, newSession, isCorrect, readState, state, sessionKey, rememberSession, archiveSession, markStudied, syncChange } from './engine.js';
+import { allGames, officialId, quizletUrl, newSession, isCorrect, readState, state, sessionKey, rememberSession, archiveSession, markStudied, recordMistake, collectMistakes, syncChange } from './engine.js';
 import { back, chapters, esc, heading, icon } from './ui.js';
 
 const main = document.querySelector('main');
@@ -8,13 +8,13 @@ const currentKey = () => route().split('/')[1] || state.last;
 const label = source => catalog.get(source)?.title || 'Bộ câu hỏi';
 const countAnswered = session => session.ids.filter(id => Object.hasOwn(session.responses, id)).length;
 const score = session => session.ids.filter(id => isCorrect(questions.get(id), session.responses[id])).length;
-const modeLabel = session => session.mode === 'exam' ? 'Luyện đề' : 'Ôn tập';
+const modeLabel = session => session.mistakeReview ? 'Ôn câu sai' : session.mode === 'exam' ? 'Luyện đề' : 'Ôn tập';
 const number = n => String(n).padStart(2, '0');
 const action = (id, text, type='primary') => '<button type="button" class="'+type+'" data-action="'+id+'">'+esc(text)+'</button>';
 function resume(keys) {
   return keys.filter(k=>state.sessions[k]).map(k=>{
     const s=state.sessions[k];
-    return '<div class="resume"><span>'+esc(label(s.source))+' · Câu '+(s.index+1)+'/'+s.ids.length+'</span><a class="text-link" href="#study/'+esc(k)+'">Tiếp tục</a></div>';
+    return '<div class="resume"><span>'+esc(label(s.source))+' · '+modeLabel(s)+' · Câu '+(s.index+1)+'/'+s.ids.length+'</span><a class="text-link" href="#study/'+esc(k)+'">Tiếp tục</a></div>';
   }).join('');
 }
 const progressText = set => set.questions.filter(q=>state.seen.has(q.id)).length+'/'+set.questions.length+' câu đã ôn';
@@ -40,16 +40,34 @@ function practiceButton(set) {
   const s=state.sessions[sessionKey(set.id,'practice')];
   return '<button class="primary" data-practice="'+set.id+'">'+(s?'Tiếp tục · Câu '+(s.index+1):'Bắt đầu ôn tập')+'</button>';
 }
+function mistakeReview(set) {
+  const count=set.questions.filter(q=>state.mistakes.has(q.id)).length;
+  const active=state.sessions['mistakes-'+set.id];
+  const control=count ? '<button class="secondary" data-mistakes="'+set.id+'">'+(active?'Tiếp tục ôn câu sai':'Ôn lại '+count+' câu sai')+'</button>' : '';
+  return '<div class="part mistake-review"><span><strong>Câu từng trả lời sai</strong><small>'+
+    (count?count+' câu tích lũy qua các lượt học':'Chưa có câu trả lời sai trong bộ này.')+'</small></span>'+control+'</div>';
+}
+function startMistakeReview(source) {
+  const items=catalog.get(source).questions.filter(q=>state.mistakes.has(q.id));
+  if (!items.length) return;
+  const key='mistakes-'+source;
+  const session=state.sessions[key] || newSession(source,'practice',items);
+  // Append newly missed questions without changing the learner's current position.
+  session.ids=[...new Set([...session.ids,...items.map(q=>q.id)])];
+  session.mistakeReview=true;
+  rememberSession(key,session);
+  location.hash='study/'+key;
+}
 function setPage(set) {
   return back('games','Mini game')+heading(set.title,set.subtitle)+
-    '<div class="panel"><h2>'+progressText(set)+'</h2><div class="actions">'+practiceButton(set)+'<a class="secondary button" href="#exam/'+set.id+'">Tạo đề từ bộ này</a></div></div>';
+    '<div class="panel"><h2>'+progressText(set)+'</h2><div class="actions">'+practiceButton(set)+'<a class="secondary button" href="#exam/'+set.id+'">Tạo đề từ bộ này</a></div>'+mistakeReview(set)+'</div>';
 }
 function officialPage(openChapter) {
   return back()+heading('Ôn Quizlet theo chương',progressText(official)+'. Chọn một phần để học hoặc lấy đề ngẫu nhiên từ cả 6 chương.')+
     '<div class="actions"><a class="button" href="#exam/'+officialId+'">Luyện đề từ toàn bộ 685 câu</a><a class="text-link" href="'+quizletUrl+'" target="_blank" rel="noopener noreferrer">Mở Quizlet ↗</a></div>'+
     resume([sessionKey(officialId,'practice')])+
-    '<section class="panel">'+chapterSets.map(({roman,title,parts,questions:items})=>'<details '+(openChapter===roman?'open':'')+'><summary>Chương '+roman+' · '+esc(title)+'<small class="chapter-count">'+progressText({questions:items})+'</small></summary>'+
-    '<div class="part-list">'+parts.map((part,i)=>'<div class="part"><span><strong>Phần '+(i+1)+'</strong><small>'+progressText(part)+'</small></span>'+practiceButton(part)+'</div>').join('')+'</div></details>').join('')+'</section>';
+    '<section class="panel">'+chapterSets.map(ch=>'<details '+(openChapter===ch.chapter?'open':'')+'><summary>'+esc(ch.title)+'<small class="chapter-count">'+progressText(ch)+'</small></summary>'+mistakeReview(ch)+
+    '<div class="part-list">'+ch.parts.map((part,i)=>'<div class="part"><span><strong>Phần '+(i+1)+'</strong><small>'+progressText(part)+'</small></span>'+practiceButton(part)+'</div>').join('')+'</div></details>').join('')+'</section>';
 }
 function examPage(source) {
   const available = [official,catalog.get(allGames),...games];
@@ -79,6 +97,7 @@ function finish(auto=false, key=currentKey()) {
   const remaining = s.ids.length-countAnswered(s);
   if (!auto && !confirm(remaining ? 'Còn '+remaining+' câu chưa trả lời. Kết thúc lượt này?' : 'Kết thúc lượt học và xem kết quả?')) return;
   const result = {...s, ended:Date.now(), expired:auto};
+  collectMistakes(result,questions,true);
   archiveSession(key,result);
   if(!auto || (route().split('/')[0]==='study' && currentKey()===key)) location.hash='result/'+result.id;
   else render();
@@ -89,7 +108,7 @@ function questionPage() {
   const q=questions.get(s.ids[s.index]), value=s.responses[q.id], checked=!!s.checked[q.id], practice=s.mode==='practice';
   const title=label(s.source);
   const set=catalog.get(s.source);
-  const parent=set.chapter ? back('official/'+set.chapter,'Bộ đề Quizlet') : s.source===officialId ? back('official','Bộ đề Quizlet') : back('games','Mini game');
+  const parent=set.chapter ? back('official/'+set.chapter,'Bộ đề Quizlet') : s.source===officialId ? back('official','Bộ đề Quizlet') : s.source===allGames ? back('games','Mini game') : back('set/'+s.source,'Mini game');
   const options=q.options ? '<div class="choices" role="group" aria-label="Các phương án">'+q.options.map((o,i)=>{
     const selected=Array.isArray(value) ? value.includes(i) : value===i;
     const correct=Array.isArray(q.answer) ? q.answer.includes(i) : q.answer===i;
@@ -152,6 +171,7 @@ function render() {
 main.addEventListener('click',e=>{
   const b=e.target.closest('button'); if(!b || b.disabled) return;
   if(b.dataset.practice) return start(b.dataset.practice,'practice');
+  if(b.dataset.mistakes) return startMistakeReview(b.dataset.mistakes);
   if(b.dataset.retry) {
     const s=state.history.find(h=>h.id===b.dataset.retry);
     return start(s.source,'practice',null,s.ids.filter(id=>!isCorrect(questions.get(id),s.responses[id])));
@@ -172,6 +192,7 @@ main.addEventListener('click',e=>{
     if(s.mode==='practice' && (!Array.isArray(answer) || s.responses[id]?.length===answer.length)) {
       s.checked[id]=true;
       markStudied(id);
+      recordMistake(questions.get(id),s.responses[id]);
     }
   }
   else switch(b.dataset.action){
@@ -194,7 +215,7 @@ main.addEventListener('change',e=>{
   if(e.target.matches('.response')) {
     const key=currentKey(),s=state.sessions[key],id=s.ids[s.index];
     if(s.mode==='practice' && Object.hasOwn(s.responses,id)) {
-      s.checked[id]=true;markStudied(id);rememberSession(key,s);render();
+      s.checked[id]=true;markStudied(id);recordMistake(questions.get(id),s.responses[id]);rememberSession(key,s);render();
     }
     return;
   }
@@ -224,10 +245,10 @@ try {
       title:'Chương '+roman+' · Phần '+(i+1),
       questions:items.slice(Math.floor(i*items.length/count),Math.floor((i+1)*items.length/count))
     }));
-    return {roman,title,questions:items,parts};
+    return {id:'quizlet-ch'+(index+1),chapter:roman,title:'Chương '+roman+' · '+title,questions:items,parts};
   });
   const combined={id:allGames,title:'Tất cả mini game',questions:games.flatMap(s=>s.questions)};
-  catalog=new Map([combined,...games,official,...chapterSets.flatMap(c=>c.parts)].map(s=>[s.id,s]));
+  catalog=new Map([combined,...games,official,...chapterSets,...chapterSets.flatMap(c=>c.parts)].map(s=>[s.id,s]));
   questions=new Map([...combined.questions,...cards].map(q=>[q.id,q]));
   const usable=s=>s && catalog.has(s.source) && Array.isArray(s.ids) && s.ids.length && s.ids.every(id=>questions.has(id));
   readState(usable,questions);
