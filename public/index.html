@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=resizes-content">
   <meta name="theme-color" content="#762331">
   <meta name="description" content="Ôn tập Tư tưởng Hồ Chí Minh theo từng mini game, tự luyện đề và xem lại đáp án môn HCM202.">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -16,7 +16,25 @@
     <nav aria-label="Điều hướng chính"><a href="#home">Tổng quan</a><a href="#games">Mini game</a><a href="#exam">Luyện đề</a><a href="#chapters">Giáo trình</a></nav>
     <a class="history-link" href="#history">Lịch sử</a>
   </div></header>
-  <main id="main" tabindex="-1"><p>Đang mở sổ tay…</p></main>
+  <div class="study-layout">
+    <main id="main" tabindex="-1"><p>Đang mở sổ tay…</p></main>
+    <aside class="notebook" aria-labelledby="notebook-label">
+      <div class="notebook-heading">
+        <h2 id="notebook-label">Ghi chú</h2>
+        <button id="note-expand" type="button" aria-expanded="false" aria-controls="note-fields">Mở rộng</button>
+        <button id="note-new" type="button" aria-label="Tạo ghi chú mới">+ Mới</button>
+      </div>
+      <div id="note-fields">
+        <label for="note-picker">Sổ ghi chú</label>
+        <select id="note-picker"></select>
+        <label for="note-title">Tiêu đề <span>(không bắt buộc)</span></label>
+        <input id="note-title" placeholder="Đặt tên ghi chú" autocomplete="off">
+      </div>
+      <textarea id="note-body" aria-label="Nội dung ghi chú" placeholder="Ghi nhanh mốc thời gian, từ khóa hoặc ý cần nhớ…" rows="8"></textarea>
+      <small id="note-status" role="status">Tự lưu trên trình duyệt này</small>
+    </aside>
+  </div>
   <footer><span>HCM202</span> Tư tưởng Hồ Chí Minh</footer>
   <script type="module" src="app.js"></script>
+  <script type="module" src="notes.js"></script>
 </body></html>

@@ -1,0 +1,117 @@
+const notebook = document.querySelector('.notebook');
+const picker = document.querySelector('#note-picker');
+const title = document.querySelector('#note-title');
+const body = document.querySelector('#note-body');
+const status = document.querySelector('#note-status');
+const expand = document.querySelector('#note-expand');
+const prefix = 'hcm202-notes-v1:page:';
+const selectedKey = 'hcm202-notes-v1:selected';
+const notes = new Map();
+const pendingFields = new Map();
+let currentId;
+
+function report(message) {
+  if (status.textContent !== message) status.textContent = message;
+}
+
+function storageError() {
+  report('Chưa lưu được trên trình duyệt. Hãy sao chép ghi chú trước khi đóng trang.');
+}
+
+function readNote(id) {
+  const note = JSON.parse(localStorage.getItem(prefix + id));
+  return note && typeof note.title === 'string' && typeof note.body === 'string' ? note : null;
+}
+
+function noteLabel(note) {
+  return note.title.trim() || note.body.trim().split('\n')[0].slice(0, 60) || 'Ghi chú chưa có tiêu đề';
+}
+
+function refreshPicker() {
+  picker.replaceChildren();
+  const entries = [...notes.entries()].sort((a, b) => b[1].created - a[1].created);
+  for (const [id, note] of entries) picker.add(new Option(noteLabel(note), id));
+  picker.value = currentId;
+}
+
+function showNote(id) {
+  const note = notes.get(id);
+  currentId = id;
+  if (title.value !== note.title) title.value = note.title;
+  if (body.value !== note.body) body.value = note.body;
+  refreshPicker();
+}
+
+function selectNote(id) {
+  showNote(id);
+  try {
+    localStorage.setItem(selectedKey, id);
+    if (pendingFields.has(id)) storageError();
+    else report('Tự lưu trên trình duyệt này');
+  } catch { storageError(); }
+}
+
+function saveField(field, value) {
+  const note = notes.get(currentId);
+  note[field] = value;
+  const pending = pendingFields.get(currentId) || new Set();
+  pending.add(field);
+  pendingFields.set(currentId, pending);
+  try {
+    // Merge the other field so a title edit in another tab survives this keystroke.
+    const latest = readNote(currentId);
+    if (latest) {
+      const other = field === 'title' ? 'body' : 'title';
+      if (!pending.has(other)) note[other] = latest[other];
+    }
+    localStorage.setItem(prefix + currentId, JSON.stringify(note));
+    pendingFields.delete(currentId);
+    report('Đã lưu trên trình duyệt này');
+  } catch { storageError(); }
+  const option = picker.selectedOptions[0];
+  if (option) option.textContent = noteLabel(note);
+}
+
+function setExpanded(open) {
+  notebook.classList.toggle('expanded', open);
+  expand.setAttribute('aria-expanded', String(open));
+  expand.textContent = open ? 'Thu gọn' : 'Mở rộng';
+}
+
+try {
+  for (const key of Object.keys(localStorage)) {
+    if (!key.startsWith(prefix)) continue;
+    const id = key.slice(prefix.length);
+    const note = readNote(id);
+    if (note) notes.set(id, note);
+  }
+  currentId = localStorage.getItem(selectedKey);
+} catch { storageError(); }
+if (!notes.size) notes.set('first', { title: '', body: '', created: 0 });
+showNote(notes.has(currentId) ? currentId : notes.keys().next().value);
+
+title.addEventListener('input', () => saveField('title', title.value));
+body.addEventListener('input', () => saveField('body', body.value));
+picker.addEventListener('change', () => selectNote(picker.value));
+expand.addEventListener('click', () => setExpanded(!notebook.classList.contains('expanded')));
+document.querySelector('#note-new').addEventListener('click', () => {
+  const id = crypto.randomUUID();
+  notes.set(id, { title: '', body: '', created: Date.now() });
+  selectNote(id);
+  saveField('body', '');
+  setExpanded(true);
+  title.focus();
+});
+
+window.addEventListener('storage', event => {
+  if (!event.key?.startsWith(prefix)) return;
+  const id = event.key.slice(prefix.length);
+  try {
+    const note = readNote(id);
+    if (!note) return;
+    for (const field of pendingFields.get(id) || []) note[field] = notes.get(id)[field];
+    notes.set(id, note);
+    if (id === currentId) showNote(id);
+    else refreshPicker();
+  } catch { storageError(); }
+});

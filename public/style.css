@@ -25,3 +25,49 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.15;text-wrap
 .mistake-review{margin-top:16px;flex-wrap:wrap;background:var(--paper)}
 .source-note{white-space:pre-line}
 .source-note strong{font-weight:750;color:var(--wine)}
+
+.study-layout {
+  width:min(1460px,calc(100% - 64px)); margin:0 auto; display:grid;
+  grid-template-columns:minmax(0,1fr) clamp(260px,23vw,340px); gap:24px; align-items:start;
+}
+.study-layout main {width:100%;min-width:0;margin:0}
+.notebook {
+  position:sticky;top:16px;margin-top:32px;padding:18px;display:flex;flex-direction:column;gap:12px;
+  height:clamp(320px,calc(100dvh - 144px),720px);max-height:calc(100dvh - 32px);overflow:auto;
+  border:1px solid var(--line);border-top:3px solid var(--wine);border-radius:10px;background:#fffefa;
+}
+.notebook-heading {display:flex;align-items:center;gap:8px}
+.notebook-heading h2 {margin-right:auto;color:var(--wine);font-size:25px}
+.notebook-heading button {font:600 14px var(--sans);padding:7px 12px;border-radius:6px;border:1px solid var(--line);background:white;color:var(--wine)}
+#note-new {background:var(--wine);border-color:var(--wine);color:white}
+#note-expand {display:none}
+#note-fields {display:grid;gap:5px}
+#note-fields label {font-size:13px;font-weight:600}
+#note-fields label span,#note-status {color:var(--muted);font-weight:400}
+#note-fields label:not(:first-child) {margin-top:6px}
+#note-fields input,#note-fields select,#note-body {
+  width:100%;min-width:0;border:1px solid #b7b0a7;border-radius:6px;padding:9px;background:white;color:var(--ink);font:inherit;
+}
+#note-body {flex:1;min-height:64px;resize:none;line-height:1.6;background:#fffcf4}
+#note-body:focus-visible {outline:3px solid #28769a;outline-offset:2px}
+#note-status {font-size:12px}
+@media(max-width:850px) {
+  .study-layout {display:block;width:calc(100% - 32px)}
+  body {padding-bottom:calc(160px + env(safe-area-inset-bottom))}
+  body:has(.notebook.expanded) {padding-bottom:calc(min(50dvh,390px) + env(safe-area-inset-bottom))}
+  .notebook {
+    position:fixed;inset:auto 0 0;z-index:5;margin:0;height:auto;max-height:50dvh;
+    padding:8px 16px calc(8px + env(safe-area-inset-bottom));border-radius:10px 10px 0 0;gap:5px;
+    box-shadow:0 -3px 14px #39212815;
+  }
+  .notebook-heading h2 {font-size:19px}
+  .notebook-heading button {padding:6px 10px}
+  #note-expand {display:block}
+  .notebook:not(.expanded) #note-fields {display:none}
+  .notebook:not(.expanded) #note-body {flex:none;height:50px;min-height:40px;padding:5px 8px}
+  .notebook.expanded {height:min(50dvh,390px)}
+  .notebook.expanded #note-fields {grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:8px}
+  #note-fields label:not(:first-child) {margin-top:0}
+  #note-fields label span {display:none}
+  #note-fields select,#note-fields input {padding:5px}
+}
