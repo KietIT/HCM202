@@ -23,3 +23,5 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.15;text-wrap
 .part{padding:12px 14px;border:1px solid var(--line);border-radius:8px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .part button.primary{font-size:13px;padding:8px 12px}
 .mistake-review{margin-top:16px;flex-wrap:wrap;background:var(--paper)}
+.source-note{white-space:pre-line}
+.source-note strong{font-weight:750;color:var(--wine)}

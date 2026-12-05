@@ -26,6 +26,48 @@ def clean_card(card):
     return card
 
 
+# Alternate options checked against the answer text on these five unformatted cards.
+# Match the wording so a later edit or reordering cannot silently select an old letter.
+REVIEWED_ALTERNATIVES = {
+    1826492241690634: "Câu Tiễn",
+    1826492241690711: "Một Đảng mà giấu giếm khuyết điểm của mình là một đảng hỏng",
+    1826492241690770: "Chẳng khác gì nhau",
+    1826492241690852: "Đảm bảo thống nhất giữ nguyên tắc tính đảng và tính khoa học",
+    1826492241691072: "Đoàn kết trên cơ sở thống nhất mục tiêu, và lợi ích có lý, có tình",
+}
+
+
+def annotate_explanation(card, media, card_id):
+    note = clean_text(card.get("explanation", ""))
+    if not note:
+        return
+    ranges = []
+    for item in media:
+        for paragraph in (item.get("richText") or {}).get("content", []):
+            for span in paragraph.get("content", []):
+                if not any(mark["type"] == "b" for mark in span.get("marks", [])):
+                    continue
+                value = clean_text(span.get("text", ""))
+                if not value:
+                    continue
+                if note.count(value) != 1:
+                    raise ValueError(f"Không định vị được đoạn in đậm trên thẻ {card_id}: {value}")
+                start = note.index(value)
+                ranges.append((start, start + len(value)))
+    if not ranges:
+        # These answers are explicitly introduced by an arrow in the definition.
+        ranges = [m.span(1) for m in re.finditer(r"(?:=>|->)[ \t]*([^\n)]+?)(?=[ \t]*(?:\)|\n|$))", note)]
+    if not ranges and card_id in REVIEWED_ALTERNATIVES:
+        option = re.escape(REVIEWED_ALTERNATIVES[card_id])
+        matches = list(re.finditer(rf"^[A-F][.)][ \t]+{option}(?=\)?$)", note, re.M | re.I))
+        if len(matches) != 1:
+            raise ValueError(f"Cần đối chiếu lại phương án biến thể trên thẻ {card_id}.")
+        ranges = [matches[0].span()]
+        card["reviewedAlternative"] = True
+    if ranges:
+        card["explanationBold"] = sorted(ranges)
+
+
 def source_cards(text):
     script = re.search(r'<script\b[^>]*\bid="__NEXT_DATA__"[^>]*>(.*?)</script>', text, re.S)
     if not script:
@@ -42,6 +84,7 @@ def source_cards(text):
         def side_text(label):
             return "\n".join(m["plainText"] for m in sides[label] if m["type"] == 1)
         card = question(side_text("word"), side_text("definition"))
+        annotate_explanation(card, sides["definition"], row["id"])
         images = [m["url"] for m in sides["definition"] if m["type"] == 2]
         if images:
             if any(urlsplit(url).scheme != "https" or urlsplit(url).hostname != "o.quizlet.com" for url in images):
@@ -119,7 +162,8 @@ def main():
     parser.add_argument("export", type=Path)
     args = parser.parse_args()
     text = args.export.read_text(encoding="utf-8-sig")
-    cards = list(source_cards(text) if text.lstrip().startswith("<") else export_cards(text))
+    html_source = text.lstrip().startswith("<")
+    cards = list(source_cards(text) if html_source else export_cards(text))
     if len(cards) != 685:
         raise ValueError(f"Đọc được {len(cards)} / 685 thẻ. Dữ liệu website vẫn được giữ nguyên.")
     output = Path(__file__).resolve().parents[1] / "public" / "official.json"
@@ -132,6 +176,10 @@ def main():
         if not previous or previous.get("chapter") not in range(1, 7):
             raise ValueError(f"Cần phân chương cho thẻ {card['id']} trước khi cập nhật bộ đề.")
         card["chapter"] = previous["chapter"]
+        if not html_source and previous.get("explanation") == card.get("explanation"):
+            for field in ("explanationBold", "reviewedAlternative"):
+                if field in previous:
+                    card[field] = previous[field]
     temporary = output.with_suffix(".tmp")
     temporary.write_text(json.dumps(cards, ensure_ascii=False, indent=2), encoding="utf-8")
     temporary.replace(output)
