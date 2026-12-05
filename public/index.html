@@ -28,7 +28,10 @@
       </div>
       <div id="note-fields">
         <label for="note-picker">Sổ ghi chú</label>
-        <select id="note-picker"></select>
+        <div class="note-selector">
+          <select id="note-picker"></select>
+          <button id="note-delete" type="button" aria-label="Xóa ghi chú đang chọn">Xóa</button>
+        </div>
         <label for="note-title">Tiêu đề <span>(không bắt buộc)</span></label>
         <input id="note-title" placeholder="Đặt tên ghi chú" autocomplete="off">
       </div>

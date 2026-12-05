@@ -50,6 +50,9 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.15;text-wrap
 #note-new {background:var(--wine);border-color:var(--wine);color:white}
 #note-expand {display:none}
 #note-fields {display:grid;gap:5px}
+.note-selector {display:flex;align-items:stretch;gap:6px;min-width:0}
+#note-delete {flex:none;padding:4px 10px;border:1px solid var(--line);border-radius:6px;color:var(--wine);background:#fffefa;font:600 14px var(--sans)}
+#note-delete:hover {background:#f7e8eb}
 #note-fields label {font-size:13px;font-weight:600}
 #note-fields label span,#note-status {color:var(--muted);font-weight:400}
 #note-fields label:not(:first-child) {margin-top:6px}

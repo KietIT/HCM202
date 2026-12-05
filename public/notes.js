@@ -9,6 +9,7 @@ const visibilityKey = 'hcm202-notes-v1:hidden';
 const prefix = 'hcm202-notes-v1:page:';
 const selectedKey = 'hcm202-notes-v1:selected';
 const notes = new Map();
+const storedIds = new Set();
 const pendingFields = new Map();
 let currentId;
 
@@ -53,6 +54,19 @@ function selectNote(id) {
   } catch { storageError(); }
 }
 
+function removeNote(id) {
+  if (!notes.delete(id)) return;
+  pendingFields.delete(id);
+  storedIds.delete(id);
+  if (currentId !== id) {
+    refreshPicker();
+    return;
+  }
+  if (!notes.size) notes.set('first', { title: '', body: '', created: 0 });
+  const next = [...notes.entries()].sort((a, b) => b[1].created - a[1].created)[0];
+  selectNote(next[0]);
+}
+
 function saveField(field, value) {
   const note = notes.get(currentId);
   note[field] = value;
@@ -62,11 +76,17 @@ function saveField(field, value) {
   try {
     // Merge the other field so a title edit in another tab survives this keystroke.
     const latest = readNote(currentId);
+    if (!latest && storedIds.has(currentId)) {
+      removeNote(currentId);
+      report('Ghi chú vừa được xóa ở tab khác.');
+      return;
+    }
     if (latest) {
       const other = field === 'title' ? 'body' : 'title';
       if (!pending.has(other)) note[other] = latest[other];
     }
     localStorage.setItem(prefix + currentId, JSON.stringify(note));
+    storedIds.add(currentId);
     pendingFields.delete(currentId);
     report('Đã lưu trên trình duyệt này');
   } catch { storageError(); }
@@ -100,7 +120,10 @@ try {
     if (!key.startsWith(prefix)) continue;
     const id = key.slice(prefix.length);
     const note = readNote(id);
-    if (note) notes.set(id, note);
+    if (note) {
+      notes.set(id, note);
+      storedIds.add(id);
+    }
   }
   currentId = localStorage.getItem(selectedKey);
   showNotebook(localStorage.getItem(visibilityKey) !== 'true');
@@ -111,6 +134,18 @@ showNote(notes.has(currentId) ? currentId : notes.keys().next().value);
 title.addEventListener('input', () => saveField('title', title.value));
 body.addEventListener('input', () => saveField('body', body.value));
 picker.addEventListener('change', () => selectNote(picker.value));
+document.querySelector('#note-delete').addEventListener('click', () => {
+  const id = currentId;
+  if (!window.confirm('Xóa ghi chú “' + noteLabel(notes.get(id)) + '”?')) return;
+  try {
+    localStorage.removeItem(prefix + id);
+  } catch {
+    report('Chưa xóa được ghi chú. Hãy thử lại.');
+    return;
+  }
+  removeNote(id);
+  report('Đã xóa ghi chú.');
+});
 expand.addEventListener('click', () => setExpanded(!notebook.classList.contains('expanded')));
 toggle.addEventListener('click', toggleNotebook);
 document.querySelector('#note-hide').addEventListener('click', toggleNotebook);
@@ -128,7 +163,11 @@ window.addEventListener('storage', event => {
   const id = event.key.slice(prefix.length);
   try {
     const note = readNote(id);
-    if (!note) return;
+    if (!note) {
+      removeNote(id);
+      return;
+    }
+    storedIds.add(id);
     for (const field of pendingFields.get(id) || []) note[field] = notes.get(id)[field];
     notes.set(id, note);
     if (id === currentId) showNote(id);
