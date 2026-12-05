@@ -1,6 +1,6 @@
 # Sổ tay ôn tập HCM202
 
-Website tiếng Việt để ôn từng bộ mini game, làm đề ngẫu nhiên có tính giờ, xem đáp án và luyện lại câu sai. Tiến độ và 30 lượt gần nhất được lưu trong trình duyệt.
+Website tiếng Việt để ôn theo chương hoặc mini game, làm đề ngẫu nhiên có tính giờ và luyện lại câu sai. Mỗi phần Quizlet và mỗi mini game có lượt ôn riêng. Trình duyệt lưu vị trí, các câu đã ôn và 30 kết quả gần nhất. Khi ôn, web hiện đáp án ngay sau khi chọn đủ phương án. Khi luyện đề, kết quả hiện sau khi nộp.
 
 ## Chạy tại máy
 
@@ -10,7 +10,7 @@ Từ thư mục dự án, chạy `python -m http.server 8000 --bind 127.0.0.1 --
 
 - 296 câu trong `public/games.json` lấy từ `de-cua-thay-HCM202/de-cua-thay/du-lieu-goc.json`, giữ thứ tự, đáp án và lời giải theo sáu bộ. Bộ 2 và câu thử thách cuối bộ 3 có phương án nhiễu được bổ sung khi chuyển trò chơi sang trắc nghiệm.
 - Mục lục sáu chương và ảnh minh họa lấy từ `Slide/HCM202_updated SP24`. Ảnh ở trang chủ lấy từ Session 2.
-- Khu Quizlet đọc 685 thẻ từ `public/official.json`, trích từ bản HTML người dùng cung cấp của [bộ thẻ Nhung Hoàng](https://quizlet.com/vn/1017889214/hcm202-chuan-nhung-hoang-flash-cards/). Trong đó có 680 câu một đáp án và 5 câu nhiều đáp án. Lời chú thích của nguồn được hiển thị sau khi kiểm tra hoặc nộp bài.
+- Khu Quizlet đọc 685 thẻ từ `public/official.json`, trích từ bản HTML người dùng cung cấp của [bộ thẻ HCM202](https://quizlet.com/1017889214/). Trường `chapter` ghi chương được gán theo nội dung chính của câu hỏi và mục lục sáu chương trong slide. Mỗi chương được chia thành các phần tối đa 20 câu theo thứ tự nguồn. Đề ngẫu nhiên toàn bộ Quizlet lấy mẫu trực tiếp từ danh sách gốc.
 
 ## Nhập bộ Quizlet
 

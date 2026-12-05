@@ -7,6 +7,23 @@ import re
 from collections import Counter
 from pathlib import Path
 from urllib.parse import urlsplit
+from unicodedata import normalize
+
+
+def clean_text(text):
+    text = normalize("NFC", text)
+    name = r"\bnhung\s+h[oò][aà]ng\b"
+    text = re.sub(r"\(\s*" + name + r"\s*\)|" + name, "", text, flags=re.I)
+    return "\n".join(line.rstrip() for line in text.splitlines()).strip()
+
+
+def clean_card(card):
+    for field in ("prompt", "answer", "explanation"):
+        if isinstance(card.get(field), str):
+            card[field] = clean_text(card[field])
+    if "options" in card:
+        card["options"] = [clean_text(option) for option in card["options"]]
+    return card
 
 
 def source_cards(text):
@@ -106,6 +123,15 @@ def main():
     if len(cards) != 685:
         raise ValueError(f"Đọc được {len(cards)} / 685 thẻ. Dữ liệu website vẫn được giữ nguyên.")
     output = Path(__file__).resolve().parents[1] / "public" / "official.json"
+    existing = json.loads(output.read_text(encoding="utf-8"))
+    by_id = {q["id"]: q for q in existing}
+    by_content = {(q["prompt"], tuple(q.get("options", []))): q for q in existing}
+    for card in cards:
+        clean_card(card)
+        previous = by_id.get(card["id"]) or by_content.get((card["prompt"], tuple(card.get("options", []))))
+        if not previous or previous.get("chapter") not in range(1, 7):
+            raise ValueError(f"Cần phân chương cho thẻ {card['id']} trước khi cập nhật bộ đề.")
+        card["chapter"] = previous["chapter"]
     temporary = output.with_suffix(".tmp")
     temporary.write_text(json.dumps(cards, ensure_ascii=False, indent=2), encoding="utf-8")
     temporary.replace(output)

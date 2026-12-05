@@ -1,4 +1,4 @@
-export const quizletUrl = 'https://quizlet.com/vn/1017889214/hcm202-chuan-nhung-hoang-flash-cards/';
+export const quizletUrl = 'https://quizlet.com/1017889214/';
 export const officialId = 'quizlet-1017889214';
 export const allGames = 'all-games';
 
@@ -29,17 +29,101 @@ export function newSession(source, mode, questions, count) {
     responses: {}, checked: {}, started, deadline: mode === 'exam' ? started + selected.length * 60_000 : null };
 }
 
-export function readState() {
+const prefix = 'hcm202-v2:';
+export const sessionKey = (source, mode, retry=false) => mode==='exam' ? 'exam' : (retry?'review-':'practice-')+source;
+export const state = { sessions: {}, seen: new Set(), history: [], last: '', saved: true };
+
+function write(key, value) {
   try {
-    const value = JSON.parse(localStorage.getItem('hcm202-study-v1'));
-    if (value && Array.isArray(value.history)) return value;
-  } catch { /* Storage may be disabled in private browsing. */ }
-  return { active: null, history: [] };
+    if (value === null) localStorage.removeItem(prefix+key);
+    else localStorage.setItem(prefix+key, JSON.stringify(value));
+  } catch { state.saved=false; }
 }
 
-export function saveState(state) {
-  try {
-    localStorage.setItem('hcm202-study-v1', JSON.stringify(state));
+export function rememberSession(key, session) {
+  state.sessions[key]=session;
+  write('session:'+key,session);
+  if (state.last!==key) {
+    state.last=key;
+    write('last',key);
+  }
+}
+
+export function markStudied(id) {
+  if (state.seen.has(id)) return;
+  state.seen.add(id);
+  write('seen:'+id,1);
+}
+
+export function archiveSession(key, session) {
+  delete state.sessions[key];
+  write('session:'+key,null);
+  if (!state.history.some(s=>s.id===session.id)) state.history.unshift(session);
+  state.history.sort((a,b)=>b.ended-a.ended);
+  write('result:'+session.id,session);
+  for (const old of state.history.splice(30)) write('result:'+old.id,null);
+}
+
+export function readState(usable, questionMap) {
+  const validate = session => {
+    if (!usable(session)) return false;
+    session.checked ||= {};
+    session.responses ||= {};
     return true;
-  } catch { return false; }
+  };
+  try {
+    for (const key of Object.keys(localStorage).filter(k=>k.startsWith(prefix))) {
+      const suffix=key.slice(prefix.length);
+      if (suffix.startsWith('seen:')) { state.seen.add(suffix.slice(5)); continue; }
+      const value=JSON.parse(localStorage.getItem(key));
+      if (suffix==='last') state.last=value;
+      if (suffix.startsWith('session:') && validate(value)) state.sessions[suffix.slice(8)]=value;
+      if (suffix.startsWith('result:') && validate(value)) state.history.push(value);
+    }
+    state.history.sort((a,b)=>b.ended-a.ended);
+    const legacy=JSON.parse(localStorage.getItem('hcm202-study-v1'));
+    if (!legacy) return;
+    for (const session of legacy.history || []) {
+      if (!validate(session)) continue;
+      if (session.mode==='practice') Object.keys(session.responses).forEach(markStudied);
+      if (!state.history.some(s=>s.id===session.id)) {
+        state.history.push(session);
+        write('result:'+session.id,session);
+      }
+    }
+    state.history.sort((a,b)=>b.ended-a.ended);
+    const session=legacy.active;
+    if (validate(session)) {
+      if (session.mode==='practice') {
+        for (const [id,response] of Object.entries(session.responses)) {
+          const answer=questionMap.get(id)?.answer;
+          if (session.checked[id] || !Array.isArray(answer) || response?.length>=answer.length) {
+            session.checked[id]=true;
+            markStudied(id);
+          }
+        }
+      }
+      const key=sessionKey(session.source,session.mode);
+      if (!state.sessions[key]) rememberSession(key,session);
+    }
+    if (state.saved) localStorage.removeItem('hcm202-study-v1');
+  } catch { state.saved=false; }
+}
+
+export function syncChange(event, usable) {
+  if (!event.key?.startsWith(prefix)) return false;
+  const key=event.key.slice(prefix.length);
+  const value=JSON.parse(event.newValue);
+  if (key.startsWith('session:')) {
+    const slot=key.slice(8);
+    if (usable(value)) state.sessions[slot]=value;
+    else delete state.sessions[slot];
+  } else if (key.startsWith('seen:')) {
+    if (value) state.seen.add(key.slice(5));
+  } else if (key.startsWith('result:')) {
+    state.history=state.history.filter(s=>s.id!==key.slice(7));
+    if (usable(value)) state.history.push(value);
+    state.history.sort((a,b)=>b.ended-a.ended);
+  } else if (key==='last') state.last=value;
+  return true;
 }
