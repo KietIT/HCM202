@@ -74,14 +74,16 @@ function questionPage() {
   const q=questions.get(s.ids[s.index]), value=s.responses[q.id], checked=!!s.checked[q.id], practice=s.mode==='practice';
   const title=label(s.source);
   const options=q.options ? '<div class="choices" role="group" aria-label="Các phương án">'+q.options.map((o,i)=>{
-    const selected=value===i;
-    const status=checked && i===q.answer ? ' · Đáp án đúng' : checked && selected ? ' · Đã chọn sai' : '';
-    const cls=checked && i===q.answer ? 'correct' : checked && selected ? 'incorrect' : selected ? 'selected' : '';
+    const selected=Array.isArray(value) ? value.includes(i) : value===i;
+    const correct=Array.isArray(q.answer) ? q.answer.includes(i) : q.answer===i;
+    const status=checked && correct ? ' · Đáp án đúng' : checked && selected ? ' · Đã chọn sai' : '';
+    const cls=checked && correct ? 'correct' : checked && selected ? 'incorrect' : selected ? 'selected' : '';
     return '<button class="choice '+cls+'" aria-pressed="'+selected+'" data-choice="'+i+'" '+(checked?'disabled':'')+'><span class="letter">'+String.fromCharCode(65+i)+'</span><span>'+esc(o)+status+'</span></button>';
   }).join('')+'</div>' : '<label class="field choices">Câu trả lời<input class="response" value="'+esc(value)+'" '+(checked?'disabled':'')+'></label>';
   let feedback='';
-  if (checked) feedback='<div class="feedback" role="status"><strong>'+(isCorrect(q,value)?'Chính xác':'Cần ôn lại')+'</strong><p>Đáp án: '+esc(q.options ? q.options[q.answer] : q.answer)+'</p>'+(q.explanation?'<p>'+esc(q.explanation)+'</p>':'')+'</div>';
-  return '<div class="reading">'+back()+heading(title,modeLabel(s))+'<div class="panel"><div class="quiz-top"><span>Câu '+(s.index+1)+' / '+s.ids.length+'</span><span class="clock">'+(practice?'Ôn theo thứ tự':'')+'</span></div><progress aria-label="Vị trí hiện tại" value="'+(s.index+1)+'" max="'+s.ids.length+'"></progress><h2 class="prompt">'+esc(q.prompt)+'</h2>'+options+feedback+
+  if (checked) feedback='<div class="feedback" role="status"><strong>'+(isCorrect(q,value)?'Chính xác':'Cần ôn lại')+'</strong><p>Đáp án: '+esc(answerText(q,q.answer))+'</p>'+answerNotes(q)+'</div>';
+  const instruction=Array.isArray(q.answer)?'<p class="note">Chọn tất cả phương án đúng.</p>':'';
+  return '<div class="reading">'+back()+heading(title,modeLabel(s))+'<div class="panel"><div class="quiz-top"><span>Câu '+(s.index+1)+' / '+s.ids.length+'</span><span class="clock">'+(practice?'Ôn theo thứ tự':'')+'</span></div><progress aria-label="Vị trí hiện tại" value="'+(s.index+1)+'" max="'+s.ids.length+'"></progress><h2 class="prompt">'+esc(q.prompt)+'</h2>'+instruction+options+feedback+
     '<div class="quiz-nav"><button class="secondary" data-action="prev" '+(s.index===0?'disabled':'')+'>Câu trước</button><div class="actions">'+
     (practice && !checked ? '<button class="primary" data-action="check" '+(value===undefined?'disabled':'')+'>Kiểm tra</button>' : '')+
     (s.index<s.ids.length-1 ? action('next','Câu tiếp',practice&&!checked?'secondary':'primary') : action('finish',practice?'Kết thúc':'Nộp bài'))+
@@ -89,7 +91,12 @@ function questionPage() {
 }
 function answerText(q,value) {
   if (value===undefined) return 'Chưa trả lời';
+  if (Array.isArray(value)) return value.map(i=>answerText(q,i)).join('\n');
   return q.options ? String.fromCharCode(65+value)+'. '+q.options[value] : value;
+}
+function answerNotes(q) {
+  return (q.explanation?'<p class="source-note">'+esc(q.explanation)+'</p>':'')+
+    (q.answerImages || []).map(url=>'<p><a class="text-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Xem ảnh kèm đáp án trên Quizlet ↗</a></p>').join('');
 }
 function resultPage(s) {
   const correct=score(s);
@@ -97,7 +104,7 @@ function resultPage(s) {
     '<div class="panel"><div class="big-score">'+correct+' / '+s.ids.length+'</div><p>Số câu đúng · '+Math.round(100*correct/s.ids.length)+'%</p><p class="note">'+(s.expired?'Đã hết giờ. ':'')+'Đã trả lời '+countAnswered(s)+' câu.</p><div class="actions">'+(correct<s.ids.length?'<button class="primary" data-retry="'+s.id+'">Ôn lại '+(s.ids.length-correct)+' câu sai hoặc bỏ trống</button>':'')+'<a class="secondary button" href="#exam/'+s.source+'">Tạo đề khác</a></div></div>'+
     '<section class="section"><h2>Xem lại bài làm</h2><div class="panel">'+s.ids.map((id,i)=>{
       const q=questions.get(id),value=s.responses[id];
-      return '<details><summary>Câu '+(i+1)+' · '+(value===undefined?'Bỏ trống':isCorrect(q,value)?'Đúng':'Sai')+'</summary><p class="prompt">'+esc(q.prompt)+'</p><p>Bạn chọn: '+esc(answerText(q,value))+'</p><p><strong>Đáp án: '+esc(answerText(q,q.answer))+'</strong></p>'+(q.explanation?'<p>'+esc(q.explanation)+'</p>':'')+'</details>';
+      return '<details><summary>Câu '+(i+1)+' · '+(value===undefined?'Bỏ trống':isCorrect(q,value)?'Đúng':'Sai')+'</summary><p class="prompt">'+esc(q.prompt)+'</p><p>Bạn chọn: '+esc(answerText(q,value))+'</p><p><strong>Đáp án: '+esc(answerText(q,q.answer))+'</strong></p>'+answerNotes(q)+'</details>';
     }).join('')+'</div></section></div>';
 }
 function historyPage() {
@@ -137,7 +144,15 @@ main.addEventListener('click',e=>{
   if(!s || route()!=='study')return;
   if(s.deadline && Date.now()>=s.deadline)return finish(true);
   const id=s.ids[s.index];
-  if(b.hasAttribute('data-choice')) s.responses[id]=Number(b.dataset.choice);
+  if(b.hasAttribute('data-choice')) {
+    const choice=Number(b.dataset.choice);
+    if(Array.isArray(questions.get(id).answer)) {
+      const selected=new Set(s.responses[id] || []);
+      if(selected.has(choice))selected.delete(choice);else selected.add(choice);
+      if(selected.size)s.responses[id]=[...selected].sort((a,b)=>a-b);
+      else delete s.responses[id];
+    } else s.responses[id]=choice;
+  }
   else switch(b.dataset.action){
     case 'check': if(s.mode==='practice' && Object.hasOwn(s.responses,id))s.checked[id]=true;break;
     case 'prev': s.index=Math.max(0,s.index-1);break;

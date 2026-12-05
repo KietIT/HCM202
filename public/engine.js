@@ -13,6 +13,10 @@ export function shuffled(items) {
 
 export function isCorrect(question, response) {
   if (response === undefined || response === null) return false;
+  if (Array.isArray(question.answer)) {
+    return Array.isArray(response) && response.length === question.answer.length
+      && question.answer.every(index => response.includes(index));
+  }
   if (question.options) return question.answer === response;
   const normalize = value => String(value).normalize('NFC').trim().replace(/\s+/g, ' ').toLocaleLowerCase('vi');
   return normalize(question.answer) === normalize(response);

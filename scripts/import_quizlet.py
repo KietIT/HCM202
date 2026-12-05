@@ -6,6 +6,31 @@ import json
 import re
 from collections import Counter
 from pathlib import Path
+from urllib.parse import urlsplit
+
+
+def source_cards(text):
+    script = re.search(r'<script\b[^>]*\bid="__NEXT_DATA__"[^>]*>(.*?)</script>', text, re.S)
+    if not script:
+        raise ValueError("Không tìm thấy dữ liệu thẻ trong trang đã lưu.")
+    page = json.loads(script[1])["props"]["pageProps"]
+    state = json.loads(page["dehydratedReduxStateKey"])
+    rows = state["studyModesCommon"]["studiableData"]["studiableItems"]
+    if (len(rows) != 685 or len({row["id"] for row in rows}) != 685
+            or sorted(row["rank"] for row in rows) != list(range(685))
+            or any(row["studiableContainerId"] != 1017889214 or row["isDeleted"] for row in rows)):
+        raise ValueError("Nguồn không khớp bộ 685 thẻ HCM202.")
+    for row in sorted(rows, key=lambda item: item["rank"]):
+        sides = {side["label"]: side["media"] for side in row["cardSides"]}
+        def side_text(label):
+            return "\n".join(m["plainText"] for m in sides[label] if m["type"] == 1)
+        card = question(side_text("word"), side_text("definition"))
+        images = [m["url"] for m in sides["definition"] if m["type"] == 2]
+        if images:
+            if any(urlsplit(url).scheme != "https" or urlsplit(url).hostname != "o.quizlet.com" for url in images):
+                raise ValueError("Liên kết ảnh nguồn không hợp lệ.")
+            card["answerImages"] = images
+        yield dict(id=f"quizlet-{row['id']}", **card)
 
 
 def read_pairs(text):
@@ -36,35 +61,48 @@ def question(term, definition):
     if not term or not definition:
         raise ValueError("Thẻ thiếu câu hỏi hoặc đáp án.")
     # Only split unambiguous, consecutive A/B/C/... alternatives.
-    markers = list(re.finditer(r"(?:^|\n)[ \t]*([A-F])[.)][ \t]*", term, re.I))
-    letters = [m[1].upper() for m in markers]
+    markers = list(re.finditer(r"(?:^|\n)[ \t]*([A-FАВС])(?:[.)][ \t]*|[ \t]+)", term, re.I))
+    letters = [m[1].upper().translate(str.maketrans("АВС", "ABC")) for m in markers]
     if len(letters) >= 2 and letters == list("ABCDEF"[:len(letters)]):
         options = [term[m.end():markers[i+1].start() if i+1 < len(markers) else None].strip()
                    for i, m in enumerate(markers)]
-        letter = re.fullmatch(r"([A-F])[.)]?", definition, re.I)
+        marked = re.fullmatch(r"([A-F]+)[.)]?(?:(?:[ \t]*\n|[ \t]+(?=\())(.*))?", definition, re.I | re.S)
         matches = [i for i, opt in enumerate(options)
                    if definition.casefold() in (opt.casefold(), f"{letters[i]}. {opt}".casefold())]
-        index = letters.index(letter[1].upper()) if letter and letter[1].upper() in letters else None
+        index = None
+        explanation = ""
+        if marked and all(letter in letters for letter in marked[1].upper()):
+            indices = sorted({letters.index(letter) for letter in marked[1].upper()})
+            index = indices[0] if len(indices) == 1 else indices
+            explanation = (marked[2] or "").strip()
         if index is None and len(matches) == 1:
             index = matches[0]
         prompt = term[:markers[0].start()].strip()
         if prompt and all(options) and index is not None:
-            return dict(prompt=prompt, options=options, answer=index)
+            card = dict(prompt=prompt, options=options, answer=index)
+            if explanation:
+                card["explanation"] = explanation
+            return card
     return dict(prompt=term, answer=definition)
+
+
+def export_cards(text):
+    occurrences = Counter()
+    for i, pair in enumerate(read_pairs(text), 1):
+        if len(pair) != 2:
+            raise ValueError(f"Thẻ {i} thiếu dấu tab giữa hai mặt.")
+        card = question(*pair)
+        key = hashlib.sha256(json.dumps(card, ensure_ascii=False).encode()).hexdigest()[:20]
+        occurrences[key] += 1
+        yield dict(id=f"quizlet-{key}-{occurrences[key]}", **card)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("export", type=Path)
     args = parser.parse_args()
-    cards, occurrences = [], Counter()
-    for i, pair in enumerate(read_pairs(args.export.read_text(encoding="utf-8-sig")), 1):
-        if len(pair) != 2:
-            raise ValueError(f"Thẻ {i} thiếu dấu tab giữa hai mặt.")
-        card = question(*pair)
-        key = hashlib.sha256(json.dumps(card, ensure_ascii=False).encode()).hexdigest()[:20]
-        occurrences[key] += 1
-        cards.append(dict(id=f"quizlet-{key}-{occurrences[key]}", **card))
+    text = args.export.read_text(encoding="utf-8-sig")
+    cards = list(source_cards(text) if text.lstrip().startswith("<") else export_cards(text))
     if len(cards) != 685:
         raise ValueError(f"Đọc được {len(cards)} / 685 thẻ. Dữ liệu website vẫn được giữ nguyên.")
     output = Path(__file__).resolve().parents[1] / "public" / "official.json"
