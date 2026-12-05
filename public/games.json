@@ -1,0 +1,3596 @@
+[
+ {
+  "id": "thay-1",
+  "title": "Giải Mã Bức Tranh",
+  "subtitle": "Chương I và tiểu sử Hồ Chí Minh",
+  "questions": [
+   {
+    "id": "thay1-c1-01",
+    "prompt": "Theo giáo trình, Đại hội nào của Đảng là “một mốc lớn khi nêu cao tư tưởng Hồ Chí Minh”, khẳng định: “Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động”?",
+    "options": [
+     "Đại hội IX (năm 2001)",
+     "Đại hội VII (năm 1991)",
+     "Đại hội VIII (năm 1996)",
+     "Đại hội VI (năm 1986)"
+    ],
+    "answer": 1,
+    "explanation": "Đại hội VII (1991) đánh giá đúng tầm vóc tư tưởng Hồ Chí Minh, khẳng định chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng. Căn cứ: Chương 1, mục I."
+   },
+   {
+    "id": "thay1-c1-01-b",
+    "prompt": "Đại hội nào của Đảng đã nhận thức về tư tưởng Hồ Chí Minh “một cách đầy đủ hơn”, nêu rõ tư tưởng Hồ Chí Minh “là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam”?",
+    "options": [
+     "Đại hội X (năm 2006)",
+     "Đại hội VIII (năm 1996)",
+     "Đại hội IX (năm 2001)",
+     "Đại hội VII (năm 1991)"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-02",
+    "prompt": "Theo khái niệm của Đại hội XI, tư tưởng Hồ Chí Minh là kết quả của sự vận dụng và phát triển sáng tạo học thuyết nào vào điều kiện cụ thể của nước ta?",
+    "options": [
+     "Chủ nghĩa Mác - Lênin",
+     "Học thuyết của Nho giáo",
+     "Tư tưởng các nhà khai sáng phương Tây",
+     "Chủ nghĩa Tam dân của Tôn Trung Sơn"
+    ],
+    "answer": 0,
+    "explanation": "Khái niệm của Đại hội XI nêu tư tưởng Hồ Chí Minh là “kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta”. Căn cứ: Chương 1, mục I."
+   },
+   {
+    "id": "thay1-c1-02-b",
+    "prompt": "Cụm từ nào hoàn thành câu trong khái niệm tư tưởng Hồ Chí Minh của Đại hội XI: “…kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu …”?",
+    "options": [
+     "tinh hoa văn hóa nhân loại",
+     "tinh hoa văn hóa phương Tây",
+     "tinh hoa văn hóa phương Đông",
+     "kinh nghiệm cách mạng thế giới"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-03",
+    "prompt": "Cụm từ nào hoàn thành câu trong khái niệm của Đại hội XI: tư tưởng Hồ Chí Minh “là tài sản tinh thần vô cùng to lớn và quý giá của …”?",
+    "options": [
+     "Đảng và cách mạng Việt Nam",
+     "giai cấp công nhân và nhân dân ta",
+     "Đảng và dân tộc ta",
+     "toàn Đảng, toàn quân, toàn dân"
+    ],
+    "answer": 2,
+    "explanation": "Khái niệm của Đại hội XI khẳng định tư tưởng Hồ Chí Minh “là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta”. Căn cứ: Chương 1, mục I."
+   },
+   {
+    "id": "thay1-c1-03-b",
+    "prompt": "Cụm từ nào hoàn thành câu: “Tư tưởng Hồ Chí Minh là một hệ thống quan điểm … về những vấn đề cơ bản của cách mạng Việt Nam”?",
+    "options": [
+     "khoa học và cách mạng",
+     "toàn diện và hệ thống",
+     "lý luận và thực tiễn",
+     "toàn diện và sâu sắc"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-04",
+    "prompt": "Theo giáo trình, đối tượng nghiên cứu của môn học Tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+     "Quá trình ra đời, phát triển và lãnh đạo cách mạng Việt Nam của Đảng Cộng sản Việt Nam",
+     "Các quan hệ xã hội của sản xuất và trao đổi trong mối liên hệ với lực lượng sản xuất",
+     "Những quy luật chung nhất về sự vận động, phát triển của tự nhiên, xã hội và tư duy",
+     "Những quan điểm của Hồ Chí Minh trong di sản của Người và quá trình hiện thực hóa các quan điểm đó"
+    ],
+    "answer": 3,
+    "explanation": "Đối tượng nghiên cứu là toàn bộ những quan điểm của Hồ Chí Minh thể hiện trong di sản của Người, đồng thời là quá trình “hiện thực hóa” hệ thống quan điểm đó. Căn cứ: Chương 1, mục II."
+   },
+   {
+    "id": "thay1-c1-04-b",
+    "prompt": "Nghiên cứu quá trình Đảng lãnh đạo cách mạng Việt Nam là đối tượng chủ yếu của môn học nào?",
+    "options": [
+     "Tư tưởng Hồ Chí Minh",
+     "Kinh tế chính trị Mác - Lênin",
+     "Chủ nghĩa xã hội khoa học",
+     "Lịch sử Đảng Cộng sản Việt Nam"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-05",
+    "prompt": "Nguyên tắc “thống nhất tính đảng và tính khoa học” đòi hỏi người nghiên cứu tư tưởng Hồ Chí Minh phải làm gì?",
+    "options": [
+     "Quán triệt mối liên hệ qua lại giữa các bộ phận trong hệ thống tư tưởng Hồ Chí Minh",
+     "Đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin và bảo đảm tính khách quan, khoa học",
+     "Xem xét tư tưởng đã xuất hiện trong lịch sử như thế nào, trải qua những giai đoạn phát triển nào",
+     "Kế thừa, vận dụng và phát triển sáng tạo tư tưởng của Người trong điều kiện lịch sử mới"
+    ],
+    "answer": 1,
+    "explanation": "Nghiên cứu phải đứng trên lập trường giai cấp công nhân, quan điểm Mác - Lênin, quán triệt đường lối của Đảng, đồng thời bảo đảm tính khách quan, khoa học. Căn cứ: Chương 1, mục III.1.a."
+   },
+   {
+    "id": "thay1-c1-05-b",
+    "prompt": "Theo giáo trình, việc tách rời một yếu tố nào đó khỏi hệ thống tư tưởng Hồ Chí Minh là vi phạm nguyên tắc phương pháp luận nào?",
+    "options": [
+     "Quan điểm toàn diện và hệ thống",
+     "Quan điểm kế thừa và phát triển",
+     "Thống nhất lý luận và thực tiễn",
+     "Quan điểm lịch sử - cụ thể"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-06",
+    "prompt": "Nguyên tắc “thống nhất lý luận và thực tiễn” trong nghiên cứu tư tưởng Hồ Chí Minh dựa trên quan điểm nào của Người?",
+    "options": [
+     "Con người phải luôn tự đổi mới để thích nghi với mọi hoàn cảnh",
+     "Cách mạng Việt Nam được xem xét trong quan hệ tổng thể với cách mạng thế giới",
+     "Thực tiễn khái quát nên lý luận và chính lý luận lại chỉ đạo thực tiễn",
+     "Sự vật, hiện tượng luôn ở trạng thái vận động, biến đổi không ngừng"
+    ],
+    "answer": 2,
+    "explanation": "Hồ Chí Minh vừa coi trọng lý luận, vừa coi trọng thực tiễn, vì “thực tiễn khái quát nên lý luận và chính lý luận lại chỉ đạo thực tiễn”. Căn cứ: Chương 1, mục III.1.b."
+   },
+   {
+    "id": "thay1-c1-06-b",
+    "prompt": "Cụm từ nào hoàn thành câu của Hồ Chí Minh: “Lý luận cũng như cái tên (hoặc viên đạn). Thực hành cũng như …”?",
+    "options": [
+     "cái kim chỉ nam",
+     "cái đích để bắn",
+     "một mắt sáng, một mắt mờ",
+     "cái hòm đựng sách"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-07",
+    "prompt": "Phương pháp nghiên cứu nào kết hợp việc nghiên cứu sự vật theo trình tự thời gian với việc tìm ra bản chất vốn có và khái quát thành lý luận?",
+    "options": [
+     "Phương pháp chuyên ngành và liên ngành",
+     "Phân tích văn bản kết hợp nghiên cứu hoạt động thực tiễn",
+     "Kết hợp phương pháp lôgíc với phương pháp lịch sử",
+     "Phương pháp điều tra xã hội học"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp lịch sử nghiên cứu sự vật theo trình tự thời gian, phương pháp lôgíc tìm ra bản chất và khái quát thành lý luận; giáo trình yêu cầu kết hợp chặt chẽ hai phương pháp này. Căn cứ: Chương 1, mục III.2."
+   },
+   {
+    "id": "thay1-c1-07-b",
+    "prompt": "Tác phẩm “Đường Kách mệnh” (1927) tập hợp những bài giảng của Nguyễn Ái Quốc cho các lớp huấn luyện cán bộ tại đâu?",
+    "options": [
+     "Hương Cảng (Trung Quốc)",
+     "Thượng Hải (Trung Quốc)",
+     "Quảng Châu (Trung Quốc)",
+     "Mátxcơva (Liên Xô)"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-08",
+    "prompt": "Nội dung nào sau đây thuộc ý nghĩa “góp phần nâng cao năng lực tư duy lý luận” của việc học tập môn Tư tưởng Hồ Chí Minh?",
+    "options": [
+     "Trang bị tri thức khoa học, biết vận dụng tư tưởng Hồ Chí Minh vào giải quyết các vấn đề cuộc sống",
+     "Hiểu biết sâu sắc và toàn diện về cuộc đời và sự nghiệp của Hồ Chí Minh",
+     "Xây dựng phong cách tư duy, phong cách diễn đạt, phong cách ứng xử",
+     "Nâng cao lòng tự hào về đất nước, về chế độ xã hội chủ nghĩa, về Đảng"
+    ],
+    "answer": 0,
+    "explanation": "Môn học góp phần trang bị tri thức khoa học về hệ thống quan điểm của Hồ Chí Minh và giúp sinh viên biết vận dụng vào giải quyết các vấn đề đặt ra trong cuộc sống. Căn cứ: Chương 1, mục IV.1."
+   },
+   {
+    "id": "thay1-c1-08-b",
+    "prompt": "Cụm từ nào hoàn thành tên ý nghĩa thứ hai của việc học tập môn học: “Giáo dục và định hướng thực hành đạo đức cách mạng, củng cố niềm tin khoa học gắn liền với trau dồi …, bồi dưỡng lòng yêu nước”?",
+    "options": [
+     "năng lực tư duy lý luận",
+     "phong cách công tác",
+     "bản lĩnh chính trị",
+     "tình cảm cách mạng"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-09",
+    "prompt": "Ý nghĩa nào của việc học tập môn Tư tưởng Hồ Chí Minh giúp người học xây dựng phong cách tư duy, phong cách diễn đạt, phong cách làm việc, phong cách ứng xử?",
+    "options": [
+     "Giáo dục và định hướng thực hành đạo đức cách mạng",
+     "Kế thừa và phát triển tư tưởng của Người trong điều kiện mới",
+     "Góp phần nâng cao năng lực tư duy lý luận",
+     "Xây dựng, rèn luyện phương pháp và phong cách công tác"
+    ],
+    "answer": 3,
+    "explanation": "Người học vận dụng xây dựng phong cách tư duy, diễn đạt, làm việc, ứng xử, sinh hoạt phù hợp với hoàn cảnh; đây là ý nghĩa “xây dựng, rèn luyện phương pháp và phong cách công tác”. Căn cứ: Chương 1, mục IV.3."
+   },
+   {
+    "id": "thay1-c1-09-b",
+    "prompt": "Cụm từ nào hoàn thành câu: người học vận dụng kiến thức đã học vào việc xây dựng phương pháp học tập, tu dưỡng, rèn luyện phù hợp với “…”?",
+    "options": [
+     "xu thế chung của cách mạng thế giới",
+     "trọng điểm của từng giai đoạn",
+     "điều kiện cụ thể của bản thân",
+     "điều kiện lịch sử mới của đất nước"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-11",
+    "prompt": "Cụm từ nào hoàn thành lời kêu gọi của Đại hội II của Đảng (tháng 2/1951): “Toàn Đảng hãy ra sức học tập đường lối chính trị, … của Hồ Chủ tịch”?",
+    "options": [
+     "tác phong và đạo đức cách mạng",
+     "tư tưởng, đạo đức, tác phong",
+     "tư tưởng và lý luận cách mạng",
+     "tư tưởng, đạo đức, phong cách"
+    ],
+    "answer": 0,
+    "explanation": "Đại hội II (2/1951) nêu: “Toàn Đảng hãy ra sức học tập đường lối chính trị, tác phong và đạo đức cách mạng của Hồ Chủ tịch”. Căn cứ: Chương 1, mục I."
+   },
+   {
+    "id": "thay1-c1-11-b",
+    "prompt": "Đại hội nào của Đảng nhấn mạnh: “Đảng phải đặc biệt coi trọng việc tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng”?",
+    "options": [
+     "Đại hội VI (tháng 12/1986)",
+     "Đại hội IV (tháng 12/1976)",
+     "Đại hội V (tháng 3/1983)",
+     "Đại hội III (tháng 9/1960)"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-12",
+    "prompt": "Nghị quyết của Đại hội đồng UNESCO khóa 24 (năm 1987) tôn vinh Chủ tịch Hồ Chí Minh bằng danh hiệu nào?",
+    "options": [
+     "Người chiến sĩ lỗi lạc của phong trào cộng sản và công nhân quốc tế",
+     "Anh hùng dân tộc vĩ đại của dân tộc Việt Nam",
+     "Lãnh tụ thiên tài của giai cấp công nhân và nhân dân ta",
+     "Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam"
+    ],
+    "answer": 3,
+    "explanation": "Nghị quyết số 24C/18.6.5 của UNESCO ghi nhận năm 1990 là 100 năm Ngày sinh của Chủ tịch Hồ Chí Minh, “Anh hùng giải phóng dân tộc và Nhà văn hóa kiệt xuất của Việt Nam”. Căn cứ: Chương 1, mục I."
+   },
+   {
+    "id": "thay1-c1-12-b",
+    "prompt": "Nghị quyết tôn vinh Chủ tịch Hồ Chí Minh được thông qua tại khóa họp lần thứ 24 của Đại hội đồng UNESCO diễn ra ở đâu?",
+    "options": [
+     "Niu Oóc",
+     "Pari",
+     "Giơnevơ",
+     "Viên"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-13",
+    "prompt": "Theo giáo trình, môn học Tư tưởng Hồ Chí Minh là một nội dung của chuyên ngành nào?",
+    "options": [
+     "Lịch sử Đảng Cộng sản Việt Nam, thuộc ngành Lịch sử",
+     "Xây dựng Đảng và chính quyền nhà nước, thuộc ngành Khoa học chính trị",
+     "Hồ Chí Minh học, thuộc ngành Khoa học chính trị",
+     "Chủ nghĩa xã hội khoa học, thuộc ngành Triết học"
+    ],
+    "answer": 2,
+    "explanation": "Môn học Tư tưởng Hồ Chí Minh là một nội dung của chuyên ngành Hồ Chí Minh học (nằm trong ngành Khoa học chính trị). Căn cứ: Chương 1, mục II."
+   },
+   {
+    "id": "thay1-c1-13-b",
+    "prompt": "Cụm từ nào hoàn thành câu: hệ thống quan điểm của Hồ Chí Minh được phản ánh trong những bài nói, bài viết, trong hoạt động cách mạng và trong “…” của Người?",
+    "options": [
+     "tổng kết thực tiễn",
+     "phẩm chất cá nhân",
+     "thực tiễn chỉ đạo",
+     "cuộc sống hằng ngày"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-14",
+    "prompt": "Vì Hồ Chí Minh thể hiện tư tưởng của mình qua nhiều lĩnh vực như chính trị, triết học, kinh tế, quân sự, văn hóa, nghiên cứu tư tưởng của Người cần sử dụng phương pháp nào?",
+    "options": [
+     "Phương pháp điều tra xã hội học",
+     "Phương pháp chuyên ngành và liên ngành",
+     "Kết hợp phương pháp lôgíc với phương pháp lịch sử",
+     "Phân tích văn bản kết hợp nghiên cứu hoạt động thực tiễn"
+    ],
+    "answer": 1,
+    "explanation": "Do Hồ Chí Minh thể hiện tư tưởng qua nhiều lĩnh vực, các phương pháp chuyên ngành và liên ngành cần được sử dụng để nghiên cứu toàn bộ hệ thống tư tưởng cũng như từng tác phẩm của Người. Căn cứ: Chương 1, mục III.2."
+   },
+   {
+    "id": "thay1-c1-14-b",
+    "prompt": "Theo giáo trình, những bài viết, bài nói của Hồ Chí Minh về cơ bản được tập hợp trong bộ sách nào?",
+    "options": [
+     "Hồ Chí Minh - Biên niên tiểu sử",
+     "Văn kiện Đảng toàn tập",
+     "Hồ Chí Minh: Toàn tập",
+     "Chủ tịch Hồ Chí Minh - Tiểu sử sự nghiệp"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-15",
+    "prompt": "Theo giáo trình, phương pháp luận Hồ Chí Minh lấy phương pháp luận nào làm cơ sở?",
+    "options": [
+     "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử Mác - Lênin",
+     "Phương pháp luận thực chứng của khoa học xã hội phương Tây",
+     "Phép biện chứng duy tâm trong triết học cổ điển Đức",
+     "Tư tưởng “trung dung” và lối tư duy biện chứng của Nho giáo"
+    ],
+    "answer": 0,
+    "explanation": "Phương pháp luận Hồ Chí Minh lấy phương pháp luận chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử Mác - Lênin làm cơ sở, được hình thành và phát triển qua quá trình hoạt động cách mạng của Người. Căn cứ: Chương 1, mục III.1."
+   },
+   {
+    "id": "thay1-c1-15-b",
+    "prompt": "Theo giáo trình, phương pháp luận Hồ Chí Minh chỉ đạo suy nghĩ và hành động nhằm “cuối cùng đi đến” mục tiêu nào?",
+    "options": [
+     "Giải phóng giai cấp",
+     "Giải phóng con người",
+     "Giải phóng xã hội",
+     "Giải phóng dân tộc"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-16",
+    "prompt": "Cụm từ nào hoàn thành câu: môn học góp phần củng cố cho sinh viên lập trường, quan điểm cách mạng trên nền tảng chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh; kiên định mục tiêu “…”?",
+    "options": [
+     "độc lập, tự do, dân chủ",
+     "giải phóng dân tộc, giải phóng giai cấp",
+     "độc lập dân tộc và chủ nghĩa xã hội",
+     "hòa bình, hữu nghị, hợp tác"
+    ],
+    "answer": 2,
+    "explanation": "Môn học góp phần củng cố lập trường, quan điểm cách mạng cho sinh viên, “kiên định mục tiêu độc lập dân tộc và chủ nghĩa xã hội”. Căn cứ: Chương 1, mục IV.1."
+   },
+   {
+    "id": "thay1-c1-16-b",
+    "prompt": "Cụm từ nào hoàn thành câu: sinh viên tích cực, chủ động đấu tranh phê phán những quan điểm sai trái để “…” của chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh?",
+    "options": [
+     "nắm vững bản chất cách mạng và khoa học",
+     "kế thừa di sản quý báu",
+     "bảo vệ sự trong sáng",
+     "vận dụng và phát triển sáng tạo"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-17",
+    "prompt": "Theo giáo trình, nghiên cứu môn học Tư tưởng Hồ Chí Minh góp phần rèn luyện đạo đức của sinh viên như thế nào?",
+    "options": [
+     "Biết vận dụng tư tưởng Hồ Chí Minh vào giải quyết các vấn đề trong cuộc sống",
+     "Xây dựng phương pháp học tập phù hợp với điều kiện cụ thể của bản thân",
+     "Thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội",
+     "Hình thành năng lực, phương pháp làm việc, niềm tin và lập trường cách mạng"
+    ],
+    "answer": 2,
+    "explanation": "Nghiên cứu môn học góp phần “thực hành đạo đức cách mạng, chống chủ nghĩa cá nhân, sống có ích cho xã hội”. Căn cứ: Chương 1, mục IV.2."
+   },
+   {
+    "id": "thay1-c1-17-b",
+    "prompt": "Cụm từ nào hoàn thành câu: thông qua môn học, sinh viên thường xuyên tu dưỡng, rèn luyện bản thân mình theo “…”?",
+    "options": [
+     "trung với nước, hiếu với dân",
+     "cần, kiệm, liêm, chính, chí công vô tư",
+     "tư tưởng, đạo đức, phong cách Hồ Chí Minh",
+     "tinh thần quốc tế trong sáng"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-18",
+    "prompt": "Theo giáo trình, phương châm “Dĩ bất biến, ứng vạn biến” được Hồ Chí Minh vận dụng như thế nào trong giai đoạn 1945 - 1946?",
+    "options": [
+     "Giữ vững mục tiêu độc lập dân tộc, tự do, ấm no, hạnh phúc bằng các sách lược linh hoạt, mềm dẻo",
+     "Điều chỉnh mục tiêu đấu tranh theo sự thay đổi của tương quan lực lượng",
+     "Lựa chọn nguyên tắc hoạt động phù hợp với lợi ích trước mắt của từng thời điểm",
+     "Kiên trì kế hoạch đã định, không điều chỉnh sách lược trước diễn biến của tình hình"
+    ],
+    "answer": 0,
+    "explanation": "Với phương châm “Dĩ bất biến, ứng vạn biến”, Hồ Chí Minh giữ vững mục tiêu độc lập dân tộc, tự do, ấm no, hạnh phúc cho nhân dân bằng các sách lược cách mạng linh hoạt, mềm dẻo. Căn cứ: Chương 2, mục II.5; Chương 1, mục IV.3."
+   },
+   {
+    "id": "thay1-c1-18-b",
+    "prompt": "Năm 1946, trước khi sang Pháp, Chủ tịch Hồ Chí Minh căn dặn ai câu “Dĩ bất biến, ứng vạn biến”?",
+    "options": [
+     "Cụ Bùi Bằng Đoàn",
+     "Đồng chí Võ Nguyên Giáp",
+     "Đồng chí Trường Chinh",
+     "Cụ Huỳnh Thúc Kháng"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-c1-19",
+    "prompt": "Cụm từ nào hoàn thành vế cuối khái niệm tư tưởng Hồ Chí Minh của Đại hội XI: tư tưởng Hồ Chí Minh “…”?",
+    "options": [
+     "mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi",
+     "đã dẫn dắt chúng ta trên mỗi chặng đường xây dựng đất nước",
+     "là ngọn cờ thắng lợi của cách mạng Việt Nam",
+     "là sức mạnh tập hợp và đoàn kết toàn dân tộc"
+    ],
+    "answer": 0,
+    "explanation": "Vế cuối khái niệm của Đại hội XI: tư tưởng Hồ Chí Minh “mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi”; các phương án còn lại là cách diễn đạt của Đại hội X. Căn cứ: Chương 1, mục I."
+   },
+   {
+    "id": "thay1-c1-19-b",
+    "prompt": "Khái niệm tư tưởng Hồ Chí Minh nêu trong giáo trình do Đại hội đại biểu toàn quốc lần thứ XI của Đảng đưa ra vào năm nào?",
+    "options": [
+     "Năm 2006",
+     "Năm 2001",
+     "Năm 2011",
+     "Năm 2016"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-08",
+    "prompt": "Cuối tháng 8/1945, Chủ tịch Hồ Chí Minh soạn thảo bản Tuyên ngôn Độc lập tại đâu?",
+    "options": [
+     "Nhà số 48 phố Hàng Ngang, Hà Nội",
+     "Nhà số 5D phố Hàm Long, Hà Nội",
+     "Đình Tân Trào, Sơn Dương, Tuyên Quang",
+     "Hang Cốc Bó, Pác Bó, Cao Bằng"
+    ],
+    "answer": 0,
+    "explanation": "Cuối tháng 8/1945, Chủ tịch Hồ Chí Minh ở và soạn thảo bản Tuyên ngôn Độc lập tại nhà số 48 phố Hàng Ngang, Hà Nội (nhà của gia đình ông Trịnh Văn Bô). Nguồn: Hồ Chí Minh – Biên niên tiểu sử, t.3."
+   },
+   {
+    "id": "thay1-ts-08-b",
+    "prompt": "Bản Tuyên ngôn Độc lập năm 1945 mở đầu bằng câu trích từ văn kiện nào?",
+    "options": [
+     "Hiến pháp năm 1787 của nước Mỹ",
+     "Tuyên ngôn Độc lập năm 1776 của nước Mỹ",
+     "Tuyên ngôn của Đảng Cộng sản năm 1848",
+     "Tuyên ngôn Nhân quyền và Dân quyền năm 1791 của Cách mạng Pháp"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-01",
+    "prompt": "Chủ tịch Hồ Chí Minh sinh ngày 19/5/1890 tại địa danh nào?",
+    "options": [
+     "Làng Kim Liên (làng Sen), xã Kim Liên, huyện Nam Đàn – quê nội",
+     "Làng Hoàng Trù (làng Chùa), xã Kim Liên, huyện Hưng Nguyên – quê ngoại",
+     "Làng Hoàng Trù (làng Chùa), xã Kim Liên, huyện Nam Đàn – quê ngoại",
+     "Làng Kim Liên (làng Sen), xã Kim Liên, huyện Thanh Chương – quê nội"
+    ],
+    "answer": 2,
+    "explanation": "Người sinh tại quê ngoại – làng Hoàng Trù (làng Chùa), xã Kim Liên, huyện Nam Đàn, tỉnh Nghệ An. Nguồn: Hồ Chí Minh – Biên niên tiểu sử, t.1; giáo trình nêu ngày sinh tại Chương 2, mục II.1."
+   },
+   {
+    "id": "thay1-ts-01-b",
+    "prompt": "Tên khai sinh của Chủ tịch Hồ Chí Minh là gì?",
+    "options": [
+     "Nguyễn Sinh Khiêm",
+     "Nguyễn Sinh Huy",
+     "Nguyễn Tất Thành",
+     "Nguyễn Sinh Cung"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-02",
+    "prompt": "Cụ Nguyễn Sinh Sắc, thân sinh của Chủ tịch Hồ Chí Minh, đỗ Phó bảng vào năm nào?",
+    "options": [
+     "1906",
+     "1894",
+     "1901",
+     "1909"
+    ],
+    "answer": 2,
+    "explanation": "Cụ Nguyễn Sinh Sắc đỗ Cử nhân năm 1894, đỗ Phó bảng năm 1901 (khoa Tân Sửu). Nguồn: Hồ Chí Minh – Biên niên tiểu sử, t.1; giáo trình nêu cụ đỗ phó bảng, làm Tri huyện Bình Khê (Chương 2, mục II.1)."
+   },
+   {
+    "id": "thay1-ts-02-b",
+    "prompt": "Năm 1909, cụ Nguyễn Sinh Sắc được bổ nhiệm làm Tri huyện ở huyện nào?",
+    "options": [
+     "Tuy Phước (Bình Định)",
+     "An Nhơn (Bình Định)",
+     "Bình Khê (Bình Định)",
+     "Bồng Sơn (Bình Định)"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-03",
+    "prompt": "Nguyễn Tất Thành rời bến cảng Nhà Rồng ra đi tìm đường cứu nước trên con tàu nào, vào ngày nào?",
+    "options": [
+     "Tàu Admiral Kersaint, ngày 5/6/1911",
+     "Tàu Amiral Latouche-Tréville, ngày 19/5/1911",
+     "Tàu Amiral Latouche-Tréville, ngày 5/6/1911",
+     "Tàu Amiral Latouche-Tréville, ngày 6/5/1911"
+    ],
+    "answer": 2,
+    "explanation": "Ngày 5/6/1911, Nguyễn Tất Thành rời bến Nhà Rồng trên tàu Amiral Latouche-Tréville. Căn cứ ngày đi: Chương 2, mục II.1; tên tàu: Hồ Chí Minh – Biên niên tiểu sử, t.1."
+   },
+   {
+    "id": "thay1-ts-03-b",
+    "prompt": "Khi xin làm phụ bếp trên tàu năm 1911, Nguyễn Tất Thành lấy tên là gì?",
+    "options": [
+     "Văn Ba",
+     "Tống Văn Sơ",
+     "Nguyễn Ái Quốc",
+     "Lý Thụy"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-04",
+    "prompt": "Ngày 18/6/1919, Nguyễn Ái Quốc gửi bản “Yêu sách của nhân dân An Nam” tới hội nghị nào?",
+    "options": [
+     "Hội nghị Quốc tế Nông dân",
+     "Đại hội V Quốc tế Cộng sản",
+     "Hội nghị Vécxây",
+     "Đại hội Tua của Đảng Xã hội Pháp"
+    ],
+    "answer": 2,
+    "explanation": "Ngày 18/6/1919, Người lấy tên Nguyễn Ái Quốc gửi Yêu sách của nhân dân An Nam tới Hội nghị Vécxây, đòi quyền tự do, dân chủ cho nhân dân Việt Nam. Căn cứ: Chương 2, mục II.2."
+   },
+   {
+    "id": "thay1-ts-04-b",
+    "prompt": "Tháng 7/1920, Nguyễn Ái Quốc đọc tác phẩm nào của V.I. Lênin?",
+    "options": [
+     "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+     "Bệnh ấu trĩ “tả khuynh” trong phong trào cộng sản",
+     "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa",
+     "Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-05",
+    "prompt": "Cuối tháng 1/1941, sau 30 năm hoạt động ở nước ngoài, Nguyễn Ái Quốc trở về nước, đặt chân đến địa danh nào?",
+    "options": [
+     "Pác Bó (Hà Quảng, Cao Bằng)",
+     "Lũng Cú (Đồng Văn, Hà Giang)",
+     "Tân Trào (Sơn Dương, Tuyên Quang)",
+     "Pác Bó (Trùng Khánh, Cao Bằng)"
+    ],
+    "answer": 0,
+    "explanation": "Cuối tháng 1/1941 (ngày 28/1), Người về nước, sống và làm việc tại Pác Bó (huyện Hà Quảng, tỉnh Cao Bằng). Căn cứ: Chương 2, mục II.5."
+   },
+   {
+    "id": "thay1-ts-05-b",
+    "prompt": "Hội nghị Trung ương 8 (5/1941) do Nguyễn Ái Quốc chủ trì đã quyết định thành lập tổ chức nào?",
+    "options": [
+     "Mặt trận Dân chủ Đông Dương",
+     "Mặt trận Phản đế Đông Dương",
+     "Mặt trận Liên Việt",
+     "Mặt trận Việt Minh"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-06",
+    "prompt": "Người bắt đầu sử dụng tên Hồ Chí Minh vào thời điểm nào?",
+    "options": [
+     "Tháng 8/1942, khi sang Trung Quốc tranh thủ sự giúp đỡ",
+     "Tháng 2/1941, khi về sống và làm việc tại Pác Bó",
+     "Tháng 6/1925, khi lập Hội Việt Nam Cách mạng Thanh niên",
+     "Tháng 9/1945, khi đọc bản Tuyên ngôn Độc lập"
+    ],
+    "answer": 0,
+    "explanation": "Tháng 8/1942, Người lấy tên Hồ Chí Minh sang Trung Quốc tranh thủ sự giúp đỡ quốc tế. Nguồn: Hồ Chí Minh – Biên niên tiểu sử, t.2."
+   },
+   {
+    "id": "thay1-ts-06-b",
+    "prompt": "Tập thơ Người viết trong thời gian bị chính quyền Tưởng Giới Thạch giam giữ (1942 - 1943) là tập thơ nào?",
+    "options": [
+     "Nhật ký trong tù",
+     "Đường Kách mệnh",
+     "Con rồng tre",
+     "Bản án chế độ thực dân Pháp"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay1-ts-07",
+    "prompt": "Chủ tịch Hồ Chí Minh từ trần vào ngày nào?",
+    "options": [
+     "2/9/1945",
+     "3/9/1969",
+     "2/9/1969",
+     "19/5/1969"
+    ],
+    "answer": 2,
+    "explanation": "Chủ tịch Hồ Chí Minh qua đời ngày 2/9/1969 (Chương 1, mục I); năm 1989, Bộ Chính trị công bố lại ngày mất, trước đó công bố là ngày 3/9/1969."
+   },
+   {
+    "id": "thay1-ts-07-b",
+    "prompt": "Chủ tịch Hồ Chí Minh bắt đầu viết bản Di chúc vào năm nào?",
+    "options": [
+     "1966",
+     "1969",
+     "1968",
+     "1965"
+    ],
+    "answer": 3,
+    "explanation": ""
+   }
+  ]
+ },
+ {
+  "id": "thay-2",
+  "title": "Người đi tìm hình của nước",
+  "subtitle": "Chương II: các mốc năm 1911–1941",
+  "questions": [
+   {
+    "id": "thay2-01",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Tất Thành lấy tên Văn Ba, làm phụ bếp trên tàu Amiral Latouche Tréville, ra đi tìm đường cứu nước.",
+    "options": [
+     "1909",
+     "1912",
+     "1911",
+     "1910"
+    ],
+    "answer": 2,
+    "explanation": "Ngày 5/6/1911, Nguyễn Tất Thành ra đi tìm con đường cứu nước, cứu dân."
+   },
+   {
+    "id": "thay2-02",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Người đến nơi đặt tượng Nữ thần Tự Do ở Mỹ, ghi lại suy ngẫm về sự bất bình đẳng giữa các chủng tộc.",
+    "options": [
+     "1911",
+     "1914",
+     "1912",
+     "1910"
+    ],
+    "answer": 2,
+    "explanation": "Năm 1912, tại Mỹ, Người ghi: “Ánh sáng trên đầu thần Tự Do tỏa rộng khắp trời xanh, còn dưới chân tượng thần Tự Do thì người da đen đang bị chà đạp…”"
+   },
+   {
+    "id": "thay2-03",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Người từ Anh trở lại Pháp, bắt đầu tham gia phong trào công nhân Pháp đấu tranh chống chủ nghĩa thực dân.",
+    "options": [
+     "1917",
+     "1916",
+     "1914",
+     "1918"
+    ],
+    "answer": 0,
+    "explanation": "Năm 1917, Người từ Anh trở lại Pháp, bắt đầu tham gia vào phong trào công nhân Pháp đấu tranh chống chủ nghĩa thực dân."
+   },
+   {
+    "id": "thay2-04",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc thay mặt những người Việt Nam yêu nước tại Pháp gửi Yêu sách của nhân dân An Nam tới Hội nghị Vécxây.",
+    "options": [
+     "1922",
+     "1918",
+     "1921",
+     "1919"
+    ],
+    "answer": 3,
+    "explanation": "Ngày 18/6/1919, Nguyễn Ái Quốc thay mặt những người Việt Nam yêu nước tại Pháp gửi Yêu sách của nhân dân An Nam tới Hội nghị Vécxây."
+   },
+   {
+    "id": "thay2-05",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm đánh dấu bước ngoặt quyết định trong tư tưởng Hồ Chí Minh: từ chủ nghĩa yêu nước đến với chủ nghĩa Mác – Lênin.",
+    "options": [
+     "1918",
+     "1917",
+     "1922",
+     "1920"
+    ],
+    "answer": 3,
+    "explanation": "Năm 1920 đánh dấu bước ngoặt quyết định trong tư tưởng Hồ Chí Minh, chuyển từ chủ nghĩa yêu nước đến với chủ nghĩa Mác – Lênin."
+   },
+   {
+    "id": "thay2-06",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc cùng các nhà cách mạng thuộc địa thành lập Hội Liên hiệp các dân tộc thuộc địa tại Pháp.",
+    "options": [
+     "1918",
+     "1920",
+     "1924",
+     "1921"
+    ],
+    "answer": 3,
+    "explanation": "Năm 1921, Nguyễn Ái Quốc tham gia thành lập Hội Liên hiệp các dân tộc thuộc địa, tập hợp lực lượng đấu tranh chống chủ nghĩa thực dân."
+   },
+   {
+    "id": "thay2-07",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm ra đời vở kịch trào phúng \"Con rồng tre\", vạch trần bản chất bù nhìn của vua Khải Định.",
+    "options": [
+     "1925",
+     "1920",
+     "1922",
+     "1919"
+    ],
+    "answer": 2,
+    "explanation": "Năm 1922, vở kịch trào phúng \"Con rồng tre\" ra đời nhằm vạch trần bản chất bù nhìn của vua Khải Định."
+   },
+   {
+    "id": "thay2-08",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc dự Đại hội lần thứ nhất Quốc tế Nông dân và được bầu vào Đoàn Chủ tịch.",
+    "options": [
+     "1920",
+     "1924",
+     "1923",
+     "1925"
+    ],
+    "answer": 2,
+    "explanation": "Tháng 6/1923, Người từ Pháp sang Liên Xô; tháng 10/1923, tại Đại hội lần thứ nhất Quốc tế Nông dân, Người được bầu vào Đoàn Chủ tịch."
+   },
+   {
+    "id": "thay2-09",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm thành lập tổ chức tiền thân quan trọng nhất chuẩn bị cho sự ra đời của Đảng, có cơ quan ngôn luận là báo Thanh niên.",
+    "options": [
+     "1925",
+     "1924",
+     "1926",
+     "1922"
+    ],
+    "answer": 0,
+    "explanation": "Tháng 6/1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên, ra báo Thanh niên làm cơ quan ngôn luận."
+   },
+   {
+    "id": "thay2-10",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm xuất bản tác phẩm Đường cách mệnh, tập hợp các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện ở Quảng Châu.",
+    "options": [
+     "1930",
+     "1925",
+     "1924",
+     "1927"
+    ],
+    "answer": 3,
+    "explanation": "Năm 1927, tác phẩm Đường cách mệnh được xuất bản, tập hợp các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện chính trị ở Quảng Châu."
+   },
+   {
+    "id": "thay2-11",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc chủ trì hội nghị chấm dứt cuộc khủng hoảng về đường lối cứu nước và tổ chức lãnh đạo cách mạng Việt Nam.",
+    "options": [
+     "1927",
+     "1931",
+     "1930",
+     "1932"
+    ],
+    "answer": 2,
+    "explanation": "Đầu năm 1930, Nguyễn Ái Quốc chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam, thông qua Cương lĩnh chính trị đầu tiên."
+   },
+   {
+    "id": "thay2-12",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Người trở lại Liên Xô, vào học Trường Quốc tế Lênin.",
+    "options": [
+     "1934",
+     "1935",
+     "1932",
+     "1937"
+    ],
+    "answer": 0,
+    "explanation": "Năm 1934, Người trở lại Liên Xô, vào học Trường Quốc tế Lênin."
+   },
+   {
+    "id": "thay2-13",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Người sử dụng bút danh Lin, dự Đại hội VII Quốc tế Cộng sản với tư cách đại biểu tư vấn.",
+    "options": [
+     "1936",
+     "1932",
+     "1935",
+     "1938"
+    ],
+    "answer": 2,
+    "explanation": "Năm 1935, Người sử dụng bút danh Lin và tham dự với tư cách là đại biểu tư vấn tại Đại hội VII Quốc tế Cộng sản."
+   },
+   {
+    "id": "thay2-14",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc gửi thư cho lãnh đạo Quốc tế Cộng sản xin về nước hoạt động, rồi rời Liên Xô sang Trung Quốc.",
+    "options": [
+     "1937",
+     "1938",
+     "1935",
+     "1939"
+    ],
+    "answer": 1,
+    "explanation": "Tháng 6/1938, Nguyễn Ái Quốc gửi thư cho lãnh đạo Quốc tế Cộng sản xin về nước; tháng 10/1938, Người rời Liên Xô sang Trung Quốc."
+   },
+   {
+    "id": "thay2-15",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc trở về Tổ quốc, trực tiếp lãnh đạo cách mạng Việt Nam.",
+    "options": [
+     "1941",
+     "1943",
+     "1938",
+     "1944"
+    ],
+    "answer": 0,
+    "explanation": "Cuối tháng 1/1941, Nguyễn Ái Quốc về nước, trực tiếp lãnh đạo cách mạng Việt Nam. Hành trình tìm đường cứu nước khép lại."
+   },
+   {
+    "id": "thay2-16",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Cách mạng Tháng Mười Nga thành công, ảnh hưởng sâu sắc tới nhận thức của Người về con đường giải phóng dân tộc.",
+    "options": [
+     "1918",
+     "1917",
+     "1920",
+     "1919"
+    ],
+    "answer": 1,
+    "explanation": "Năm 1917, Cách mạng Tháng Mười Nga thành công, mở ra thời đại mới và ảnh hưởng sâu sắc tới Hồ Chí Minh."
+   },
+   {
+    "id": "thay2-17",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc dự Đại hội ở thành phố Tua, bỏ phiếu tán thành Quốc tế Cộng sản, tham gia thành lập Đảng Cộng sản Pháp.",
+    "options": [
+     "1921",
+     "1919",
+     "1918",
+     "1920"
+    ],
+    "answer": 3,
+    "explanation": "Tại Đại hội ở thành phố Tua (25–30/12/1920), Nguyễn Ái Quốc bỏ phiếu tán thành Quốc tế Cộng sản, tham gia thành lập Đảng Cộng sản Pháp."
+   },
+   {
+    "id": "thay2-18",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm báo Le Paria (Người cùng khổ) ra số đầu tiên, do Nguyễn Ái Quốc làm chủ nhiệm kiêm chủ bút.",
+    "options": [
+     "1922",
+     "1925",
+     "1921",
+     "1923"
+    ],
+    "answer": 0,
+    "explanation": "Ngày 1/4/1922, báo Le Paria (Người cùng khổ) ra số đầu tiên tại Pari, do Nguyễn Ái Quốc làm chủ nhiệm kiêm chủ bút."
+   },
+   {
+    "id": "thay2-19",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc phát biểu tại Đại hội V Quốc tế Cộng sản về mối quan hệ giữa cách mạng vô sản và cách mạng thuộc địa.",
+    "options": [
+     "1927",
+     "1924",
+     "1922",
+     "1923"
+    ],
+    "answer": 1,
+    "explanation": "Năm 1924, tại Đại hội V Quốc tế Cộng sản, Người nói: “Vận mệnh của giai cấp vô sản thế giới... gắn chặt với vận mệnh của giai cấp bị áp bức ở các thuộc địa”."
+   },
+   {
+    "id": "thay2-20",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc từ Liên Xô đến Quảng Châu (Trung Quốc) với tên gọi Lý Thụy.",
+    "options": [
+     "1924",
+     "1926",
+     "1922",
+     "1923"
+    ],
+    "answer": 0,
+    "explanation": "Cuối năm 1924, Nguyễn Ái Quốc đến Quảng Châu (Trung Quốc), đẩy mạnh hoạt động lý luận chính trị, tổ chức, chuẩn bị cho việc thành lập Đảng."
+   },
+   {
+    "id": "thay2-21",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm tác phẩm Bản án chế độ thực dân Pháp được xuất bản lần đầu tiên ở Pari.",
+    "options": [
+     "1925",
+     "1927",
+     "1924",
+     "1928"
+    ],
+    "answer": 0,
+    "explanation": "Năm 1925, tác phẩm Bản án chế độ thực dân Pháp được xuất bản lần đầu tiên ở Pari, tố cáo tội ác của chủ nghĩa thực dân."
+   },
+   {
+    "id": "thay2-22",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc từ châu Âu sang Thái Lan (Xiêm), hoạt động trong phong trào Việt kiều với tên gọi Thầu Chín.",
+    "options": [
+     "1927",
+     "1928",
+     "1926",
+     "1925"
+    ],
+    "answer": 1,
+    "explanation": "Năm 1928, Nguyễn Ái Quốc từ châu Âu sang Thái Lan (Xiêm), hoạt động trong phong trào Việt kiều, giáo dục tinh thần yêu nước cho kiều bào."
+   },
+   {
+    "id": "thay2-23",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm ở Việt Nam xuất hiện ba tổ chức cộng sản.",
+    "options": [
+     "1929",
+     "1932",
+     "1928",
+     "1927"
+    ],
+    "answer": 0,
+    "explanation": "Năm 1929, ở Việt Nam xuất hiện ba tổ chức cộng sản; yêu cầu hợp nhất thành một đảng duy nhất trở nên cấp thiết."
+   },
+   {
+    "id": "thay2-24",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc bị chính quyền Anh bắt giam ở Hồng Kông (vụ án Tống Văn Sơ).",
+    "options": [
+     "1932",
+     "1933",
+     "1931",
+     "1930"
+    ],
+    "answer": 2,
+    "explanation": "Tháng 6/1931, Nguyễn Ái Quốc bị chính quyền Anh bắt giam ở Hồng Kông, gắn với vụ án Tống Văn Sơ."
+   },
+   {
+    "id": "thay2-25",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc đến Côn Minh (Trung Quốc), cuối năm về gần biên giới Việt – Trung, liên lạc với Trung ương Đảng.",
+    "options": [
+     "1940",
+     "1937",
+     "1943",
+     "1939"
+    ],
+    "answer": 0,
+    "explanation": "Năm 1940, Nguyễn Ái Quốc đến Côn Minh; tháng 12/1940, Người về gần biên giới Việt Nam – Trung Quốc, liên lạc với Trung ương Đảng Cộng sản Đông Dương."
+   },
+   {
+    "id": "thay2-26",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm thành lập Mặt trận Việt Nam Độc lập đồng minh (Việt Minh) theo sáng kiến của Nguyễn Ái Quốc.",
+    "options": [
+     "1944",
+     "1939",
+     "1941",
+     "1943"
+    ],
+    "answer": 2,
+    "explanation": "Ngày 19/5/1941, Mặt trận Việt Nam Độc lập đồng minh (gọi tắt là Việt Minh) được thành lập theo sáng kiến của Nguyễn Ái Quốc."
+   },
+   {
+    "id": "thay2-27",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin.",
+    "options": [
+     "1922",
+     "1920",
+     "1917",
+     "1921"
+    ],
+    "answer": 1,
+    "explanation": "Tháng 7/1920, Nguyễn Ái Quốc đọc Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin, tìm thấy con đường cách mạng vô sản."
+   },
+   {
+    "id": "thay2-28",
+    "prompt": "Chọn năm đúng cho mốc sau: Năm Nguyễn Ái Quốc chủ trì Hội nghị Trung ương tại Pác Bó, khẳng định: “Trong lúc này quyền lợi dân tộc giải phóng cao hơn hết thảy”.",
+    "options": [
+     "1939",
+     "1941",
+     "1938",
+     "1942"
+    ],
+    "answer": 1,
+    "explanation": "Tháng 5/1941, tại Pác Bó (Cao Bằng), Nguyễn Ái Quốc chủ trì Hội nghị Ban Chấp hành Trung ương Đảng, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu."
+   },
+   {
+    "id": "thay2-final",
+    "prompt": "Con tàu đã về đến Tổ quốc. Nhưng hình của nước (bản đồ Việt Nam) đang thiếu gì?",
+    "options": [
+     "Quần đảo Hoàng Sa và đảo Phú Quốc",
+     "Quần đảo Hoàng Sa và quần đảo Trường Sa",
+     "Đảo Phú Quốc và Côn Đảo",
+     "Quần đảo Trường Sa và Côn Đảo"
+    ],
+    "answer": 1,
+    "explanation": "Quần đảo Hoàng Sa và quần đảo Trường Sa là bộ phận lãnh thổ không thể tách rời của Việt Nam. Bản đồ Tổ quốc chỉ trọn vẹn khi có đủ hai quần đảo."
+   }
+  ]
+ },
+ {
+  "id": "thay-3",
+  "title": "Sứ Mệnh Thời Đại",
+  "subtitle": "Chương III: độc lập dân tộc và CNXH",
+  "questions": [
+   {
+    "id": "thay3-mattham-01",
+    "prompt": "Năm 1919, thay mặt những người Việt Nam yêu nước, Hồ Chí Minh gửi tới Hội nghị Vécxây văn kiện nào?",
+    "options": [
+     "Bản án chế độ thực dân Pháp",
+     "Bản Yêu sách của nhân dân An Nam",
+     "Tuyên ngôn của Hội Liên hiệp thuộc địa",
+     "Chánh cương vắn tắt của Đảng"
+    ],
+    "answer": 1,
+    "explanation": "Bản Yêu sách gồm 8 điểm, đòi quyền bình đẳng về mặt pháp lý và các quyền tự do, dân chủ của người dân Đông Dương (Giáo trình, chương 3, mục I.1.a)."
+   },
+   {
+    "id": "thay3-mattham-02",
+    "prompt": "Hồ Chí Minh căn cứ vào những bản tuyên ngôn nào để khẳng định quyền bình đẳng, quyền sống, quyền sung sướng và quyền tự do của các dân tộc?",
+    "options": [
+     "Tuyên ngôn của Hội Liên hiệp thuộc địa năm 1921 và Tuyên ngôn độc lập của Mỹ năm 1776",
+     "Tuyên ngôn nhân quyền và dân quyền của Pháp năm 1791 và Tuyên ngôn của Đảng Cộng sản năm 1848",
+     "Tuyên ngôn độc lập của Mỹ năm 1776 và Tuyên ngôn nhân quyền và dân quyền của Pháp năm 1791",
+     "Tuyên ngôn của Đảng Cộng sản năm 1848 và Tuyên ngôn độc lập của Mỹ năm 1776"
+    ],
+    "answer": 2,
+    "explanation": "Từ quyền con người ghi trong hai bản tuyên ngôn của cách mạng Mỹ và cách mạng Pháp, Người khẳng định quyền của các dân tộc (Giáo trình, chương 3, mục I.1.a)."
+   },
+   {
+    "id": "thay3-mattham-03",
+    "prompt": "Chân lý “Không có gì quý hơn độc lập, tự do” được Hồ Chí Minh nêu ra trong văn kiện nào?",
+    "options": [
+     "Di chúc (năm 1969)",
+     "Lời kêu gọi toàn quốc kháng chiến (19/12/1946)",
+     "Tuyên ngôn độc lập (2/9/1945)",
+     "Lời kêu gọi đồng bào và chiến sĩ cả nước (17/7/1966)"
+    ],
+    "answer": 3,
+    "explanation": "Khi đế quốc Mỹ mở rộng chiến tranh ở cả hai miền Nam, Bắc, Người nêu lên chân lý thời đại này (Giáo trình, chương 3, mục I.1.a)."
+   },
+   {
+    "id": "thay3-mattham-04",
+    "prompt": "Câu “Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì” thể hiện quan điểm nào của Hồ Chí Minh?",
+    "options": [
+     "Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để",
+     "Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ",
+     "Độc lập dân tộc phải gắn liền với tự do, hạnh phúc của nhân dân",
+     "Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của các dân tộc"
+    ],
+    "answer": 2,
+    "explanation": "Với Hồ Chí Minh, độc lập dân tộc phải đem lại tự do, cơm no, áo ấm, hạnh phúc cho nhân dân (Giáo trình, chương 3, mục I.1.b)."
+   },
+   {
+    "id": "thay3-mattham-05",
+    "prompt": "Câu “Đồng bào Nam Bộ là dân nước Việt Nam. Sông có thể cạn, núi có thể mòn, song chân lý đó không bao giờ thay đổi” thể hiện quan điểm nào của Hồ Chí Minh?",
+    "options": [
+     "Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ",
+     "Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của các dân tộc",
+     "Độc lập dân tộc phải gắn liền với tự do, hạnh phúc của nhân dân",
+     "Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để"
+    ],
+    "answer": 0,
+    "explanation": "Câu nói trong Thư gửi đồng bào Nam Bộ (năm 1946), khi thực dân Pháp bày ra cái gọi là “Nam Kỳ tự trị” (Giáo trình, chương 3, mục I.1.d)."
+   },
+   {
+    "id": "thay3-mattham-06",
+    "prompt": "Nhận định: độc lập mà không có quyền tự quyết về ngoại giao, không có quân đội riêng, không có nền tài chính riêng thì chẳng có ý nghĩa gì, thể hiện quan điểm nào của Hồ Chí Minh?",
+    "options": [
+     "Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để",
+     "Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ",
+     "Độc lập dân tộc phải gắn liền với tự do, hạnh phúc của nhân dân",
+     "Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của các dân tộc"
+    ],
+    "answer": 0,
+    "explanation": "Thực dân, đế quốc hay dựng chính phủ bù nhìn, tuyên truyền thứ “độc lập tự do” giả hiệu; Người đòi độc lập thật sự trên tất cả các lĩnh vực (Giáo trình, chương 3, mục I.1.c)."
+   },
+   {
+    "id": "thay3-mattham-07",
+    "prompt": "Câu “Không! Chúng ta thà hy sinh tất cả, chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ” trích từ văn kiện nào?",
+    "options": [
+     "Thư gửi đồng bào Nam Bộ (năm 1946)",
+     "Lời kêu gọi toàn quốc kháng chiến (19/12/1946)",
+     "Tuyên ngôn độc lập (2/9/1945)",
+     "Lời kêu gọi Liên hợp quốc (năm 1946)"
+    ],
+    "answer": 1,
+    "explanation": "Khi thực dân Pháp xâm lược Việt Nam lần thứ hai, Người ra lời hiệu triệu bảo vệ nền độc lập vừa giành được (Giáo trình, chương 3, mục I.1.a)."
+   },
+   {
+    "id": "thay3-mattham-08",
+    "prompt": "Trong Chánh cương vắn tắt của Đảng (năm 1930), Hồ Chí Minh xác định mục tiêu chính trị của Đảng là gì?",
+    "options": [
+     "Bỏ sưu thuế cho dân cày nghèo, thi hành luật ngày làm 8 giờ",
+     "Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập",
+     "Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công, chia cho dân cày nghèo",
+     "Thủ tiêu hết các thứ quốc trái, thâu hết sản nghiệp lớn của tư bản đế quốc"
+    ],
+    "answer": 1,
+    "explanation": "Mục tiêu chính trị gồm: “a) Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến. b) Làm cho nước Nam được hoàn toàn độc lập” (Giáo trình, chương 3, mục I.1.a)."
+   },
+   {
+    "id": "thay3-camap-01",
+    "prompt": "Luận điệu của thực dân: “Nước Pháp mang sứ mệnh khai hóa văn minh tới Đông Dương.” Tác phẩm nào của Nguyễn Ái Quốc vạch trần bản chất thật đằng sau chiêu bài “khai hóa văn minh” của thực dân Pháp?",
+    "options": [
+     "Con đường dẫn tôi đến chủ nghĩa Lênin",
+     "Bản án chế độ thực dân Pháp",
+     "Chánh cương vắn tắt của Đảng",
+     "Đường Kách mệnh"
+    ],
+    "answer": 1,
+    "explanation": "Bản án chế độ thực dân Pháp (1925) tố cáo tội ác áp bức, bóc lột của thực dân ở các thuộc địa (Nguồn: Hồ Chí Minh Toàn tập, t.2)."
+   },
+   {
+    "id": "thay3-camap-02",
+    "prompt": "Luận điệu của thực dân: “Chính quyền thuộc địa mở đại lý rượu và thuốc phiện để phục vụ nhu cầu của dân bản xứ.” Theo Nguyễn Ái Quốc, thực dân đầu độc nhân dân An Nam bằng những thứ gì để dễ bề bóc lột?",
+    "options": [
+     "Rượu và thuốc phiện",
+     "Muối và thuế thân",
+     "Sưu dịch và thuế điền",
+     "Phu phen và tạp dịch"
+    ],
+    "answer": 0,
+    "explanation": "Người viết: bọn “cá mập” của nền văn minh đầu độc nhân dân An Nam bằng rượu và thuốc phiện (Nguồn: Hồ Chí Minh Toàn tập, t.2, tr.97)."
+   },
+   {
+    "id": "thay3-camap-03",
+    "prompt": "Luận điệu của thực dân: “Trường học ở thuộc địa đã đủ cho người bản xứ, học nhiều chỉ thêm nguy hiểm.” Nguyễn Ái Quốc gọi chính sách giáo dục, văn hóa của thực dân ở thuộc địa là gì?",
+    "options": [
+     "Chính sách chia để trị",
+     "Chính sách “dùng người Việt trị người Việt”",
+     "Chính sách đồng hóa",
+     "Chính sách ngu dân"
+    ],
+    "answer": 3,
+    "explanation": "Nguyễn Ái Quốc viết: “Làm cho dân ngu để dễ trị, đó là chính sách mà các nhà cầm quyền ở các thuộc địa của chúng ta ưa dùng nhất” (Nguồn: bài Chính sách ngu dân, Hồ Chí Minh Toàn tập, t.2)."
+   },
+   {
+    "id": "thay3-camap-04",
+    "prompt": "Luận điệu của thực dân: “Chế độ thuộc địa được lập ra để bảo hộ người bản xứ.” Theo Hồ Chí Minh, “Chế độ thực dân, tự bản thân nó, đã là …” điều gì?",
+    "options": [
+     "một hành động bạo lực của kẻ mạnh đối với kẻ yếu rồi",
+     "con rắn độc có nọc độc tập trung ở các thuộc địa",
+     "một con đỉa có một cái vòi bám vào giai cấp vô sản",
+     "cuộc “cách mệnh không đến nơi” của giai cấp tư sản"
+    ],
+    "answer": 0,
+    "explanation": "Vì chế độ thực dân tự nó là bạo lực, muốn giành độc lập phải dùng bạo lực cách mạng chống lại bạo lực phản cách mạng (Giáo trình, chương 3, mục I.2.đ)."
+   },
+   {
+    "id": "thay3-camap-05",
+    "prompt": "Luận điệu của thực dân: “Được sang Pháp bảo vệ chính quốc là một vinh dự lớn của người bản xứ.” Trong Bản án chế độ thực dân Pháp, Nguyễn Ái Quốc gọi việc bắt người thuộc địa sang làm bia đỡ đạn ở chiến trường châu Âu là gì?",
+    "options": [
+     "Thuế điền",
+     "Thuế muối",
+     "Thuế thân",
+     "Thuế máu"
+    ],
+    "answer": 3,
+    "explanation": "Chương I của Bản án chế độ thực dân Pháp mang tên “Thuế máu” (Nguồn: Hồ Chí Minh Toàn tập, t.2)."
+   },
+   {
+    "id": "thay3-camap-06",
+    "prompt": "Luận điệu của thực dân: “Ở thuộc địa, xung đột chủ yếu chỉ là chuyện giàu nghèo trong nội bộ người bản xứ.” Đầu thế kỷ XX, mâu thuẫn mới nào trong xã hội Việt Nam đòi hỏi phải đặt nhiệm vụ giải phóng dân tộc lên hàng đầu?",
+    "options": [
+     "Mâu thuẫn giữa giai cấp tư sản với giai cấp vô sản ở chính quốc",
+     "Mâu thuẫn giữa giai cấp công nhân Việt Nam với giai cấp tư sản",
+     "Mâu thuẫn giữa toàn thể nhân dân Việt Nam với thực dân Pháp",
+     "Mâu thuẫn giữa giai cấp nông dân với địa chủ phong kiến"
+    ],
+    "answer": 2,
+    "explanation": "Dưới ách thực dân, mâu thuẫn giữa toàn thể nhân dân Việt Nam với thực dân Pháp nổi lên gay gắt (Giáo trình, chương 2, mục I.1.a)."
+   },
+   {
+    "id": "thay3-dieuhau-01",
+    "prompt": "Xuất phát từ một nước thuộc địa, Hồ Chí Minh đặt nhiệm vụ nào lên hàng đầu?",
+    "options": [
+     "Chống phong kiến, mang lại ruộng đất cho nông dân",
+     "Thực hiện khẩu hiệu “người cày có ruộng”",
+     "Xóa bỏ tàn tích của chế độ xã hội cũ",
+     "Chống đế quốc, giải phóng dân tộc"
+    ],
+    "answer": 3,
+    "explanation": "Người không coi hai nhiệm vụ chống đế quốc và chống phong kiến phải thực hiện ngang nhau, mà đặt lên hàng đầu nhiệm vụ chống đế quốc, giải phóng dân tộc (Giáo trình, chương 3, mục I.2.a)."
+   },
+   {
+    "id": "thay3-dieuhau-02",
+    "prompt": "Theo Hồ Chí Minh, ở Việt Nam và các nước thuộc địa, con đường giải phóng phải đi theo trình tự nào?",
+    "options": [
+     "Giải phóng giai cấp – giải phóng dân tộc – giải phóng xã hội – giải phóng con người",
+     "Giải phóng xã hội – giải phóng dân tộc – giải phóng giai cấp – giải phóng con người",
+     "Giải phóng giai cấp – giải phóng xã hội – giải phóng dân tộc – giải phóng con người",
+     "Giải phóng dân tộc – giải phóng xã hội – giải phóng giai cấp – giải phóng con người"
+    ],
+    "answer": 3,
+    "explanation": "Trình tự giải phóng giai cấp đi trước là con đường ở châu Âu theo C. Mác và Ph. Ăngghen; ở thuộc địa, giải phóng dân tộc là trước hết, trên hết (Giáo trình, chương 3, mục I.2.a)."
+   },
+   {
+    "id": "thay3-dieuhau-03",
+    "prompt": "Nguyễn Ái Quốc nhận xét chủ trương dựa vào Nhật để đánh Pháp của Phan Bội Châu như thế nào?",
+    "options": [
+     "Chẳng khác gì “đưa hổ cửa trước, rước beo cửa sau”",
+     "Chẳng khác gì “xin giặc rủ lòng thương”",
+     "Chẳng khác gì cuộc “cách mệnh không đến nơi”",
+     "Chẳng khác gì “đánh chết rắn đằng đuôi”"
+    ],
+    "answer": 0,
+    "explanation": "Người khâm phục tinh thần yêu nước của cụ Phan nhưng không tán thành việc trông cậy vào ngoại bang (Nguồn: Trần Dân Tiên, Những mẩu chuyện về đời hoạt động của Hồ Chủ tịch)."
+   },
+   {
+    "id": "thay3-dieuhau-04",
+    "prompt": "Nguyễn Ái Quốc nhận xét chủ trương dựa vào Pháp để cải lương của Phan Châu Trinh như thế nào?",
+    "options": [
+     "Chẳng khác gì cuộc “cách mệnh không đến nơi”",
+     "Chẳng khác gì “xin giặc rủ lòng thương”",
+     "Chẳng khác gì “đánh chết rắn đằng đuôi”",
+     "Chẳng khác gì “đưa hổ cửa trước, rước beo cửa sau”"
+    ],
+    "answer": 1,
+    "explanation": "Người khâm phục lòng yêu nước của cụ Phan nhưng chỉ ra rằng trông chờ thực dân cải cách thì không thể giải phóng dân tộc (Nguồn: Trần Dân Tiên, Những mẩu chuyện về đời hoạt động của Hồ Chủ tịch)."
+   },
+   {
+    "id": "thay3-dieuhau-05",
+    "prompt": "Vì sao Hồ Chí Minh không chọn con đường cách mạng tư sản?",
+    "options": [
+     "Vì đó là “cách mệnh không đến nơi”: trong thì tước lục công nông, ngoài thì áp bức thuộc địa",
+     "Vì các cuộc khởi nghĩa vũ trang dưới ngọn cờ “Cần Vương” cuối cùng đều thất bại",
+     "Vì các phong trào Đông Du và Duy Tân theo khuynh hướng dân chủ tư sản đều thất bại",
+     "Vì Quốc tế Cộng sản cho rằng cách mạng thuộc địa phải phụ thuộc vào cách mạng chính quốc"
+    ],
+    "answer": 0,
+    "explanation": "Người viết: “Cách mệnh Pháp cũng như cách mệnh Mỹ, nghĩa là cách mệnh tư bản, cách mệnh không đến nơi, tiếng là cộng hoà và dân chủ, kỳ thực trong thì nó tước lục công nông, ngoài thì nó áp bức thuộc địa” (Giáo trình, chương 3, mục I.2.a)."
+   },
+   {
+    "id": "thay3-dieuhau-06",
+    "prompt": "Năm 1917, sự kiện nào ảnh hưởng sâu sắc tới Hồ Chí Minh trong việc lựa chọn con đường cứu nước?",
+    "options": [
+     "Chiến tranh thế giới thứ nhất kết thúc",
+     "Hội nghị Vécxây được triệu tập",
+     "Quốc tế Cộng sản được thành lập",
+     "Cách mạng Tháng Mười Nga thắng lợi"
+    ],
+    "answer": 3,
+    "explanation": "Người cho rằng: “Trong thế giới bây giờ chỉ có cách mệnh Nga là đã thành công, và thành công đến nơi” (Giáo trình, chương 3, mục I.2.a)."
+   },
+   {
+    "id": "thay3-dieuhau-07",
+    "prompt": "Sự kiện nào giúp Hồ Chí Minh tìm thấy con đường cứu nước, giải phóng dân tộc: con đường cách mạng vô sản?",
+    "options": [
+     "Đọc bản Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa của V.I. Lênin (năm 1920)",
+     "Thành lập Hội Việt Nam Cách mạng Thanh niên, ra báo Thanh niên (năm 1925)",
+     "Gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Vécxây (năm 1919)",
+     "Tham gia phong trào công nhân Pháp đấu tranh chống chủ nghĩa thực dân (năm 1917)"
+    ],
+    "answer": 0,
+    "explanation": "Người kể lại: “Luận cương của Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao!” (Giáo trình, chương 3, mục I.2.a)."
+   },
+   {
+    "id": "thay3-dieuhau-08",
+    "prompt": "Cụm từ nào hoàn thành câu của Hồ Chí Minh: “Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường …”?",
+    "options": [
+     "cách mạng dân tộc dân chủ nhân dân",
+     "cách mạng xã hội chủ nghĩa",
+     "cách mạng vô sản",
+     "cách mạng tư sản dân quyền"
+    ],
+    "answer": 2,
+    "explanation": "Đây là con đường cách mạng triệt để nhất, phù hợp với yêu cầu của cách mạng Việt Nam và xu thế phát triển của thời đại (Giáo trình, chương 3, mục I.2.a)."
+   },
+   {
+    "id": "thay3-dieuhau-09",
+    "prompt": "Theo Hồ Chí Minh, “Trong thế giới bây giờ chỉ có …” nào “là đã thành công, và thành công đến nơi”?",
+    "options": [
+     "cách mệnh Nga",
+     "cách mệnh Mỹ",
+     "cách mệnh Tân Hợi",
+     "cách mệnh Pháp"
+    ],
+    "answer": 0,
+    "explanation": "Thành công đến nơi nghĩa là dân chúng được hưởng hạnh phúc tự do, bình đẳng thật (Giáo trình, chương 3, mục I.2.a)."
+   },
+   {
+    "id": "thay3-bachtuoc-01",
+    "prompt": "Trong tác phẩm Đường Kách mệnh (1927), câu “Dân khí mạnh thì quân lính nào, súng ống nào cũng không chống lại nổi” nhấn mạnh điều gì?",
+    "options": [
+     "Vai trò lãnh đạo quyết định của Đảng cách mệnh",
+     "Vị trí của công nông là người chủ, là gốc cách mệnh",
+     "Sức mạnh to lớn của quần chúng nhân dân khi được giác ngộ, tập hợp",
+     "Sự liên lạc với các dân tộc bị áp bức và vô sản mọi nơi"
+    ],
+    "answer": 2,
+    "explanation": "Người luôn tin vào sức mạnh của nhân dân: cách mệnh là việc chung cả dân chúng chứ không phải việc một hai người (Nguồn: Đường Kách mệnh, 1927; Hồ Chí Minh Toàn tập, t.2)."
+   },
+   {
+    "id": "thay3-bachtuoc-02",
+    "prompt": "Trong tác phẩm Đường Kách mệnh, những ai được xem là “bầu bạn cách mệnh” của công nông?",
+    "options": [
+     "Công nhân và dân cày nghèo",
+     "Học trò, nhà buôn nhỏ, điền chủ nhỏ",
+     "Phú nông, trung, tiểu địa chủ",
+     "Tư sản mại bản và đại địa chủ"
+    ],
+    "answer": 1,
+    "explanation": "Ba hạng ấy cũng bị tư bản áp bức, song không cực khổ bằng công nông, nên chỉ là bầu bạn cách mệnh của công nông (Nguồn: Đường Kách mệnh, Hồ Chí Minh Toàn tập, t.2)."
+   },
+   {
+    "id": "thay3-bachtuoc-03",
+    "prompt": "Trong tác phẩm Đường Kách mệnh (1927), Hồ Chí Minh khẳng định cách mệnh trước hết phải có cái gì?",
+    "options": [
+     "Lực lượng vũ trang",
+     "Mặt trận dân tộc thống nhất",
+     "Khối liên minh công - nông",
+     "Đảng cách mệnh"
+    ],
+    "answer": 3,
+    "explanation": "“Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với các dân tộc bị áp bức và vô sản giai cấp mọi nơi” (Giáo trình, chương 3, mục I.2.b)."
+   },
+   {
+    "id": "thay3-bachtuoc-04",
+    "prompt": "Cụm từ nào hoàn thành câu trong Đường Kách mệnh: “Đảng có vững cách mệnh mới thành công, cũng như …”?",
+    "options": [
+     "cây phải có gốc, không có gốc thì cây héo",
+     "sông thì có nguồn mới có nước",
+     "người cầm lái có vững thuyền mới chạy",
+     "ngọc càng mài càng sáng"
+    ],
+    "answer": 2,
+    "explanation": "Hình ảnh người cầm lái thể hiện vai trò lãnh đạo quyết định của Đảng (Giáo trình, chương 3, mục I.2.b và II.2.b). Các phương án còn lại là những câu nói khác của Hồ Chí Minh."
+   },
+   {
+    "id": "thay3-bachtuoc-05",
+    "prompt": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc phải dựa trên lực lượng nào?",
+    "options": [
+     "Liên minh công nhân – nông dân – trí thức, lấy trí thức làm nòng cốt",
+     "Giai cấp vô sản ở chính quốc và các dân tộc bị áp bức",
+     "Đại đoàn kết toàn dân tộc, lấy liên minh công - nông làm nền tảng",
+     "Giai cấp công nhân và đội tiên phong của giai cấp công nhân"
+    ],
+    "answer": 2,
+    "explanation": "Người khẳng định: “cách mệnh là việc chung cả dân chúng chứ không phải việc một hai người” (Giáo trình, chương 3, mục I.2.c)."
+   },
+   {
+    "id": "thay3-bachtuoc-06",
+    "prompt": "Cụm từ nào hoàn thành câu của Hồ Chí Minh: “cách mệnh là việc chung cả dân chúng chứ không phải việc …”?",
+    "options": [
+     "một hai người",
+     "riêng tầng lớp trí thức",
+     "riêng giai cấp công nhân",
+     "riêng các bậc tiền bối"
+    ],
+    "answer": 0,
+    "explanation": "Vì vậy phải tập hợp và đoàn kết toàn dân thì cách mạng mới thành công (Giáo trình, chương 3, mục I.2.c)."
+   },
+   {
+    "id": "thay3-bachtuoc-07",
+    "prompt": "Trong Lời kêu gọi toàn quốc kháng chiến (tháng 12/1946), Hồ Chí Minh kêu gọi ai đứng lên đánh thực dân Pháp?",
+    "options": [
+     "Hễ là người Việt Nam thì phải đứng lên",
+     "Thanh niên, học sinh, sinh viên cả nước",
+     "Đảng viên và cán bộ các cấp",
+     "Giai cấp công nhân và giai cấp nông dân"
+    ],
+    "answer": 0,
+    "explanation": "Người viết: “Bất kỳ đàn ông, đàn bà, bất kỳ người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ quốc” (Giáo trình, chương 3, mục I.2.c)."
+   },
+   {
+    "id": "thay3-bachtuoc-08",
+    "prompt": "Theo Sách lược vắn tắt của Đảng (1930), đối với phú nông, trung, tiểu địa chủ và tư sản Việt Nam mà chưa rõ mặt phản cách mạng thì Đảng phải làm gì?",
+    "options": [
+     "Phải thu phục đại bộ phận để làm lực lượng nòng cốt",
+     "Phải liên lạc để lôi kéo họ về phía vô sản giai cấp",
+     "Phải dựa vào họ để làm thổ địa cách mạng",
+     "Phải lợi dụng, ít ra cũng làm cho họ trung lập"
+    ],
+    "answer": 3,
+    "explanation": "Sách lược vắn tắt xác định: liên lạc với tiểu tư sản, trí thức, trung nông; dựa vào dân cày nghèo; còn với phú nông, trung, tiểu địa chủ và tư sản chưa rõ mặt phản cách mạng thì lợi dụng, ít ra cũng làm cho họ trung lập (Giáo trình, chương 3, mục I.2.c)."
+   },
+   {
+    "id": "thay3-bachtuoc-09",
+    "prompt": "Khi xác định lực lượng cách mạng là toàn dân, Hồ Chí Minh lưu ý không được quên công nông là gì?",
+    "options": [
+     "Đội tiên phong của dân tộc",
+     "Người chủ cách mệnh, là gốc cách mệnh",
+     "Lực lượng trung lập cần tranh thủ",
+     "Bạn đồng minh của cách mệnh"
+    ],
+    "answer": 1,
+    "explanation": "Công nông đông đảo nhất, bị bóc lột nặng nề nhất nên “lòng cách mệnh càng bền, chí cách mệnh càng quyết” (Giáo trình, chương 3, mục I.2.c)."
+   },
+   {
+    "id": "thay3-bachtuoc-10",
+    "prompt": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam là đội tiên phong của giai cấp nào?",
+    "options": [
+     "Giai cấp nông dân",
+     "Giai cấp tư sản dân tộc",
+     "Giai cấp công nhân",
+     "Tầng lớp tiểu tư sản"
+    ],
+    "answer": 2,
+    "explanation": "Đảng vừa là đội tiên phong của giai cấp công nhân vừa là đội tiên phong của nhân dân lao động, đồng thời là Đảng của cả dân tộc Việt Nam (Giáo trình, chương 3, mục I.2.b)."
+   },
+   {
+    "id": "thay3-dia-01",
+    "prompt": "Trong kháng chiến chống thực dân Pháp, Đảng do Hồ Chí Minh làm lãnh tụ đã đề ra đường lối kháng chiến như thế nào?",
+    "options": [
+     "Kháng chiến lâu dài, toàn dân, toàn diện, tự lực cánh sinh",
+     "Tổng khởi nghĩa, chủ yếu dựa vào lực lượng chính trị",
+     "Chủ động, sáng tạo, giành thắng lợi trước cách mạng chính quốc",
+     "Kết hợp đấu tranh chính trị với đấu tranh nghị trường"
+    ],
+    "answer": 0,
+    "explanation": "Từ năm 1946 đến năm 1954, Hồ Chí Minh là linh hồn của cuộc kháng chiến chống thực dân Pháp (Giáo trình, chương 2, mục Thời kỳ 1941 - 1969)."
+   },
+   {
+    "id": "thay3-dia-02",
+    "prompt": "Cụm từ nào hoàn thành câu: “Chủ nghĩa tư bản là một con đỉa có một cái vòi bám vào giai cấp vô sản ở chính quốc và một cái vòi khác bám vào …”?",
+    "options": [
+     "nhân dân các nước phụ thuộc",
+     "giai cấp tư sản ở thuộc địa",
+     "giai cấp nông dân ở chính quốc",
+     "giai cấp vô sản ở thuộc địa"
+    ],
+    "answer": 3,
+    "explanation": "Hình ảnh trong tác phẩm Bản án chế độ thực dân Pháp (1925) (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-dia-03",
+    "prompt": "Theo Hồ Chí Minh, muốn giết con đỉa hai vòi thì phải làm gì?",
+    "options": [
+     "Cắt một vòi rồi chờ vòi kia yếu đi",
+     "Cắt vòi bám vào thuộc địa trước",
+     "Đồng thời cắt cả hai vòi",
+     "Cắt vòi bám vào chính quốc trước"
+    ],
+    "answer": 2,
+    "explanation": "“Nếu người ta chỉ cắt một vòi thôi, thì cái vòi còn lại kia vẫn tiếp tục hút máu của giai cấp vô sản, con vật vẫn tiếp tục sống và cái vòi bị cắt đứt lại sẽ mọc ra” (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-dia-04",
+    "prompt": "Theo Hồ Chí Minh, cách mạng thuộc địa và cách mạng vô sản ở chính quốc có mối quan hệ như thế nào?",
+    "options": [
+     "Cách mạng thuộc địa phụ thuộc vào cách mạng vô sản ở chính quốc",
+     "Cách mạng chính quốc phải thắng lợi trước rồi giúp các thuộc địa",
+     "Hai nhiệm vụ chống đế quốc và chống phong kiến thực hiện đồng thời",
+     "Khăng khít, tác động qua lại lẫn nhau, bình đẳng, không lệ thuộc"
+    ],
+    "answer": 3,
+    "explanation": "Quan điểm cách mạng thuộc địa phụ thuộc vào cách mạng chính quốc là quan điểm có lúc Quốc tế Cộng sản nêu ra (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-dia-05",
+    "prompt": "Tuyên ngôn của Hội Liên hiệp thuộc địa viết: “công cuộc giải phóng anh em chỉ có thể thực hiện được bằng …” điều gì?",
+    "options": [
+     "những cải cách của chính quyền thuộc địa",
+     "sự lãnh đạo của Quốc tế Cộng sản",
+     "sự nỗ lực của bản thân anh em",
+     "sự giúp đỡ của giai cấp vô sản chính quốc"
+    ],
+    "answer": 2,
+    "explanation": "Người vận dụng công thức của C. Mác về khả năng tự giải phóng của giai cấp công nhân (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-dia-06",
+    "prompt": "Đại hội VI Quốc tế Cộng sản (năm 1928) nêu quan điểm nào về cách mạng thuộc địa?",
+    "options": [
+     "Công cuộc giải phóng thuộc địa phải bằng sự nỗ lực của bản thân các dân tộc",
+     "Chỉ giải phóng hoàn toàn thuộc địa khi giai cấp vô sản thắng lợi ở các nước tư bản tiên tiến",
+     "Cách mạng thuộc địa có thể giành thắng lợi trước cách mạng vô sản ở chính quốc",
+     "Cách mạng giải phóng dân tộc phải đặt nhiệm vụ chống đế quốc lên hàng đầu"
+    ],
+    "answer": 1,
+    "explanation": "Quan điểm này làm giảm tính chủ động, sáng tạo của nhân dân các nước thuộc địa; Hồ Chí Minh có cách nhìn khác (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-dia-07",
+    "prompt": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc ở thuộc địa cần được tiến hành như thế nào?",
+    "options": [
+     "Phụ thuộc vào thắng lợi của cách mạng vô sản ở các nước tư bản tiên tiến",
+     "Thực hiện đồng thời, ngang nhau hai nhiệm vụ chống đế quốc và chống phong kiến",
+     "Chủ động, sáng tạo, có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc",
+     "Tiến hành sau khi giai cấp vô sản ở chính quốc đã giành được chính quyền"
+    ],
+    "answer": 2,
+    "explanation": "Đây là luận điểm sáng tạo, được thực tiễn thắng lợi năm 1945 ở Việt Nam chứng minh (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-dia-08",
+    "prompt": "Theo Hồ Chí Minh, cách mạng giải phóng dân tộc phải được tiến hành bằng phương pháp nào?",
+    "options": [
+     "Đấu tranh nghị trường",
+     "Bạo lực cách mạng",
+     "Cải cách từng bước",
+     "Thương lượng ngoại giao"
+    ],
+    "answer": 1,
+    "explanation": "“Cần dùng bạo lực cách mạng chống lại bạo lực phản cách mạng, giành lấy chính quyền và bảo vệ chính quyền” (Giáo trình, chương 3, mục I.2.đ)."
+   },
+   {
+    "id": "thay3-dia-09",
+    "prompt": "Theo Hồ Chí Minh, bạo lực cách mạng là bạo lực của ai và được thực hiện với những lực lượng nào?",
+    "options": [
+     "Bạo lực của quân đội chính quy, với lực lượng vũ trang tập trung",
+     "Bạo lực của quần chúng, với hai lực lượng chính trị và quân sự",
+     "Bạo lực của quần chúng, chỉ dựa vào lực lượng chính trị",
+     "Bạo lực của giai cấp công nhân, với lực lượng tự vệ công nhân"
+    ],
+    "answer": 1,
+    "explanation": "Bạo lực cách mạng được thực hiện với hai hình thức đấu tranh: đấu tranh chính trị và đấu tranh vũ trang (Giáo trình, chương 3, mục I.2.đ)."
+   },
+   {
+    "id": "thay3-dia-10",
+    "prompt": "Tại Đại hội V Quốc tế Cộng sản (1924), Nguyễn Ái Quốc ví việc xem nhẹ vấn đề cách mạng ở thuộc địa như thế nào?",
+    "options": [
+     "Như cuộc “cách mệnh không đến nơi”",
+     "Như “đánh chết rắn đằng đuôi”",
+     "Như “xin giặc rủ lòng thương”",
+     "Như “đưa hổ cửa trước, rước beo cửa sau”"
+    ],
+    "answer": 1,
+    "explanation": "Vì “nọc độc và sức sống của con rắn độc tư bản chủ nghĩa đang tập trung ở các thuộc địa hơn là ở chính quốc” (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-dia-11",
+    "prompt": "Trong Cách mạng Tháng Tám năm 1945, nhân dân ta giành chính quyền bằng hình thức nào?",
+    "options": [
+     "Tổng khởi nghĩa, chủ yếu dựa vào lực lượng chính trị, kết hợp với lực lượng vũ trang",
+     "Tổng khởi nghĩa, chủ yếu dựa vào lực lượng vũ trang, kết hợp với lực lượng chính trị",
+     "Đấu tranh chính trị hòa bình, đòi chính quyền thực dân trao trả",
+     "Kháng chiến lâu dài, toàn dân, toàn diện, tự lực cánh sinh"
+    ],
+    "answer": 0,
+    "explanation": "Người chỉ rõ: tùy tình hình cụ thể mà quyết định hình thức đấu tranh thích hợp, khéo kết hợp đấu tranh vũ trang và đấu tranh chính trị (Giáo trình, chương 3, mục I.2.đ)."
+   },
+   {
+    "id": "thay3-dia-12",
+    "prompt": "Hồ Chí Minh dự báo: khi hàng trăm triệu nhân dân châu Á bị áp bức thức tỉnh, họ có thể làm gì?",
+    "options": [
+     "Phụ thuộc vào sự giúp đỡ của giai cấp vô sản ở các nước chính quốc",
+     "Tham gia cải cách cùng chính quyền thuộc địa để từng bước tự trị",
+     "Giúp đỡ những người anh em ở phương Tây trong nhiệm vụ giải phóng hoàn toàn",
+     "Chờ giai cấp vô sản phương Tây giành thắng lợi rồi mới tự giải phóng"
+    ],
+    "answer": 2,
+    "explanation": "Khi thủ tiêu chủ nghĩa đế quốc, một trong những điều kiện tồn tại của chủ nghĩa tư bản, các dân tộc thuộc địa góp phần vào cách mạng vô sản thế giới (Giáo trình, chương 3, mục I.2.d)."
+   },
+   {
+    "id": "thay3-ran-01",
+    "prompt": "Theo Hồ Chí Minh, nói một cách tóm tắt, mộc mạc, chủ nghĩa xã hội trước hết nhằm điều gì?",
+    "options": [
+     "Xây dựng nền văn hóa có tính chất dân tộc, khoa học và đại chúng",
+     "Lấy nhà máy, xe lửa, ngân hàng làm của chung, tư liệu sản xuất thuộc về nhân dân",
+     "Xây dựng nền kinh tế phát triển cao với công nghiệp và nông nghiệp hiện đại",
+     "Làm cho nhân dân lao động thoát nạn bần cùng, mọi người có công ăn việc làm, được ấm no và sống một đời hạnh phúc"
+    ],
+    "answer": 3,
+    "explanation": "Các phương án còn lại đều là nội dung có thật về chủ nghĩa xã hội nhưng không phải câu nói “tóm tắt, mộc mạc” này (Giáo trình, chương 3, mục II.1.a)."
+   },
+   {
+    "id": "thay3-ran-02",
+    "prompt": "Theo Hồ Chí Minh, đặc trưng về chính trị của xã hội xã hội chủ nghĩa là gì?",
+    "options": [
+     "Xã hội do nhân dân làm chủ",
+     "Xã hội có trình độ cao về văn hóa, đạo đức",
+     "Xã hội có nền kinh tế phát triển cao",
+     "Công trình tập thể của nhân dân"
+    ],
+    "answer": 0,
+    "explanation": "Nhân dân là chủ dưới sự lãnh đạo của Đảng Cộng sản trên nền tảng liên minh công - nông; Nhà nước là của dân, do dân và vì dân (Giáo trình, chương 3, mục II.1.c)."
+   },
+   {
+    "id": "thay3-ran-03",
+    "prompt": "Theo Hồ Chí Minh, đặc trưng về kinh tế của xã hội xã hội chủ nghĩa là gì?",
+    "options": [
+     "Công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng Cộng sản",
+     "Xã hội do nhân dân làm chủ dưới sự lãnh đạo của Đảng Cộng sản trên nền tảng liên minh công - nông",
+     "Xã hội có trình độ phát triển cao về văn hóa và đạo đức, bảo đảm công bằng, hợp lý trong các quan hệ xã hội",
+     "Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ công hữu về tư liệu sản xuất chủ yếu"
+    ],
+    "answer": 3,
+    "explanation": "Bốn phương án là bốn đặc trưng cơ bản của xã hội xã hội chủ nghĩa; đặc trưng kinh tế là phương án đúng (Giáo trình, chương 3, mục II.1.c)."
+   },
+   {
+    "id": "thay3-ran-04",
+    "prompt": "Theo Hồ Chí Minh, chủ thể xây dựng chủ nghĩa xã hội là ai?",
+    "options": [
+     "Xã hội có trình độ phát triển cao về văn hóa và đạo đức",
+     "Xã hội do nhân dân lao động làm chủ trên nền tảng liên minh công - nông",
+     "Công trình tập thể của nhân dân dưới sự lãnh đạo của Đảng Cộng sản",
+     "Nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại"
+    ],
+    "answer": 2,
+    "explanation": "Chính nhân dân là chủ thể, là lực lượng quyết định tốc độ xây dựng và sự vững mạnh của chủ nghĩa xã hội (Giáo trình, chương 3, mục II.1.c)."
+   },
+   {
+    "id": "thay3-ran-05",
+    "prompt": "Cụm từ nào hoàn thành câu của Hồ Chí Minh: “Muốn xây dựng chủ nghĩa xã hội, trước hết cần có …”?",
+    "options": [
+     "những con người xã hội chủ nghĩa",
+     "chế độ công hữu về tư liệu sản xuất",
+     "sức sản xuất phát triển cao",
+     "sự lãnh đạo của Đảng Cộng sản"
+    ],
+    "answer": 0,
+    "explanation": "Đó là những con người có tư tưởng và tác phong xã hội chủ nghĩa (Giáo trình, chương 3, mục II.2.b)."
+   },
+   {
+    "id": "thay3-ran-06",
+    "prompt": "Theo Hồ Chí Minh, đặc điểm lớn nhất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+     "Trải qua giai đoạn phát triển tư bản chủ nghĩa rồi đi thẳng lên chủ nghĩa xã hội như Liên Xô",
+     "Các yếu tố của xã hội cũ tồn tại đan xen bên cạnh các yếu tố của xã hội mới trên mọi lĩnh vực",
+     "Từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không phải kinh qua giai đoạn phát triển tư bản chủ nghĩa",
+     "Là thời kỳ cải biến sâu sắc nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ"
+    ],
+    "answer": 2,
+    "explanation": "Người gọi đây là “đặc điểm to nhất của ta trong thời kỳ quá độ” (Giáo trình, chương 3, mục II.3.a)."
+   },
+   {
+    "id": "thay3-ran-07",
+    "prompt": "Theo Hồ Chí Minh, tính chất của thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam là gì?",
+    "options": [
+     "Cải biến sâu sắc nhất nhưng phức tạp, lâu dài, khó khăn, gian khổ",
+     "Đấu tranh cải tạo, xóa bỏ tàn tích của chế độ xã hội cũ",
+     "Từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội",
+     "Xây phải đi đôi với chống trong mọi lĩnh vực"
+    ],
+    "answer": 0,
+    "explanation": "Vì vậy, tiến lên chủ nghĩa xã hội “không thể làm mau được mà phải làm dần dần” (Giáo trình, chương 3, mục II.3.a)."
+   },
+   {
+    "id": "thay3-ran-08",
+    "prompt": "Theo Hồ Chí Minh, kẻ địch bên trong mà mỗi người phải đánh thắng khi xây dựng chủ nghĩa xã hội là gì?",
+    "options": [
+     "Chủ nghĩa đế quốc",
+     "Phong kiến tay sai",
+     "Chủ nghĩa thực dân",
+     "Chủ nghĩa cá nhân"
+    ],
+    "answer": 3,
+    "explanation": "Chủ nghĩa cá nhân như một thứ vi trùng độc hại, sản sinh ra bệnh tham lam, kiêu ngạo, háo danh, vô tổ chức, vô kỷ luật (Giáo trình, chương 3, mục II.3.b)."
+   },
+   {
+    "id": "thay3-ran-09",
+    "prompt": "Trong mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội, độc lập dân tộc là gì?",
+    "options": [
+     "Nền tảng tư tưởng và kim chỉ nam cho hành động",
+     "Điều kiện để bảo đảm nền độc lập vững chắc",
+     "Động lực hàng đầu của chủ nghĩa xã hội",
+     "Cơ sở, tiền đề để tiến lên chủ nghĩa xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Giành độc lập dân tộc là mục tiêu đầu tiên của cách mạng, là cơ sở, tiền đề cho mục tiêu tiếp theo – chủ nghĩa xã hội và chủ nghĩa cộng sản (Giáo trình, chương 3, mục III.1)."
+   },
+   {
+    "id": "thay3-ran-10",
+    "prompt": "Trong mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội, chủ nghĩa xã hội là gì?",
+    "options": [
+     "Nền tảng tư tưởng và kim chỉ nam cho hành động",
+     "Mục tiêu đầu tiên của cách mạng Việt Nam",
+     "Cơ sở, tiền đề để giành độc lập dân tộc",
+     "Điều kiện để bảo đảm nền độc lập dân tộc vững chắc"
+    ],
+    "answer": 3,
+    "explanation": "Cách mạng giải phóng dân tộc phải mang tính định hướng xã hội chủ nghĩa thì mới giành được thắng lợi hoàn toàn và triệt để (Giáo trình, chương 3, mục III.2)."
+   },
+   {
+    "id": "thay3-ran-11",
+    "prompt": "Trong Chánh cương vắn tắt của Đảng (năm 1930), Hồ Chí Minh xác định phương hướng chiến lược của cách mạng Việt Nam là gì?",
+    "options": [
+     "Làm cách mạng tư sản dân quyền rồi bỏ qua thời kỳ tư bổn mà tranh đấu thẳng lên con đường xã hội chủ nghĩa",
+     "Làm tư sản dân quyền cách mạng và thổ địa cách mạng để đi tới xã hội cộng sản",
+     "Đánh đổ đế quốc chủ nghĩa Pháp và bọn phong kiến, làm cho nước Nam được hoàn toàn độc lập",
+     "Thâu hết ruộng đất của đế quốc chủ nghĩa làm của công, chia cho dân cày nghèo"
+    ],
+    "answer": 1,
+    "explanation": "Phương án thứ hai là cách diễn đạt của Luận cương chính trị (tháng 10/1930); các phương án còn lại là mục tiêu cụ thể trong Chánh cương (Giáo trình, chương 3, mục I.2.a và III.1)."
+   },
+   {
+    "id": "thay3-ran-12",
+    "prompt": "Năm 1960, Hồ Chí Minh khẳng định chỉ có gì mới giải phóng được các dân tộc bị áp bức và những người lao động trên thế giới khỏi ách nô lệ?",
+    "options": [
+     "Con đường cải cách theo phong trào Duy Tân",
+     "Chủ nghĩa Tam dân của Tôn Trung Sơn",
+     "Chủ nghĩa dân tộc theo khuynh hướng dân chủ tư sản",
+     "Chủ nghĩa xã hội, chủ nghĩa cộng sản"
+    ],
+    "answer": 3,
+    "explanation": "Đây là cơ sở để Người gắn độc lập dân tộc với chủ nghĩa xã hội (Giáo trình, chương 3, mục III.2)."
+   },
+   {
+    "id": "thay3-ran-13",
+    "prompt": "Theo Hồ Chí Minh, điều kiện để bảo đảm độc lập dân tộc gắn liền với chủ nghĩa xã hội là gì?",
+    "options": [
+     "Bảo đảm vai trò lãnh đạo tuyệt đối của Đảng; củng cố khối đại đoàn kết dân tộc mà nền tảng là liên minh công - nông; đoàn kết, gắn bó chặt chẽ với cách mạng thế giới",
+     "Bảo đảm lợi ích của dân, dân chủ của dân và sức mạnh đoàn kết toàn dân",
+     "Giữ vững độc lập dân tộc; đoàn kết, học tập kinh nghiệm của các nước anh em; xây phải đi đôi với chống",
+     "Xây dựng chế độ dân chủ, nền kinh tế phát triển cao và nền văn hóa dân tộc, khoa học, đại chúng"
+    ],
+    "answer": 0,
+    "explanation": "Các phương án còn lại lần lượt là nguyên tắc xây dựng chủ nghĩa xã hội, động lực và mục tiêu của chủ nghĩa xã hội ở Việt Nam (Giáo trình, chương 3, mục III.3)."
+   },
+   {
+    "id": "thay3-ran-boss",
+    "prompt": "Điền vào chỗ trống (Nguyễn Ái Quốc, Đại hội V Quốc tế Cộng sản, 1924): “…nọc độc và sức sống của con rắn độc tư bản chủ nghĩa đang tập trung ở các …… hơn là ở chính quốc.”",
+    "options": [
+     "nước tư bản phát triển",
+     "thuộc địa",
+     "nước đế quốc",
+     "nước nửa phong kiến"
+    ],
+    "answer": 1,
+    "explanation": "“…nọc độc và sức sống của con rắn độc tư bản chủ nghĩa đang tập trung ở các thuộc địa hơn là ở chính quốc.” Vì vậy cách mạng giải phóng dân tộc ở thuộc địa có thể chủ động, giành thắng lợi trước cách mạng vô sản ở chính quốc."
+   }
+  ]
+ },
+ {
+  "id": "thay-4",
+  "title": "Lá Thư Từ Hương Cảng",
+  "subtitle": "Chương IV: Đảng Cộng sản Việt Nam",
+  "questions": [
+   {
+    "id": "thay4-m1-01",
+    "prompt": "Trong Báo cáo gửi Quốc tế Cộng sản ngày 18/2/1930, Nguyễn Ái Quốc ví tổ chức nào là “quả trứng”?",
+    "options": [
+     "Hội Liên hiệp các dân tộc bị áp bức",
+     "Tân Việt Cách mạng Đảng",
+     "Hội Việt Nam Cách mệnh Thanh niên",
+     "Việt Nam Quốc dân Đảng"
+    ],
+    "answer": 2,
+    "explanation": "Nguyễn Ái Quốc ví Hội Việt Nam Cách mệnh Thanh niên là “quả trứng”, từ đó nở ra “con chim non cộng sản”. Nguồn: Báo cáo gửi Quốc tế Cộng sản (18/2/1930), Hồ Chí Minh Toàn tập, t.3."
+   },
+   {
+    "id": "thay4-m1-02",
+    "prompt": "Trong Báo cáo ngày 18/2/1930, “con chim non cộng sản” nở ra từ “quả trứng” là tổ chức nào?",
+    "options": [
+     "Đảng Cộng sản Việt Nam",
+     "Đông Dương Cộng sản Đảng",
+     "Đông Dương CS Liên đoàn",
+     "An Nam Cộng sản Đảng"
+    ],
+    "answer": 0,
+    "explanation": "“Con chim non cộng sản” là Đảng Cộng sản Việt Nam, ra đời từ Hội nghị hợp nhất đầu năm 1930. Nguồn: Báo cáo gửi Quốc tế Cộng sản (18/2/1930), Hồ Chí Minh Toàn tập, t.3."
+   },
+   {
+    "id": "thay4-m1-03",
+    "prompt": "Theo Hồ Chí Minh, sự ra đời của Đảng Cộng sản Việt Nam là kết quả của sự kết hợp nào?",
+    "options": [
+     "Chủ nghĩa Mác – Lênin, phong trào công nhân và phong trào yêu nước",
+     "Chủ nghĩa Mác – Lênin với liên minh công – nông – trí",
+     "Truyền thống yêu nước với tinh hoa văn hóa nhân loại",
+     "Chủ nghĩa xã hội khoa học với phong trào công nhân ở các nước"
+    ],
+    "answer": 0,
+    "explanation": "Học thuyết Mác – Lênin cho rằng đảng cộng sản ra đời từ chủ nghĩa xã hội khoa học kết hợp với phong trào công nhân; với Việt Nam, Hồ Chí Minh bổ sung phong trào yêu nước. Chương 4, mục I.1."
+   },
+   {
+    "id": "thay4-m1-04",
+    "prompt": "Theo giáo trình, vì sao quan điểm của Hồ Chí Minh về sự ra đời của Đảng phù hợp với xã hội Việt Nam?",
+    "options": [
+     "Phong trào giải phóng dân tộc lan rộng ở các nước thuộc địa phương Đông",
+     "Giai cấp công nhân Việt Nam ra đời trước giai cấp tư sản dân tộc Việt Nam",
+     "Chủ nghĩa tư bản thế giới đã chuyển sang giai đoạn chủ nghĩa đế quốc",
+     "Các giai cấp, tầng lớp, trừ tư sản mại bản và đại địa chủ, đều có mâu thuẫn dân tộc"
+    ],
+    "answer": 3,
+    "explanation": "Trong xã hội thuộc địa và phong kiến, mâu thuẫn cơ bản là giữa toàn thể nhân dân Việt Nam với đế quốc và tay sai, nên phong trào yêu nước kết hợp nhuần nhuyễn với phong trào công nhân. Chương 4, mục I.1."
+   },
+   {
+    "id": "thay4-m1-05",
+    "prompt": "Theo giáo trình, một số người Việt Nam yêu nước chuyển sang xu hướng cộng sản rõ nhất từ năm nào?",
+    "options": [
+     "Từ năm 1920 trở đi",
+     "Từ năm 1911 trở đi",
+     "Từ năm 1925 trở đi",
+     "Từ năm 1930 trở đi"
+    ],
+    "answer": 2,
+    "explanation": "Dưới ảnh hưởng của chủ nghĩa Mác – Lênin, một số người yêu nước lúc đầu theo xu hướng dân chủ tư sản đã dần chuyển sang xu hướng cộng sản, rõ nhất là từ năm 1925 trở đi. Chương 4, mục I.1."
+   },
+   {
+    "id": "thay4-m1-06",
+    "prompt": "Cụm từ nào hoàn thành câu trong “Đường Kách mệnh”: “Trước hết phải có …, để trong thì vận động và tổ chức dân chúng”?",
+    "options": [
+     "đảng cách mệnh",
+     "quân đội nhân dân",
+     "mặt trận dân tộc",
+     "chính quyền nhân dân"
+    ],
+    "answer": 0,
+    "explanation": "Hồ Chí Minh khẳng định: “Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi”. Chương 4, mục I.1."
+   },
+   {
+    "id": "thay4-m1-07",
+    "prompt": "Cụm từ nào hoàn thành câu: “Đảng có vững, cách mệnh mới thành công, cũng như … có vững thuyền mới chạy”?",
+    "options": [
+     "người thầy",
+     "người lính",
+     "người đầy tớ",
+     "người cầm lái"
+    ],
+    "answer": 3,
+    "explanation": "“Đường Kách mệnh” (1927) ví Đảng như “người cầm lái” con thuyền cách mạng; đó là quan điểm nhất quán của Hồ Chí Minh về vai trò lãnh đạo của Đảng. Chương 4, mục I.1."
+   },
+   {
+    "id": "thay4-m1-08",
+    "prompt": "Cụm từ nào hoàn thành câu: “Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có …”?",
+    "options": [
+     "người cầm lái",
+     "bàn chỉ nam",
+     "nền tảng",
+     "cái gốc"
+    ],
+    "answer": 1,
+    "explanation": "Câu trong “Đường Kách mệnh” nhấn mạnh Đảng lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng và kim chỉ nam cho hành động. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m1-09",
+    "prompt": "Cụm từ nào hoàn thành câu: “Đảng muốn vững thì phải có …, trong đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy”?",
+    "options": [
+     "dân chủ rộng rãi",
+     "tập thể lãnh đạo",
+     "kỷ luật sắt",
+     "chủ nghĩa làm cốt"
+    ],
+    "answer": 3,
+    "explanation": "Đây là luận điểm trong “Đường Kách mệnh” về nguyên tắc Đảng lấy chủ nghĩa Mác – Lênin làm nền tảng tư tưởng. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m1-10",
+    "prompt": "Cụm từ nào hoàn thành câu: “Bây giờ học thuyết nhiều, chủ nghĩa nhiều, nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là …”?",
+    "options": [
+     "chủ nghĩa nhân văn",
+     "chủ nghĩa Tam dân",
+     "chủ nghĩa yêu nước",
+     "chủ nghĩa Lênin"
+    ],
+    "answer": 3,
+    "explanation": "Hồ Chí Minh khẳng định điều này trong “Đường Kách mệnh” khi bàn về nền tảng tư tưởng của Đảng. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m1-11",
+    "prompt": "Theo giáo trình, tác phẩm “Đường Kách mệnh” (1927) có ý nghĩa gì đối với sự ra đời của Đảng?",
+    "options": [
+     "Chuẩn bị mọi mặt về chính trị, tư tưởng, tổ chức",
+     "Hợp nhất ba tổ chức cộng sản trong nước",
+     "Là Cương lĩnh chính trị đầu tiên của Đảng",
+     "Tố cáo tội ác của chế độ thực dân Pháp"
+    ],
+    "answer": 0,
+    "explanation": "Tác phẩm xuất bản ở Quảng Châu năm 1927, là sự chuẩn bị mọi mặt về chính trị, tư tưởng, tổ chức cho sự ra đời của Đảng. Chương 2, mục II.3."
+   },
+   {
+    "id": "thay4-m1-12",
+    "prompt": "Theo giáo trình, từ hình thức đấu tranh thô sơ như đốt lán trại, bỏ trốn tập thể, công nhân Việt Nam đầu thế kỷ XX đã nhanh chóng tiến tới hình thức nào?",
+    "options": [
+     "Biểu tình đòi tự trị",
+     "Khởi nghĩa vũ trang",
+     "Đình công, bãi công",
+     "Lập chiến khu cách mạng"
+    ],
+    "answer": 2,
+    "explanation": "Chịu ba tầng áp bức của thực dân, tư bản, phong kiến, công nhân Việt Nam sớm vùng dậy, từ đấu tranh thô sơ nhanh chóng tiến tới đình công, bãi công. Chương 2, mục I.1.a."
+   },
+   {
+    "id": "thay4-m1-13",
+    "prompt": "Cụm từ nào hoàn thành câu: “Chỉ có giai cấp công nhân là …, luôn luôn gan góc đương đầu với bọn đế quốc thực dân”?",
+    "options": [
+     "dũng cảm nhất, cách mạng nhất",
+     "trong sạch nhất, tận tâm nhất",
+     "chân chính nhất, chắc chắn nhất",
+     "kiên quyết nhất, hăng hái nhất"
+    ],
+    "answer": 0,
+    "explanation": "Giáo trình dẫn câu nói này (theo Trần Dân Tiên) khi phân tích sự ra đời của giai cấp công nhân Việt Nam. Chương 2, mục I.1.a."
+   },
+   {
+    "id": "thay4-m1-14",
+    "prompt": "Theo giáo trình, phong trào công nhân và phong trào yêu nước tuy khác nhau về lực lượng, phương thức nhưng có chung mục tiêu nào?",
+    "options": [
+     "Dân giàu, nước mạnh, dân chủ, công bằng",
+     "Thực hiện khẩu hiệu người cày có ruộng",
+     "Giành độc lập, tự do cho dân tộc",
+     "Xây dựng thành công chủ nghĩa xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Các phong trào khác nhau về lực lượng, phương thức, khẩu hiệu đấu tranh nhưng cùng chung mục tiêu giành độc lập, tự do cho dân tộc. Chương 4, mục I.1."
+   },
+   {
+    "id": "thay4-m1-15",
+    "prompt": "Theo giáo trình, việc sáng lập Đảng Cộng sản Việt Nam đã chấm dứt sự khủng hoảng nào?",
+    "options": [
+     "Khủng hoảng của chế độ phong kiến",
+     "Khủng hoảng của hệ thống thuộc địa",
+     "Khủng hoảng về đường lối cách mạng",
+     "Khủng hoảng kinh tế thế giới 1929 – 1933"
+    ],
+    "answer": 2,
+    "explanation": "Hồ Chí Minh truyền bá chủ nghĩa Mác – Lênin, sáng lập Đảng, chấm dứt sự khủng hoảng về đường lối cách mạng Việt Nam. Chương 2, mục I.1.a."
+   },
+   {
+    "id": "thay4-m1-16",
+    "prompt": "Hội Việt Nam Cách mệnh Thanh niên được thành lập năm 1925 tại đâu?",
+    "options": [
+     "Hương Cảng",
+     "Thượng Hải",
+     "Ma Cao",
+     "Quảng Châu"
+    ],
+    "answer": 3,
+    "explanation": "Hội Việt Nam Cách mệnh Thanh niên do Nguyễn Ái Quốc thành lập tháng 6/1925 tại Quảng Châu (Trung Quốc). Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m1-17",
+    "prompt": "Hội nghị hợp nhất các tổ chức cộng sản đầu năm 1930 họp tại đâu?",
+    "options": [
+     "Ma Cao, Trung Quốc",
+     "Quảng Châu, Trung Quốc",
+     "Cửu Long, Hương Cảng",
+     "Thượng Hải, Trung Quốc"
+    ],
+    "answer": 2,
+    "explanation": "Hội nghị hợp nhất họp tại Cửu Long (Hương Cảng, Trung Quốc) từ ngày 6/1 đến 7/2/1930. Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m1-18",
+    "prompt": "Ai chủ trì Hội nghị hợp nhất các tổ chức cộng sản thành Đảng Cộng sản Việt Nam đầu năm 1930?",
+    "options": [
+     "Nguyễn Văn Cừ",
+     "Hà Huy Tập",
+     "Nguyễn Ái Quốc",
+     "Lê Hồng Phong"
+    ],
+    "answer": 2,
+    "explanation": "Hồ Chí Minh chủ trì Hội nghị hợp nhất, thông qua các văn kiện do Người khởi thảo (đầu năm 1930). Chương 2, mục II.3."
+   },
+   {
+    "id": "thay4-m2-01",
+    "prompt": "Theo giáo trình, Đảng Cộng sản Việt Nam là đội tiên phong của những lực lượng nào?",
+    "options": [
+     "Giai cấp công nhân và giai cấp nông dân",
+     "Liên minh công nhân, nông dân và trí thức",
+     "Giai cấp công nhân, nhân dân lao động và dân tộc",
+     "Giai cấp công nhân và vô sản quốc tế"
+    ],
+    "answer": 2,
+    "explanation": "Đảng là đội tiên phong không những của giai cấp công nhân mà còn của nhân dân lao động và của dân tộc. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m2-02",
+    "prompt": "Cụm từ nào hoàn thành câu: “Đảng Lao động Việt Nam là Đảng của giai cấp công nhân và nhân dân lao động, cho nên nó phải là Đảng của …”?",
+    "options": [
+     "liên minh công nông",
+     "vô sản quốc tế",
+     "mặt trận dân tộc",
+     "dân tộc Việt Nam"
+    ],
+    "answer": 3,
+    "explanation": "Hồ Chí Minh khẳng định Đảng của giai cấp công nhân đồng thời là Đảng của dân tộc. Nguồn: Báo cáo chính trị tại Đại hội II của Đảng (2/1951), Hồ Chí Minh Toàn tập, t.7."
+   },
+   {
+    "id": "thay4-m2-03",
+    "prompt": "Cụm từ nào hoàn thành câu: “Đảng Cộng sản Việt Nam không phải trên trời sa xuống. Nó …”?",
+    "options": [
+     "ở trong xã hội mà ra",
+     "như người cầm lái con thuyền",
+     "là đạo đức, là văn minh",
+     "của dân, do dân, vì dân"
+    ],
+    "answer": 0,
+    "explanation": "Đảng ra đời từ chính xã hội Việt Nam, vì lợi ích của dân tộc. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m2-04",
+    "prompt": "Cụm từ nào hoàn thành câu trong Di chúc: “Phải giữ gìn Đảng ta thật trong sạch, phải xứng đáng là người lãnh đạo, là … thật trung thành của nhân dân”?",
+    "options": [
+     "người lính",
+     "người đầy tớ",
+     "người thầy",
+     "người bạn"
+    ],
+    "answer": 1,
+    "explanation": "Hồ Chí Minh viết trong Di chúc khi bàn về Đảng cầm quyền phải trong sạch, có đạo đức. Chương 4, mục I.2.a."
+   },
+   {
+    "id": "thay4-m2-05",
+    "prompt": "Cụm từ nào hoàn thành câu: “Ngoài lợi ích của dân tộc, của Tổ quốc, thì Đảng …”?",
+    "options": [
+     "là một bộ phận của dân tộc",
+     "là đội tiên phong dân tộc",
+     "là đảng vì dân, vì nước",
+     "không có lợi ích gì khác"
+    ],
+    "answer": 3,
+    "explanation": "Câu nói thể hiện nguyên tắc Đảng phải liên hệ mật thiết với nhân dân. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m2-06",
+    "prompt": "Cụm từ nào hoàn thành câu: “Hồ Chí Minh cho rằng, một đảng giấu giếm khuyết điểm của mình là một đảng …”?",
+    "options": [
+     "kém",
+     "yếu",
+     "hỏng",
+     "tồi"
+    ],
+    "answer": 2,
+    "explanation": "Theo Hồ Chí Minh, Đảng không che giấu khuyết điểm, không sợ phê bình mà phải tự sửa chữa để tiến bộ. Chương 4, mục I.2.c."
+   },
+   {
+    "id": "thay4-m2-07",
+    "prompt": "Cụm từ nào hoàn thành câu: “Dễ trăm lần không dân cũng chịu, khó vạn lần …”?",
+    "options": [
+     "đồng lòng cũng xong",
+     "góp sức cũng xong",
+     "dân liệu cũng xong",
+     "quyết chí cũng xong"
+    ],
+    "answer": 2,
+    "explanation": "Hồ Chí Minh khẳng định nhân dân là gốc, là động lực của cách mạng. Chương 6, mục III.2."
+   },
+   {
+    "id": "thay4-m2-08",
+    "prompt": "Cụm từ nào hoàn thành câu: “Một tấm gương sống còn có giá trị hơn …”?",
+    "options": [
+     "mười cuốn sách lý luận chính trị",
+     "một trăm cuộc mít tinh sôi nổi",
+     "một nghìn lời hứa hẹn tốt đẹp",
+     "một trăm bài diễn văn tuyên truyền"
+    ],
+    "answer": 3,
+    "explanation": "Hồ Chí Minh nhấn mạnh nói đi đôi với làm, nêu gương về đạo đức. Chương 6, mục II.3.a."
+   },
+   {
+    "id": "thay4-m2-09",
+    "prompt": "Cụm từ nào hoàn thành câu: “Đảng không phải là một tổ chức để làm …”?",
+    "options": [
+     "việc học thuật",
+     "việc từ thiện",
+     "quan phát tài",
+     "nghề buôn bán"
+    ],
+    "answer": 2,
+    "explanation": "Câu tiếp theo: “Nó phải làm tròn nhiệm vụ giải phóng dân tộc, làm cho Tổ quốc giàu mạnh, đồng bào sung sướng”. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m2-10",
+    "prompt": "Theo giáo trình, mối quan hệ giữa Đảng Cộng sản – giai cấp công nhân – nhân dân Việt Nam là mối quan hệ như thế nào?",
+    "options": [
+     "Lãnh đạo, quản lý",
+     "Đoàn kết, hữu nghị",
+     "Khăng khít, máu thịt",
+     "Hợp tác, bình đẳng"
+    ],
+    "answer": 2,
+    "explanation": "Giáo trình xác định mối quan hệ giữa Đảng – giai cấp công nhân – nhân dân là “khăng khít, máu thịt”. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m2-11",
+    "prompt": "Theo giáo trình, sức mạnh của một đảng cộng sản bắt nguồn từ đâu?",
+    "options": [
+     "Truyền thống lịch sử lâu đời",
+     "Sự ủng hộ của các đảng anh em",
+     "Số lượng đảng viên đông đảo",
+     "Kỷ luật, muôn người như một"
+    ],
+    "answer": 3,
+    "explanation": "Sức mạnh của một đảng cộng sản bắt nguồn từ kỷ luật, muôn người như một, cùng một ý chí và hành động. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m2-12",
+    "prompt": "Theo Hồ Chí Minh, Đảng cầm quyền trước hết bằng phương thức nào?",
+    "options": [
+     "Hiến pháp và hệ thống pháp luật",
+     "Đường lối, quan điểm, chủ trương",
+     "Bộ máy quản lý của Nhà nước",
+     "Sức mạnh khối đại đoàn kết"
+    ],
+    "answer": 1,
+    "explanation": "Đảng cầm quyền bằng đường lối, quan điểm, chủ trương để Nhà nước thể chế hóa; bằng hoạt động của tổ chức đảng, đảng viên trong bộ máy nhà nước; và bằng công tác kiểm tra. Chương 4, mục II.1.a."
+   },
+   {
+    "id": "thay4-m2-13",
+    "prompt": "Đông Dương Cộng sản Đảng ra đời vào ngày nào?",
+    "options": [
+     "3/2/1930",
+     "18/2/1930",
+     "17/6/1929",
+     "24/2/1930"
+    ],
+    "answer": 2,
+    "explanation": "Đông Dương Cộng sản Đảng ra đời ngày 17/6/1929 tại Hà Nội. Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m2-14",
+    "prompt": "An Nam Cộng sản Đảng ra đời vào thời gian nào?",
+    "options": [
+     "Tháng 9/1929",
+     "Tháng 6/1929",
+     "Tháng 8/1929",
+     "Tháng 2/1930"
+    ],
+    "answer": 2,
+    "explanation": "An Nam Cộng sản Đảng ra đời tháng 8/1929. Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m2-15",
+    "prompt": "Đông Dương Cộng sản Liên đoàn ra đời vào thời gian nào?",
+    "options": [
+     "Tháng 6/1929",
+     "Tháng 8/1929",
+     "Tháng 2/1930",
+     "Tháng 9/1929"
+    ],
+    "answer": 3,
+    "explanation": "Đông Dương Cộng sản Liên đoàn ra đời tháng 9/1929. Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m2-16",
+    "prompt": "Đông Dương Cộng sản Liên đoàn ra đời từ lực lượng nào?",
+    "options": [
+     "Hội viên ở Tổng bộ của Hội",
+     "Đảng viên tiên tiến của Tân Việt",
+     "Hội viên Kỳ bộ Bắc Kỳ của Hội",
+     "Hội viên Hội Liên hiệp thuộc địa"
+    ],
+    "answer": 1,
+    "explanation": "Đông Dương Cộng sản Liên đoàn do những đảng viên tiên tiến của Tân Việt Cách mạng Đảng lập ra. Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m2-17",
+    "prompt": "Tổ chức nào sau đây không thuộc ba tổ chức cộng sản ra đời năm 1929?",
+    "options": [
+     "Đảng Lao động Việt Nam",
+     "An Nam Cộng sản Đảng",
+     "Đông Dương CS Liên đoàn",
+     "Đông Dương Cộng sản Đảng"
+    ],
+    "answer": 0,
+    "explanation": "Đảng Lao động Việt Nam là tên của Đảng từ Đại hội II (1951). Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1–2."
+   },
+   {
+    "id": "thay4-m2-18",
+    "prompt": "Hội nghị hợp nhất đầu năm 1930 quyết định lấy tên Đảng là gì?",
+    "options": [
+     "Đảng Lao động Việt Nam",
+     "Đảng Cộng sản Đông Dương",
+     "An Nam Cộng sản Đảng",
+     "Đảng Cộng sản Việt Nam"
+    ],
+    "answer": 3,
+    "explanation": "Hội nghị hợp nhất lấy tên là Đảng Cộng sản Việt Nam; tên Đảng Cộng sản Đông Dương có từ tháng 10/1930. Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m2-19",
+    "prompt": "Đông Dương Cộng sản Liên đoàn được chấp nhận gia nhập Đảng Cộng sản Việt Nam vào ngày nào?",
+    "options": [
+     "3/2/1930",
+     "7/2/1930",
+     "18/2/1930",
+     "24/2/1930"
+    ],
+    "answer": 3,
+    "explanation": "Ngày 24/2/1930, Đông Dương Cộng sản Liên đoàn được chấp nhận gia nhập Đảng Cộng sản Việt Nam. Nguồn: Giáo trình Lịch sử Đảng Cộng sản Việt Nam, chương 1."
+   },
+   {
+    "id": "thay4-m2-20",
+    "prompt": "Trong Báo cáo ngày 18/2/1930, Nguyễn Ái Quốc tin Đảng Cộng sản “sẽ tiến bộ nhanh chóng” nhờ điều gì?",
+    "options": [
+     "Chính sách đúng và sự thống nhất",
+     "Số đảng viên ngày càng đông",
+     "Sự giúp đỡ của Quốc tế Cộng sản",
+     "Cơ sở vững chắc ở nước ngoài"
+    ],
+    "answer": 0,
+    "explanation": "Báo cáo viết: “Từ nay, với chính sách đúng và với sự thống nhất, chúng tôi có thể chắc rằng Đảng Cộng sản sẽ tiến bộ nhanh chóng”. Nguồn: Báo cáo gửi Quốc tế Cộng sản (18/2/1930), Hồ Chí Minh Toàn tập, t.3."
+   },
+   {
+    "id": "thay4-m3-01",
+    "prompt": "Hồ Chí Minh khẳng định “Đảng ta là đạo đức, là văn minh” vào dịp nào?",
+    "options": [
+     "Ban hành Hiến pháp năm 1946",
+     "Lễ kỷ niệm 30 năm thành lập Đảng",
+     "Đại hội đại biểu lần thứ II",
+     "Viết bản Di chúc năm 1969"
+    ],
+    "answer": 1,
+    "explanation": "Câu nói trong bài nói tại Lễ kỷ niệm 30 năm Ngày thành lập Đảng (năm 1960). Chương 4, mục I.2.a."
+   },
+   {
+    "id": "thay4-m3-02",
+    "prompt": "Theo giáo trình, nội dung thứ nhất thể hiện Đảng văn minh là gì?",
+    "options": [
+     "Là Đảng của giai cấp công nhân và nhân dân lao động",
+     "Là một bộ phận của toàn thể dân tộc Việt Nam",
+     "Là đội tiên phong của giai cấp công nhân",
+     "Tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc"
+    ],
+    "answer": 3,
+    "explanation": "“Một là, Đảng văn minh là một Đảng tiêu biểu cho lương tâm, trí tuệ và danh dự của dân tộc”. Chương 4, mục I.2.a."
+   },
+   {
+    "id": "thay4-m3-03",
+    "prompt": "Luận đề “tập trung trên nền tảng dân chủ, dân chủ phải đi đến tập trung” thuộc nguyên tắc nào?",
+    "options": [
+     "Đoàn kết thống nhất",
+     "Tự phê bình, phê bình",
+     "Tập trung dân chủ",
+     "Kỷ luật nghiêm minh"
+    ],
+    "answer": 2,
+    "explanation": "Đây là luận đề của Hồ Chí Minh về nguyên tắc tập trung dân chủ. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-04",
+    "prompt": "Theo giáo trình, Hồ Chí Minh có lúc coi “cá nhân phụ trách” là gì?",
+    "options": [
+     "Dân chủ",
+     "Tập trung",
+     "Tự giác",
+     "Kỷ luật"
+    ],
+    "answer": 1,
+    "explanation": "Hồ Chí Minh có lúc coi tập thể lãnh đạo là dân chủ, cá nhân phụ trách là tập trung; hai vế phải luôn đi đôi với nhau. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-05",
+    "prompt": "Cụm từ nào hoàn thành câu trong Di chúc: “Trong Đảng thực hành dân chủ rộng rãi, thường xuyên và nghiêm chỉnh tự phê bình và phê bình là …”?",
+    "options": [
+     "cách tốt nhất để củng cố sự đoàn kết và thống nhất trong Đảng",
+     "điều kiện để xây dựng khối đại đoàn kết toàn dân tộc",
+     "điều kiện tiên quyết để thực hiện nguyên tắc tập trung dân chủ",
+     "nhiệm vụ cực kỳ quan trọng trong công tác xây dựng Đảng"
+    ],
+    "answer": 0,
+    "explanation": "Hồ Chí Minh viết trong Di chúc về nguyên tắc tự phê bình và phê bình. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-06",
+    "prompt": "Theo Hồ Chí Minh, tự phê bình và phê bình là “thang thuốc” tốt nhất để làm gì?",
+    "options": [
+     "Nâng cao trình độ lý luận chính trị",
+     "Tạo sức mạnh muôn người như một",
+     "Phần tốt nảy nở, phần xấu mất dần đi",
+     "Củng cố khối đại đoàn kết toàn dân"
+    ],
+    "answer": 2,
+    "explanation": "Tự phê bình và phê bình làm cho phần tốt trong mỗi tổ chức, mỗi con người nảy nở như hoa mùa xuân và phần xấu bị mất dần đi. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-07",
+    "prompt": "Theo Hồ Chí Minh, kỷ luật của Đảng phải có những đặc tính nào?",
+    "options": [
+     "Thường xuyên, nghiêm chỉnh",
+     "Nghiêm khắc, độ lượng",
+     "Trung thực, kiên quyết",
+     "Nghiêm minh, tự giác"
+    ],
+    "answer": 3,
+    "explanation": "Kỷ luật này do lòng tự giác của đảng viên; khi đã tự giác thì kỷ luật của Đảng mới nghiêm và mới bền lâu. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-08",
+    "prompt": "Cụm từ nào hoàn thành câu trong Di chúc: “Các đồng chí từ Trung ương đến các chi bộ cần phải giữ gìn sự đoàn kết nhất trí của Đảng như giữ gìn …”?",
+    "options": [
+     "truyền thống quý báu",
+     "lợi ích của dân tộc",
+     "con ngươi của mắt mình",
+     "danh dự của Tổ quốc"
+    ],
+    "answer": 2,
+    "explanation": "Di chúc khẳng định đoàn kết là truyền thống cực kỳ quý báu của Đảng và của dân tộc. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-09",
+    "prompt": "Theo giáo trình, đoàn kết, thống nhất trong Đảng được xây dựng trên cơ sở nào?",
+    "options": [
+     "Chủ nghĩa quốc tế vô sản, có lý có tình",
+     "Liên minh công nhân, nông dân và trí thức",
+     "Khuôn khổ Hiến pháp và pháp luật của Nhà nước",
+     "Chủ nghĩa Mác – Lênin, cương lĩnh, đường lối của Đảng"
+    ],
+    "answer": 3,
+    "explanation": "Đoàn kết trên cơ sở chủ nghĩa Mác – Lênin, trên cơ sở cương lĩnh, đường lối, quan điểm, nghị quyết của Đảng. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-10",
+    "prompt": "Cụm từ nào hoàn thành câu: “Cán bộ là … của mọi công việc”?",
+    "options": [
+     "đầu",
+     "đích",
+     "nền",
+     "gốc"
+    ],
+    "answer": 3,
+    "explanation": "Giáo trình nêu cán bộ là gốc của mọi công việc, vì vậy Hồ Chí Minh đặc biệt coi trọng công tác cán bộ. Chương 4, mục I.2.c."
+   },
+   {
+    "id": "thay4-m3-11",
+    "prompt": "Cụm từ nào hoàn thành câu: “Muôn việc thành công hoặc thất bại, đều do …”?",
+    "options": [
+     "cán bộ tốt hoặc kém",
+     "thời cơ thuận hoặc nghịch",
+     "quần chúng theo hoặc không",
+     "đường lối đúng hoặc sai"
+    ],
+    "answer": 0,
+    "explanation": "Câu nói trong “Sửa đổi lối làm việc” (1947), được giáo trình dẫn khi bàn về công tác cán bộ. Chương 4, mục I.2.c."
+   },
+   {
+    "id": "thay4-m3-12",
+    "prompt": "Theo Hồ Chí Minh, đức và tài của người cán bộ có quan hệ như thế nào?",
+    "options": [
+     "Vừa có đức vừa có tài, tài là gốc",
+     "Đức và tài có vị trí ngang nhau",
+     "Vừa có đức vừa có tài, đức là gốc",
+     "Đặt tài lên trước, đức theo sau"
+    ],
+    "answer": 2,
+    "explanation": "Hồ Chí Minh yêu cầu đội ngũ cán bộ, đảng viên vừa có đức vừa có tài (chương 4, mục I.2.c); đức là gốc, tài là cực kỳ quan trọng (chương 6, mục II.1)."
+   },
+   {
+    "id": "thay4-m3-13",
+    "prompt": "Cụm từ nào hoàn thành câu trong Di chúc: “Mỗi đảng viên và cán bộ phải thật sự thấm nhuần đạo đức cách mạng, thật sự cần kiệm liêm chính, …”?",
+    "options": [
+     "chí công vô tư",
+     "quốc tế trong sáng",
+     "trung với nước",
+     "thương yêu con người"
+    ],
+    "answer": 0,
+    "explanation": "Hồ Chí Minh viết trong Di chúc khi bàn về yêu cầu đạo đức của cán bộ, đảng viên. Chương 4, mục I.2.c."
+   },
+   {
+    "id": "thay4-m3-14",
+    "prompt": "Hồ Chí Minh coi những tệ nạn nào của cán bộ, đảng viên là “giặc nội xâm”?",
+    "options": [
+     "Trái phép, cậy thế, hủ hoá",
+     "Tham danh, trục lợi, địa vị",
+     "Giặc đói, giặc dốt, ngoại xâm",
+     "Tham ô, lãng phí, quan liêu"
+    ],
+    "answer": 3,
+    "explanation": "Tham ô, lãng phí, quan liêu là giặc nội xâm, là kẻ địch bên trong, “là một bạn đồng minh của kẻ địch bên ngoài”. Chương 4, mục I.2.c."
+   },
+   {
+    "id": "thay4-m3-15",
+    "prompt": "Theo giáo trình, chủ nghĩa cá nhân được ví như hình ảnh nào?",
+    "options": [
+     "Một thứ vi trùng độc hại",
+     "Một thang thuốc tốt nhất",
+     "Con ngươi của mắt mình",
+     "Bàn chỉ nam của con tàu"
+    ],
+    "answer": 0,
+    "explanation": "Chủ nghĩa cá nhân như một thứ vi trùng độc hại, sản sinh ra bệnh tham lam, kiêu ngạo, háo danh, vô tổ chức, vô kỷ luật. Chương 3, mục II.3.b."
+   },
+   {
+    "id": "thay4-m3-16",
+    "prompt": "Theo giáo trình, vì sao Đảng phải không ngừng tự chỉnh đốn bản thân mình?",
+    "options": [
+     "Mâu thuẫn dân tộc là mâu thuẫn cơ bản của xã hội",
+     "Đảng ra đời theo học thuyết về đảng kiểu mới",
+     "Quyền lực của Đảng do nhân dân, dân tộc giao phó",
+     "Cách mạng Việt Nam là bộ phận của cách mạng thế giới"
+    ],
+    "answer": 2,
+    "explanation": "Quyền lực của Đảng do giai cấp công nhân, nhân dân lao động và toàn dân tộc giao phó, nên Đảng phải không ngừng tự chỉnh đốn. Chương 4, mục I.2.b."
+   },
+   {
+    "id": "thay4-m3-17",
+    "prompt": "Theo giáo trình, Hồ Chí Minh yêu cầu huấn luyện cán bộ như thế nào?",
+    "options": [
+     "Thường xuyên, nghiêm chỉnh",
+     "Có lý, có tình",
+     "Thiết thực, có hiệu quả",
+     "Trung thực, kiên quyết"
+    ],
+    "answer": 2,
+    "explanation": "Trong công tác cán bộ, Hồ Chí Minh yêu cầu phải chú trọng huấn luyện cán bộ một cách thiết thực, có hiệu quả. Chương 4, mục I.2.c."
+   }
+  ]
+ },
+ {
+  "id": "thay-5",
+  "title": "Giải Mã Mê Cung",
+  "subtitle": "Chương IV: Nhà nước dân chủ, pháp quyền, trong sạch, vững mạnh (32 câu) và phần Đảng (19 câu)",
+  "questions": [
+   {
+    "id": "thay5-01",
+    "prompt": "Trong thư gửi Ủy ban nhân dân các kỳ, tỉnh, huyện và làng (tháng 10/1945), Hồ Chí Minh khẳng định các cơ quan của Chính phủ đều giữ vị thế nào đối với nhân dân?",
+    "options": [
+     "Chủ nhân của dân",
+     "Công bộc của dân",
+     "Cấp trên của dân",
+     "Thầy giáo của dân"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-02",
+    "prompt": "Trong bài viết \"Dân chủ\" (1953), Hồ Chí Minh khẳng định \"Nước ta là nước dân chủ, địa vị cao nhất là..., vì dân là chủ\"?",
+    "options": [
+     "Chính phủ",
+     "cán bộ",
+     "dân",
+     "Quốc hội"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-03",
+    "prompt": "Trong bài báo \"Dân vận\" (1949), Hồ Chí Minh khẳng định \"Bao nhiêu lợi ích đều vì dân. Bao nhiêu quyền hạn đều...\"?",
+    "options": [
+     "của Chính phủ",
+     "của dân",
+     "của các đoàn thể",
+     "của cán bộ"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 6, mục II.2.a"
+   },
+   {
+    "id": "thay5-04",
+    "prompt": "Cuộc Tổng tuyển cử đầu tiên trong lịch sử dân tộc để bầu ra Quốc hội nước Việt Nam Dân chủ Cộng hòa diễn ra vào thời gian nào?",
+    "options": [
+     "Ngày 19/12/1946",
+     "Ngày 2/9/1945",
+     "Ngày 6/1/1946",
+     "Ngày 9/11/1946"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.2.a"
+   },
+   {
+    "id": "thay5-05",
+    "prompt": "Bản Hiến pháp đầu tiên của nước Việt Nam Dân chủ Cộng hòa được Quốc hội thông qua vào thời gian nào?",
+    "options": [
+     "Ngày 2/3/1946",
+     "Ngày 19/8/1945",
+     "Ngày 6/1/1946",
+     "Ngày 9/11/1946"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 142"
+   },
+   {
+    "id": "thay5-06",
+    "prompt": "Trong thư gửi Ủy ban nhân dân các kỳ, tỉnh, huyện và làng (tháng 10/1945), Hồ Chí Minh khẳng định quyền lực thuộc về nhân dân qua câu nói \"Nếu Chính phủ làm hại dân thì dân có quyền...\"?",
+    "options": [
+     "đuổi Chính phủ",
+     "chỉ trích Chính phủ",
+     "giải tán Chính phủ",
+     "bãi miễn Chính phủ"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-07",
+    "prompt": "Trong tác phẩm \"Việt Nam yêu cầu ca\" (1922), Hồ Chí Minh đã nhấn mạnh yêu cầu xây dựng Nhà nước pháp quyền qua hai câu thơ: \"Bảy xin hiến pháp ban hành / Trăm điều phải có... pháp quyền\"?",
+    "options": [
+     "uy nghiêm",
+     "luật lệ",
+     "thần linh",
+     "tinh thần"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.3.b"
+   },
+   {
+    "id": "thay5-08",
+    "prompt": "Năm 1919, Nguyễn Ái Quốc thay mặt những người Việt Nam yêu nước tại Pháp gửi tới Hội nghị Vécxai văn kiện nào sau đây?",
+    "options": [
+     "\"Tuyên ngôn Độc lập nước Việt Nam\"",
+     "\"Bản yêu sách của nhân dân An Nam\"",
+     "\"Chính cương vắn tắt của Đảng\"",
+     "\"Lời kêu gọi toàn quốc kháng chiến\""
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.2.a"
+   },
+   {
+    "id": "thay5-09",
+    "prompt": "Trong thư gửi Ủy ban nhân dân các kỳ, tỉnh, huyện và làng (tháng 10/1945), Hồ Chí Minh dặn thói quen công tác đối với dân: \"Việc gì lợi cho dân, ta phải hết sức làm. Việc gì hại đến dân, ta phải...\"?",
+    "options": [
+     "báo cáo cấp trên",
+     "kiên quyết hủy",
+     "hết sức tránh",
+     "chủ động phòng"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.d"
+   },
+   {
+    "id": "thay5-10",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, Người xác định tệ tham ô, lãng phí và quan liêu là loại kẻ thù nào của cách mạng?",
+    "options": [
+     "Lỗi kỹ thuật hành chính",
+     "\"Giặc ngoại xâm\" hung bạo",
+     "\"Giặc nội xâm\" nguy hiểm",
+     "Tàn dư tư tưởng phong kiến"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.3.b"
+   },
+   {
+    "id": "thay5-11",
+    "prompt": "Theo Giáo trình Tư tưởng Hồ Chí Minh, Nhà nước Việt Nam do Hồ Chí Minh sáng lập mang bản chất của giai cấp nào?",
+    "options": [
+     "Giai cấp nông dân",
+     "Giai cấp công nhân",
+     "Tầng lớp trí thức",
+     "Tầng lớp tiểu tư sản"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.a"
+   },
+   {
+    "id": "thay5-12",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, bản chất giai cấp công nhân của Nhà nước Việt Nam thống nhất hài hòa với những tính chất nào sau đây?",
+    "options": [
+     "Tính nhân dân và tính dân tộc",
+     "Tính tôn giáo và tính truyền thống",
+     "Tính tự phát và tính địa phương",
+     "Tính khu vực và tính quốc tế"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.a"
+   },
+   {
+    "id": "thay5-13",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, bản chất giai cấp công nhân của Nhà nước Việt Nam thể hiện ở nguyên tắc tổ chức và hoạt động nào?",
+    "options": [
+     "Tập thể lãnh đạo, cá nhân phụ trách",
+     "Tự phê bình và phê bình",
+     "Tập trung dân chủ",
+     "Hiệp thương dân chủ"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.a"
+   },
+   {
+    "id": "thay5-14",
+    "prompt": "Lời nói đầu của bản Hiến pháp năm nào khẳng định: “Nhà nước của ta là Nhà nước dân chủ nhân dân, dựa trên nền tảng liên minh công nông, do giai cấp công nhân lãnh đạo”?",
+    "options": [
+     "Năm 1959",
+     "Năm 1980",
+     "Năm 1946",
+     "Năm 1992"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.a"
+   },
+   {
+    "id": "thay5-15",
+    "prompt": "Hồ Chí Minh khẳng định: “Trong nước Việt Nam Dân chủ Cộng hoà của chúng ta, tất cả mọi quyền lực đều là của…”. Từ còn thiếu là gì?",
+    "options": [
+     "nhân dân",
+     "Quốc hội",
+     "Chính phủ",
+     "Hội đồng nhân dân"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-16",
+    "prompt": "Theo Giáo trình, hình thức dân chủ nào được Hồ Chí Minh luôn coi trọng vì đây là “hình thức dân chủ hoàn bị nhất”?",
+    "options": [
+     "Dân chủ ở cơ sở",
+     "Dân chủ gián tiếp",
+     "Dân chủ tư sản",
+     "Dân chủ trực tiếp"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-17",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, trong hình thức dân chủ gián tiếp, quyền lực nhà nước là “…” của nhân dân. Cụm từ còn thiếu là gì?",
+    "options": [
+     "thừa ủy quyền",
+     "phương tiện",
+     "đày tớ",
+     "công cụ"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-18",
+    "prompt": "Hồ Chí Minh đặt câu hỏi: “Dân làm chủ thì Chủ tịch, bộ trưởng, thứ trưởng, ủy viên này ủy viên khác là làm gì?”. Câu trả lời của Người là gì?",
+    "options": [
+     "Làm đày tớ cho nhân dân",
+     "Làm người kiểm soát quyền lực",
+     "Làm người lãnh đạo nhân dân",
+     "Làm người thay mặt nhân dân"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-19",
+    "prompt": "Hồ Chí Minh kịch liệt phê phán những cán bộ thoái hóa, biến chất, từ chỗ là công bộc của dân đã trở thành gì?",
+    "options": [
+     "“Bệnh mẹ”",
+     "“Quan cách mạng”",
+     "“Giặc nội xâm”",
+     "“Bạn đồng minh của thực dân và phong kiến”"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.b"
+   },
+   {
+    "id": "thay5-20",
+    "prompt": "Theo Giáo trình, nếu “dân là chủ” xác định vị thế của nhân dân đối với quyền lực nhà nước, thì “dân làm chủ” nhấn mạnh điều gì?",
+    "options": [
+     "Quyền bầu cử, phúc quyết của nhân dân theo trình tự dân chủ",
+     "Quyền lợi và nghĩa vụ của nhân dân với tư cách là người chủ",
+     "Địa vị chủ thể tối cao của mọi quyền lực là nhân dân",
+     "Quyền kiểm soát, phê bình và bãi miễn của nhân dân"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.c"
+   },
+   {
+    "id": "thay5-21",
+    "prompt": "Hồ Chí Minh nói: “Chúng ta là những người lao động làm chủ nước nhà. Muốn làm chủ được tốt, phải có…”. Cụm từ còn thiếu là gì?",
+    "options": [
+     "năng lực làm chủ",
+     "đạo đức công dân",
+     "trình độ dân trí",
+     "ý thức chính trị"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.c"
+   },
+   {
+    "id": "thay5-22",
+    "prompt": "Theo Giáo trình, thước đo một Nhà nước vì dân theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+     "Phải quản lý bằng pháp luật",
+     "Phải được lòng dân",
+     "Phải kiểm soát được quyền lực",
+     "Phải có hiến pháp dân chủ"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.d"
+   },
+   {
+    "id": "thay5-23",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, để làm người thay mặt nhân dân, người cán bộ phải gồm đủ cả hai yếu tố nào?",
+    "options": [
+     "Đức và tài",
+     "Dân chủ và tập trung",
+     "Quyền lợi và nghĩa vụ",
+     "Lý luận và thực tiễn"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.1.d"
+   },
+   {
+    "id": "thay5-24",
+    "prompt": "Trong phiên họp đầu tiên của Chính phủ lâm thời (ngày 3/9/1945), Hồ Chí Minh đề nghị: “Chúng ta phải có một … dân chủ”. Từ còn thiếu là gì?",
+    "options": [
+     "chính phủ",
+     "quốc hội",
+     "mặt trận",
+     "hiến pháp"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.2.a"
+   },
+   {
+    "id": "thay5-25",
+    "prompt": "Quốc hội khóa I nước Việt Nam Dân chủ Cộng hòa họp phiên đầu tiên vào ngày nào?",
+    "options": [
+     "Ngày 6/1/1946",
+     "Ngày 3/9/1945",
+     "Ngày 2/9/1945",
+     "Ngày 2/3/1946"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.2.a"
+   },
+   {
+    "id": "thay5-26",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, Nhà nước quản lý xã hội bằng nhiều biện pháp, nhưng quan trọng nhất là quản lý bằng gì?",
+    "options": [
+     "Công tác kiểm tra",
+     "Đường lối, chủ trương",
+     "Hiến pháp và pháp luật",
+     "Bộ máy nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.2.b"
+   },
+   {
+    "id": "thay5-27",
+    "prompt": "Trong thư gửi Hội nghị Tư pháp toàn quốc, Hồ Chí Minh yêu cầu những người phụ trách thi hành pháp luật nêu cao cái gương nào?",
+    "options": [
+     "“Cần, kiệm, liêm, chính”",
+     "“Lo trước thiên hạ, vui sau thiên hạ”",
+     "“Trung với nước, hiếu với dân”",
+     "“Phụng công, thủ pháp, chí công vô tư”"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.2.b"
+   },
+   {
+    "id": "thay5-28",
+    "prompt": "Theo quan điểm “pháp quyền nhân nghĩa” của Hồ Chí Minh, quyền nào là quyền cao nhất trong các quyền tự nhiên của con người?",
+    "options": [
+     "Quyền sống",
+     "Quyền tự do",
+     "Quyền bình đẳng",
+     "Quyền mưu cầu hạnh phúc"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.2.c"
+   },
+   {
+    "id": "thay5-29",
+    "prompt": "Hồ Chí Minh nhấn mạnh: “Phải tổ chức sự kiểm soát, mà muốn kiểm soát đúng thì cũng phải có … giúp mới được”. Từ còn thiếu là gì?",
+    "options": [
+     "cấp ủy",
+     "pháp luật",
+     "Quốc hội",
+     "quần chúng"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.3.a"
+   },
+   {
+    "id": "thay5-30",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, căn bệnh nào là “bệnh gốc” sinh ra các bệnh tham ô, lãng phí?",
+    "options": [
+     "Đặc quyền, đặc lợi",
+     "Bệnh quan liêu",
+     "Chủ nghĩa cá nhân",
+     "Tư túng, chia rẽ"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.3.b"
+   },
+   {
+    "id": "thay5-31",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, giải pháp căn bản và có ý nghĩa lâu dài để phòng, chống tiêu cực trong Nhà nước là gì?",
+    "options": [
+     "Huy động sức mạnh của chủ nghĩa yêu nước vào cuộc chiến chống tiêu cực",
+     "Thực hành dân chủ rộng rãi, phát huy quyền làm chủ của nhân dân",
+     "Pháp luật, kỷ luật nghiêm minh, công tác kiểm tra thường xuyên",
+     "Cán bộ đi trước làm gương, chức vụ càng cao trách nhiệm càng lớn"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.3.b"
+   },
+   {
+    "id": "thay5-32",
+    "prompt": "Theo Hồ Chí Minh, trong xử lý tiêu cực của cán bộ, bên cạnh việc phạt nghiêm minh, đúng người đúng tội, cần lấy gì làm chủ yếu?",
+    "options": [
+     "Giáo dục, cảm hóa",
+     "Kiểm tra thường xuyên",
+     "Kỷ luật nghiêm khắc",
+     "Thuyên chuyển công tác"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, chương 4, mục II.3.b"
+   },
+   {
+    "id": "thay5-dang-01",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp giữa những yếu tố nào?",
+    "options": [
+     "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước",
+     "Chủ nghĩa Mác - Lênin với phong trào yêu nước và phong trào văn hóa",
+     "Chủ nghĩa Mác - Lênin với phong trào nông dân và phong trào yêu nước",
+     "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào trí thức"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 121 - 122"
+   },
+   {
+    "id": "thay5-dang-02",
+    "prompt": "Trong tác phẩm \"Đường cách mệnh\" (1927), Hồ Chí Minh khẳng định trước hết cách mạng muốn thành công phải có yếu tố nào?",
+    "options": [
+     "Chính quyền cách mệnh",
+     "Quân đội cách mệnh",
+     "Đảng cách mệnh",
+     "Đoàn thể cách mệnh"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 124"
+   },
+   {
+    "id": "thay5-dang-03",
+    "prompt": "Trong tác phẩm \"Đường cách mệnh\" (1927), Hồ Chí Minh khẳng định yếu tố nào đóng vai trò nòng cốt qua câu nói \"Đảng muốn vững thì phải có... làm cốt\"?",
+    "options": [
+     "quần chúng",
+     "kỷ luật",
+     "cán bộ",
+     "chủ nghĩa"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 124"
+   },
+   {
+    "id": "thay5-dang-04",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, học thuyết nào được Người đánh giá là \"chân chính nhất, chắc chắn nhất, cách mệnh nhất\"?",
+    "options": [
+     "Tư tưởng Khai sáng",
+     "Chủ nghĩa Tam dân",
+     "Chủ nghĩa nhân đạo",
+     "Chủ nghĩa Lênin"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 124"
+   },
+   {
+    "id": "thay5-dang-05",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, nguyên tắc nào được xác định là nguyên tắc tổ chức cơ bản của Đảng Cộng sản Việt Nam?",
+    "options": [
+     "Tập thể lãnh đạo",
+     "Tập trung dân chủ",
+     "Kỷ luật nghiêm minh",
+     "Tự phê bình và phê bình"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 127 - 128"
+   },
+   {
+    "id": "thay5-dang-06",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, nguyên tắc lãnh đạo của Đảng Cộng sản Việt Nam là gì?",
+    "options": [
+     "Hiệp thương dân chủ, thống nhất hành động",
+     "Tập trung dân chủ, kỷ luật tự giác",
+     "Tự phê bình và phê bình thường xuyên",
+     "Tập thể lãnh đạo, cá nhân phụ trách"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 129 - 130"
+   },
+   {
+    "id": "thay5-dang-07",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, tự phê bình và phê bình giữ vị trí vai trò gì trong công tác xây dựng Đảng?",
+    "options": [
+     "Là quy luật phát triển và nguyên tắc sinh hoạt cơ bản của Đảng",
+     "Là hình thức kỷ luật nội bộ áp dụng đối với đảng viên vi phạm",
+     "Là biện pháp hành chính thuộc thẩm quyền riêng của cấp ủy trên",
+     "Là nguyên tắc tổ chức bộ máy và phương thức quản lý của Đảng"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 128 - 129"
+   },
+   {
+    "id": "thay5-dang-08",
+    "prompt": "Câu nói \"Một Đảng mà giấu giếm khuyết điểm của mình là một Đảng hỏng\" trích từ tác phẩm nào của Hồ Chí Minh?",
+    "options": [
+     "\"Đường cách mệnh\" (1927)",
+     "\"Bản án chế độ thực dân Pháp\" (1925)",
+     "\"Di chúc\" (1969)",
+     "\"Sửa đổi lối làm việc\" (1947)"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 129"
+   },
+   {
+    "id": "thay5-dang-09",
+    "prompt": "Trong tác phẩm \"Di chúc\" (1969), Hồ Chí Minh căn dặn các đồng chí trong Đảng phải giữ gìn sự đoàn kết nhất trí như giữ gìn yếu tố nào?",
+    "options": [
+     "Sinh mệnh của bản thân",
+     "Con ngươi của mắt mình",
+     "Báu vật thiêng liêng nhất",
+     "Truyền thống của dân tộc"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 130"
+   },
+   {
+    "id": "thay5-dang-10",
+    "prompt": "Trong tác phẩm \"Di chúc\" (1969), Hồ Chí Minh khẳng định vị thế lịch sử của Đảng qua câu nói \"Đảng ta là một Đảng...\" bằng từ nào?",
+    "options": [
+     "lãnh đạo",
+     "tiên phong",
+     "cầm quyền",
+     "cách mệnh"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 131 - 132"
+   },
+   {
+    "id": "thay5-dang-11",
+    "prompt": "Trong bài phát biểu tại Lễ kỷ niệm 30 năm ngày thành lập Đảng (1960), Hồ Chí Minh khẳng định bản chất của Đảng qua câu nói \"Đảng ta là đạo đức, là...\"?",
+    "options": [
+     "trí tuệ",
+     "văn minh",
+     "danh dự",
+     "lương tâm"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 133"
+   },
+   {
+    "id": "thay5-dang-12",
+    "prompt": "Trong tác phẩm \"Sửa đổi lối làm việc\" (1947), Hồ Chí Minh khẳng định vai trò quyết định của đội ngũ cán bộ qua câu nói \"Cán bộ là... của mọi công việc\"?",
+    "options": [
+     "linh hồn",
+     "lực lượng",
+     "cái gốc",
+     "nòng cốt"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 135"
+   },
+   {
+    "id": "thay5-dang-13",
+    "prompt": "Trong tác phẩm \"Sửa đổi lối làm việc\" (1947), Hồ Chí Minh khẳng định vai trò quyết định của công tác cán bộ qua câu nói \"Muôn việc thành công hoặc thất bại đều do cán bộ...\" bằng cụm từ nào?",
+    "options": [
+     "đông hoặc ít",
+     "trẻ hoặc già",
+     "hăng hoặc trầm",
+     "tốt hoặc kém"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 135"
+   },
+   {
+    "id": "thay5-dang-14",
+    "prompt": "Trong tác phẩm \"Di chúc\" (1969), Hồ Chí Minh khẳng định mối quan hệ giữa Đảng với nhân dân qua câu nói \"Đảng vừa là người lãnh đạo, vừa là người... thật trung thành của nhân dân\"?",
+    "options": [
+     "đầy tớ",
+     "bạn đường",
+     "người thầy",
+     "người bảo hộ"
+    ],
+    "answer": 0,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 132"
+   },
+   {
+    "id": "thay5-dang-15",
+    "prompt": "Trong tác phẩm \"Sửa đổi lối làm việc\" (1947), Hồ Chí Minh đã ví chủ nghĩa cá nhân như hình ảnh nào sau đây?",
+    "options": [
+     "Một căn bệnh mãn tính",
+     "Một thứ kẻ thù giấu mặt",
+     "Một thứ vi trùng rất độc",
+     "Một loại nọc độc nguy hiểm"
+    ],
+    "answer": 2,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 114, 228"
+   },
+   {
+    "id": "thay5-dang-16",
+    "prompt": "Trong bài nói chuyện với học sinh, sinh viên năm 1955, Hồ Chí Minh khẳng định mối quan hệ giữa đức và tài qua câu nói \"Có tài mà không có đức là người...\"?",
+    "options": [
+     "nguy hiểm",
+     "vô dụng",
+     "tầm thường",
+     "ích kỷ"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 219"
+   },
+   {
+    "id": "thay5-dang-17",
+    "prompt": "Tác phẩm \"Nâng cao đạo đức cách mạng, quét sạch chủ nghĩa cá nhân\" được Hồ Chí Minh viết và đăng trên báo Nhân dân vào thời gian nào?",
+    "options": [
+     "Năm 1951",
+     "Năm 1960",
+     "Năm 1947",
+     "Năm 1969"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 228"
+   },
+   {
+    "id": "thay5-dang-18",
+    "prompt": "Tại Đại hội đại biểu toàn quốc lần thứ II của Đảng (1951), Hồ Chí Minh khẳng định Đảng Lao động Việt Nam phải là Đảng của lực lượng nào?",
+    "options": [
+     "Tầng lớp trí thức, giới văn nghệ sĩ và công nhân kỹ thuật",
+     "Giai cấp công nhân, nhân dân lao động và dân tộc Việt Nam",
+     "Toàn thể nhân dân các dân tộc thuộc địa trên toàn Đông Dương",
+     "Tầng lớp tiểu tư sản, thương gia và địa chủ yêu nước Việt Nam"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 122"
+   },
+   {
+    "id": "thay5-dang-19",
+    "prompt": "Theo tư tưởng Hồ Chí Minh, kỷ luật của Đảng Cộng sản Việt Nam mang đặc điểm tính chất nào sau đây?",
+    "options": [
+     "Chặt chẽ và cưỡng chế",
+     "Cố định và hành chính",
+     "Linh hoạt và ngẫu nhiên",
+     "Nghiêm minh và tự giác"
+    ],
+    "answer": 3,
+    "explanation": "Nguồn: Giáo trình 2021, tr. 128 - 129"
+   }
+  ]
+ },
+ {
+  "id": "thay-6",
+  "title": "Trúc Xanh",
+  "subtitle": "Chương V: đại đoàn kết toàn dân tộc và đoàn kết quốc tế (trò chơi không kèm giải thích)",
+  "questions": [
+   {
+    "id": "thay6-01",
+    "prompt": "Theo Hồ Chí Minh, yếu tố nào đóng vai trò là chiến lược lâu dài, nhất quán, quyết định sự thành công của cách mạng Việt Nam?",
+    "options": [
+     "Tăng cường lực lượng quân sự",
+     "Đấu tranh giai cấp triệt để",
+     "Đại đoàn kết toàn dân tộc",
+     "Tranh thủ viện trợ quốc tế"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-02",
+    "prompt": "Bài học lịch sử nào được Hồ Chí Minh tổng kết về mối quan hệ giữa đoàn kết và sự tồn vong của dân tộc Việt Nam?",
+    "options": [
+     "\"Lúc nào quân đội mạnh thì nước ta độc lập, tự do. Trái lại lúc nào quân đội yếu thì bị nước ngoài xâm lấn\"",
+     "\"Lúc nào dân ta đoàn kết muôn người như một thì nước ta độc lập, tự do. Trái lại lúc nào dân ta không đoàn kết thì bị nước ngoài xâm lấn\"",
+     "\"Lúc nào kinh tế phát triển thì nước ta độc lập, tự do. Trái lại lúc nào kinh tế suy yếu thì bị nước ngoài xâm lấn\"",
+     "\"Lúc nào ngoại giao khéo léo thì nước ta độc lập, tự do. Trái lại lúc nào ngoại giao kém thì bị nước ngoài xâm lấn\""
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-03",
+    "prompt": "Khẩu hiệu chiến lược nào của Hồ Chí Minh đã trở thành chân lý về vai trò của khối đại đoàn kết toàn dân tộc?",
+    "options": [
+     "\"Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản\"",
+     "\"Đoàn kết, đoàn kết, đại đoàn kết. Thành công, thành công, đại thành công\"",
+     "\"Không có gì quý hơn độc lập, tự do\"",
+     "\"Dù phải đốt cháy cả dãy Trường Sơn cũng phải giành cho được độc lập\""
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-04",
+    "prompt": "Luận điểm nào khẳng định mục đích ra mắt của Đảng Lao động Việt Nam ngày 3/3/1951 theo Hồ Chí Minh?",
+    "options": [
+     "\"Mục đích của Đảng Lao động Việt Nam có thể gồm trong 8 chữ là: ĐOÀN KẾT TOÀN DÂN, PHỤNG SỰ TỔ QUỐC\"",
+     "\"Mục đích của Đảng Lao động Việt Nam là lãnh đạo công nhân và nông dân đấu tranh giai cấp\"",
+     "\"Mục đích của Đảng Lao động Việt Nam là mở rộng quan hệ đối ngoại với các nước\"",
+     "\"Mục đích của Đảng Lao động Việt Nam là xây dựng quân đội chính quy và hiện đại\""
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-05",
+    "prompt": "Đối tượng nào bao gồm trong chủ thể của khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh?",
+    "options": [
+     "Chỉ gồm những người lao động sống ở trong nước",
+     "Chỉ gồm giai cấp công nhân và giai cấp nông dân lao động",
+     "Chỉ gồm các lực lượng tham gia vào các đoàn thể cách mạng",
+     "Toàn thể nhân dân Việt Nam, không phân biệt dân tộc, giai cấp, tầng lớp, tôn giáo, lứa tuổi"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-06",
+    "prompt": "Hồ Chí Minh dùng từ \"ta\" trong tư tưởng đại đoàn kết toàn dân tộc để chỉ những ai?",
+    "options": [
+     "Vừa là Đảng Cộng sản Việt Nam nói riêng, vừa là mọi người dân Việt Nam nói chung",
+     "Chỉ riêng giai cấp công nhân và giai cấp nông dân",
+     "Chỉ riêng lực lượng vũ trang nhân dân Việt Nam",
+     "Chỉ riêng các cán bộ và đảng viên Đảng Cộng sản Việt Nam"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-07",
+    "prompt": "Lực lượng nào tạo thành nền tảng của khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh?",
+    "options": [
+     "Công nhân, nông dân và trí thức",
+     "Nông dân, trí thức và thương gia",
+     "Lực lượng vũ trang và thanh niên",
+     "Công nhân, tiểu tư sản và tư sản dân tộc"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-08",
+    "prompt": "Yếu tố nào được Hồ Chí Minh xác định là \"hạt nhân\" của khối đại đoàn kết toàn dân tộc?",
+    "options": [
+     "Sự mở rộng hợp tác quốc tế",
+     "Sự đoàn kết và thống nhất trong Đảng",
+     "Sự phát triển kinh tế của đất nước",
+     "Lực lượng quốc phòng toàn dân"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-09",
+    "prompt": "Điểm quy tụ để xây dựng khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+     "Sự gia tăng thu nhập cá nhân của mọi tầng lớp",
+     "Độc lập, tự do của dân tộc và hạnh phúc của nhân dân",
+     "Việc mở rộng địa giới hành chính của quốc gia",
+     "Việc xoá bỏ hoàn toàn các tôn giáo trong xã hội"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-10",
+    "prompt": "Hồ Chí Minh thể hiện tinh thần khoan dung, đại độ đối với những người Việt Nam từng có quá khứ đi nhầm đường bằng câu nói nào?",
+    "options": [
+     "\"Không có gì quý hơn độc lập, tự do\"",
+     "\"Thà hy sinh tất cả chứ nhất định không chịu mất nước, nhất định không chịu làm nô lệ\"",
+     "\"Nước Việt Nam là một, dân tộc Việt Nam là một. Sông có thể cạn, núi có thể mòn, song chân lý ấy không bao giờ thay đổi\"",
+     "\"Bất kỳ ai mà thật thà tán thành hòa bình, thống nhất, độc lập, dân chủ thì dù những người đó trước đây chống chúng ta, bây giờ chúng ta cũng thật thà đoàn kết với họ\""
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-11",
+    "prompt": "Tổ chức nào là hình thức tập hợp đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh?",
+    "options": [
+     "Các hiệp hội thương mại tư nhân",
+     "Hệ thống các cơ quan hành chính nhà nước",
+     "Các câu lạc bộ tự phát của nhân dân",
+     "Mặt trận dân tộc thống nhất"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-12",
+    "prompt": "Tên gọi của Mặt trận dân tộc thống nhất do Đảng Cộng sản Việt Nam thành lập vào tháng 5/1941 là gì?",
+    "options": [
+     "Mặt trận Liên Việt",
+     "Mặt trận Dân chủ Đông Dương",
+     "Hội Phản đế Đồng minh",
+     "Mặt trận Việt Minh (Việt Nam Độc lập Đồng minh)"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-13",
+    "prompt": "Nguyên tắc làm việc chủ yếu trong quan hệ giữa các thành viên của Mặt trận dân tộc thống nhất là gì?",
+    "options": [
+     "Mệnh lệnh hành chính",
+     "Hiệp thương dân chủ",
+     "Bắt buộc tuân thủ không thảo luận",
+     "Quyết định cá nhân"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-14",
+    "prompt": "Vì sao Hồ Chí Minh khẳng định đại đoàn kết toàn dân tộc là một mục tiêu, nhiệm vụ hàng đầu của cách mạng Việt Nam?",
+    "options": [
+     "Vì đoàn kết quốc tế chỉ là phụ thuộc, không ảnh hưởng tới tiến trình cách mạng",
+     "Vì đoàn kết chỉ cần thiết trong giai đoạn đấu tranh giành chính quyền",
+     "Vì tập hợp nhân dân giúp cắt giảm chi phí quân sự và hành chính",
+     "Vì cách mạng là sự nghiệp của quần chúng, do quần chúng và vì quần chúng, đại đoàn kết tạo nên sức mạnh tự giải phóng"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-15",
+    "prompt": "Thái độ của Hồ Chí Minh đối với đồng bào các dân tộc thiểu số và các tôn giáo khác nhau được thể hiện như thế nào trong chính sách đại đoàn kết?",
+    "options": [
+     "Chỉ ưu tiên đoàn kết với các tôn giáo lớn và dân tộc đa số",
+     "Tôn trọng sự đa dạng, bảo đảm bình đẳng, đoàn kết tôn giáo, đoàn kết các dân tộc anh em trên cơ sở yêu nước",
+     "Coi tín ngưỡng tôn giáo là trở ngại cho việc xây dựng khối đại đoàn kết toàn dân",
+     "Yêu cầu xóa bỏ ranh giới tôn giáo và tập quán dân tộc để hòa nhập hoàn toàn"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-16",
+    "prompt": "Theo Hồ Chí Minh, vì sao giai cấp công nhân và giai cấp nông dân là gốc của khối đại đoàn kết toàn dân tộc?",
+    "options": [
+     "Vì họ là người trực tiếp sản xuất tài phú, đông đảo nhất và bị áp bức bóc lột nặng nề nhất",
+     "Vì họ nắm giữ toàn bộ cơ sở vật chất và tài chính quốc gia",
+     "Vì họ là lực lượng duy nhất có tri thức khoa học hiện đại trong xã hội",
+     "Vì họ có khả năng tài chính tự trang bị vũ khí cho cách mạng"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-17",
+    "prompt": "Quan điểm nào thể hiện thái độ bao dung, đại độ của Hồ Chí Minh đối với con người nhằm mở rộng khối đại đoàn kết?",
+    "options": [
+     "\"Trong mấy triệu người cũng có người thế này thế khác, nhưng thế này hay thế khác đều là dòng dõi tổ tiên ta. Vậy nên ta phải khoan hồng đại độ...\"",
+     "\"Giai cấp công nhân phải loại bỏ hoàn toàn các giai cấp khác khỏi khối đoàn kết\"",
+     "\"Chỉ đoàn kết với những người hoàn toàn không mắc sai lầm trong quá khứ\"",
+     "\"Ai có tài, có đức, có sức, có lòng phụng sự Tổ quốc thì ta tôn vinh họ làm lãnh đạo\""
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-18",
+    "prompt": "Điều kiện nào giúp củng cố niềm tin vào nhân dân trong xây dựng khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh?",
+    "options": [
+     "Chỉ tin tưởng vào nhân dân khi họ đã trải qua rèn luyện trong quân đội",
+     "Quán triệt sâu sắc quan điểm \"dân là gốc\", tin tưởng vào lực lượng và trí tuệ vô tận của quần chúng",
+     "Giới hạn sự tham gia của nhân dân vào các công việc kinh tế nhỏ lẻ",
+     "Đặt toàn bộ quyền quyết định vào các cán bộ lãnh đạo cấp cao"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-19",
+    "prompt": "Quan hệ giữa Đảng Cộng sản Việt Nam và Mặt trận dân tộc thống nhất được Hồ Chí Minh xác định như thế nào?",
+    "options": [
+     "Đảng và Mặt trận là hai tổ chức song song không có mối quan hệ với nhau",
+     "Đảng vừa là thành viên, vừa là lực lượng lãnh đạo Mặt trận",
+     "Đảng đứng ngoài Mặt trận để chỉ đạo độc lập",
+     "Mặt trận quản lý và điều hành trực tiếp mọi hoạt động của Đảng"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-20",
+    "prompt": "Phương pháp tự phê bình và phê bình trong Mặt trận dân tộc thống nhất phải dựa trên lập trường nào theo Hồ Chí Minh?",
+    "options": [
+     "Lập trường thân ái, vì nước, vì dân, giúp nhau cùng tiến bộ",
+     "Lập trường né tránh khuyết điểm để giữ hòa khí bề ngoài",
+     "Lập trường đấu tranh giai cấp gay gắt, triệt hạ lẫn nhau",
+     "Lập trường bảo vệ quyền lợi riêng của từng đảng phái"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-21",
+    "prompt": "Công tác vận động quần chúng (dân vận) có vai trò gì trong phương thức xây dựng khối đại đoàn kết toàn dân tộc?",
+    "options": [
+     "Bắt buộc nhân dân phải thực hiện các mệnh lệnh hành chính",
+     "Giúp thu hút, giáo dục, hướng dẫn quần chúng tự giác phấn đấu cho sự nghiệp cách mạng",
+     "Thay thế hoàn toàn các hình thức tổ chức đoàn thể nhân dân",
+     "Chỉ áp dụng đối với đồng bào các dân tộc thiểu số ở vùng sâu vùng xa"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-22",
+    "prompt": "Sự khác biệt bản chất giữa đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh và việc tập hợp lực lượng mang tính thủ đoạn chính trị là gì?",
+    "options": [
+     "Đại đoàn kết toàn dân tộc chỉ là biện pháp kỹ thuật thu hút quần chúng khi gặp khó khăn",
+     "Đại đoàn kết toàn dân tộc là việc duy trì sự phục tùng tuyệt đối của nhân dân đối với chính quyền",
+     "Đại đoàn kết toàn dân tộc là chiến lược lâu dài, nhất quán, chân thành xuất phát từ lợi ích dân tộc; không phải là thủ đoạn chính trị tập hợp lực lượng tạm thời",
+     "Đại đoàn kết toàn dân tộc là sự nhượng bộ nguyên tắc giai cấp để thu hút tầng lớp tư sản"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-23",
+    "prompt": "Hồ Chí Minh đã giải quyết mối quan hệ giữa \"lợi ích chung của dân tộc\" và \"lợi ích riêng của các tầng lớp nhân dân\" như thế nào trong điều kiện xây dựng khối đại đoàn kết?",
+    "options": [
+     "Đặt lợi ích riêng của từng cá nhân lên trước lợi ích chung của quốc gia",
+     "Xem các lợi ích khác biệt là yếu tố nguy hại cần tiêu diệt hoàn toàn",
+     "Đặt lợi ích giai cấp công nhân lên trên và xóa bỏ toàn bộ các lợi ích cá nhân khác",
+     "Lấy lợi ích tối cao của dân tộc làm điểm quy tụ, đồng thời tôn trọng và kết hợp hài hòa các lợi ích khác biệt chính đáng"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-24",
+    "prompt": "Đánh giá mối quan hệ giữa việc đứng vững trên lập trường giai cấp công nhân và việc mở rộng khối đại đoàn kết toàn dân tộc trong tư tưởng Hồ Chí Minh?",
+    "options": [
+     "Mở rộng đoàn kết là sự tự phát của nhân dân, không phụ thuộc vào lập trường giai cấp",
+     "Lập trường giai cấp công nhân mâu thuẫn trực tiếp và cản trở việc thu hút các tầng lớp trung lưu",
+     "Việc mở rộng đoàn kết đòi hỏi phải từ bỏ hoàn toàn tính chất giai cấp của Đảng",
+     "Lập trường giai cấp công nhân giúp xác định đúng bản chất, hướng tiến lên và giữ vững mục tiêu cách mạng, từ đó mở rộng khối đoàn kết không bị chao đảo hay chệch hướng"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-25",
+    "prompt": "Vì sao việc xây dựng Mặt trận dân tộc thống nhất phải tuân thủ nguyên tắc đoàn kết lâu dài, chặt chẽ, chân thành, thân ái, giúp đỡ nhau cùng tiến bộ?",
+    "options": [
+     "Vì các đảng phái trong Mặt trận phải hoàn toàn từ bỏ bản chất riêng của tổ chức mình",
+     "Vì Mặt trận là nơi thi hành các bản án kỷ luật đối với các đoàn thể yếu kém",
+     "Vì các giai cấp, tầng lớp có lợi ích chung lâu dài nhưng còn những khác biệt về nhận thức và lợi ích riêng, cần giúp nhau sửa chữa khuyết điểm để cùng tiến bộ",
+     "Vì sự tồn tại của Mặt trận chỉ mang tính chất ngắn hạn trong thời chiến"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-26",
+    "prompt": "Vai trò hạt nhân của các đoàn thể nhân dân và tổ chức quần chúng đối với sự bền vững của Mặt trận dân tộc thống nhất theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+     "Các đoàn thể chỉ có nhiệm vụ thu tài chính đóng góp cho quỹ Mặt trận",
+     "Các đoàn thể thay thế vai trò quản lý nhà nước ở các địa phương",
+     "Các đoàn thể là sợi dây gắn kết Đảng với nhân dân, là nòng cốt thu hút quần chúng vào Mặt trận, tạo nên sức mạnh thực tế của khối đại đoàn kết",
+     "Các đoàn thể hoạt động độc lập và không chịu sự lãnh đạo của Mặt trận"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-27",
+    "prompt": "Thực chất của việc kết hợp sức mạnh dân tộc với sức mạnh thời đại theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+     "Kết hợp tiềm lực kinh tế trong nước với nguồn vốn vay nước ngoài",
+     "Kết hợp chủ nghĩa yêu nước chân chính với chủ nghĩa quốc tế chân chính",
+     "Kết hợp truyền thống văn hóa cổ truyền với văn hóa phương Tây",
+     "Kết hợp quân đội thường trực với lực lượng dân quân tự vệ"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-28",
+    "prompt": "Lực lượng nào được Hồ Chí Minh coi là nòng cốt của khối đoàn kết quốc tế?",
+    "options": [
+     "Bọn tư sản dân tộc ở các nước thuộc địa",
+     "Các phe phái quân sự đối lập ở Châu Âu",
+     "Phong trào cộng sản và công nhân quốc tế",
+     "Các tổ chức từ thiện phi chính phủ"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-29",
+    "prompt": "Hồ Chí Minh định hướng xây dựng bao nhiêu tầng mặt trận trong hình thức tổ chức đoàn kết quốc tế?",
+    "options": [
+     "Bốn tầng mặt trận",
+     "Ba tầng mặt trận",
+     "Hai tầng mặt trận",
+     "Năm tầng mặt trận"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-30",
+    "prompt": "Tầng mặt trận quốc tế trực tiếp liên kết ba nước Đông Dương chống kẻ thù chung theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+     "Mặt trận nhân dân Á - Phi đoàn kết với Việt Nam",
+     "Mặt trận nhân dân thế giới chống đế quốc",
+     "Mặt trận đại đoàn kết dân tộc Việt Nam",
+     "Mặt trận đoàn kết Việt - Lào - Campuchia"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-31",
+    "prompt": "Nguyên tắc đoàn kết quốc tế hàng đầu được Hồ Chí Minh xác định dựa trên cơ sở nào?",
+    "options": [
+     "Đánh đổi chủ quyền quốc gia lấy nguồn viện trợ",
+     "Phụ thuộc hoàn toàn vào đường lối của các nước lớn",
+     "Thống nhất mục tiêu và lợi ích; có lý, có tình",
+     "Loại bỏ tính độc lập tự chủ của dân tộc"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-32",
+    "prompt": "Câu nói nào của Hồ Chí Minh nhấn mạnh nguyên tắc tự lực tự cường khi tranh thủ sự giúp đỡ quốc tế?",
+    "options": [
+     "\"Muốn người ta giúp mình, thì trước hết mình phải tự giúp lấy mình đã\"",
+     "\"Nước Việt Nam là một, dân tộc Việt Nam là một\"",
+     "\"Đoàn kết, đoàn kết, đại đoàn kết\"",
+     "\"Không có gì quý hơn độc lập, tự do\""
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-33",
+    "prompt": "Lực lượng tiến bộ nào trên thế giới cũng được Hồ Chí Minh chủ trương tập hợp vào khối đoàn kết quốc tế?",
+    "options": [
+     "Các lực lượng ủng hộ duy trì chế độ thuộc địa",
+     "Các tập đoàn tài chính độc quyền ở phương Tây",
+     "Những người yêu chuộng hòa bình, dân chủ, tự do và công lý",
+     "Bọn quân phiệt xâm lược ở các nước đế quốc"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-34",
+    "prompt": "Khẩu hiệu chiến lược của chủ nghĩa Mác - Lênin được Hồ Chí Minh phát triển sáng tạo trong đoàn kết quốc tế là gì?",
+    "options": [
+     "\"Bốn phương vô sản đều là anh em\"",
+     "\"Vô sản tất cả các nước và các dân tộc bị áp bức, đoàn kết lại\"",
+     "\"Lương giáo đoàn kết, toàn dân đoàn kết\"",
+     "\"Thế giới vô sản giai cấp liên hợp lại\""
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-35",
+    "prompt": "Vì sao việc kết hợp sức mạnh dân tộc với sức mạnh thời đại là yếu tố quyết định thắng lợi của cách mạng Việt Nam?",
+    "options": [
+     "Vì đường lối cách mạng Việt Nam do các tổ chức quốc tế hoạch định hoàn toàn",
+     "Vì cách mạng Việt Nam là một bộ phận của cách mạng thế giới, tranh thủ sự ủng hộ quốc tế tạo nên sức mạnh tổng hợp thắng kẻ thù",
+     "Vì các nước lớn sẽ thay Việt Nam giải quyết các xung đột quân sự",
+     "Vì nội lực trong nước không đủ sức tự tiến hành kháng chiến"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-36",
+    "prompt": "Mối quan hệ giữa sức mạnh dân tộc và sức mạnh thời đại trong tư tưởng Hồ Chí Minh được xác định như thế nào?",
+    "options": [
+     "Sức mạnh dân tộc chỉ có ý nghĩa trong giai đoạn hòa bình xây dựng",
+     "Sức mạnh dân tộc là gốc, là quyết định; sức mạnh thời đại là rất quan trọng và phát huy tác dụng thông qua sức mạnh dân tộc",
+     "Hai nguồn sức mạnh này hoàn toàn tách biệt và không hỗ trợ lẫn nhau",
+     "Sức mạnh thời đại giữ vai trò quyết định hoàn toàn, sức mạnh dân tộc là thứ yếu"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-37",
+    "prompt": "Ý nghĩa của phương châm \"có lý, có tình\" trong xử lý các bất đồng thuộc phong trào cộng sản và công nhân quốc tế theo tư tưởng Hồ Chí Minh là gì?",
+    "options": [
+     "Công khai chỉ trích gay gắt các sai lầm của các đảng bạn trên các phương tiện truyền thông",
+     "Né tránh các vấn đề bất đồng để giữ mối quan hệ hình thức",
+     "Tuân thủ các nguyên tắc Mác - Lênin, tôn trọng độc lập của nhau, ứng xử có trước có sau, kiên nhẫn thuyết phục bằng tình đồng chí",
+     "Sử dụng áp lực chính trị để buộc các đảng khác tuân theo quan điểm của mình"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-38",
+    "prompt": "Nội dung nào phản ánh đúng thái độ của Hồ Chí Minh đối với nhân dân các nước đi xâm lược (như nhân dân Pháp, nhân dân Mỹ)?",
+    "options": [
+     "Phân biệt rõ giữa nhân dân lao động tiến bộ với giai cấp cầm quyền hiếu chiến xâm lược",
+     "Chỉ đoàn kết với nhân dân các nước đi xâm lược sau khi chiến tranh kết thúc",
+     "Coi toàn bộ nhân dân nước đi xâm lược đều là kẻ thù của dân tộc Việt Nam",
+     "Từ chối mọi sự giúp đỡ từ các đoàn thể nhân dân ở các nước đi xâm lược"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-39",
+    "prompt": "Mục tiêu chung làm cơ sở cho sự đoàn kết giữa Việt Nam với phong trào giải phóng dân tộc trên thế giới là gì?",
+    "options": [
+     "Xây dựng mô hình kinh tế thị trường tự do",
+     "Đấu tranh chống chủ nghĩa đế quốc, chủ nghĩa thực dân để giành độc lập, tự do",
+     "Thành lập các liên minh quân sự tiến công",
+     "Đồng hóa các giá trị văn hóa giữa các quốc gia"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-40",
+    "prompt": "Sự sáng tạo của Hồ Chí Minh trong việc xác định lực lượng đoàn kết quốc tế so với lý luận Mác - Lênin truyền thống thể hiện ở điểm nào?",
+    "options": [
+     "Đặt tư sản dân tộc các nước đế quốc làm nòng cốt cho đoàn kết quốc tế",
+     "Bổ sung phong trào giải phóng dân tộc và lực lượng tiến bộ yêu chuộng hòa bình bên cạnh phong trào vô sản quốc tế",
+     "Phủ nhận vai trò của giai cấp công nhân quốc tế trong sự nghiệp giải phóng dân tộc",
+     "Chỉ tập trung đoàn kết với các nước láng giềng có chung biên giới"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-41",
+    "prompt": "Trình bày sự kết hợp logic giữa hai nguyên tắc \"thống nhất mục tiêu, lợi ích\" và \"độc lập, tự chủ, tự lực tự cường\" trong đoàn kết quốc tế của Hồ Chí Minh?",
+    "options": [
+     "Tự lực tự cường đòi hỏi từ chối sự giúp đỡ quốc tế để giữ nguyên vẹn mục tiêu",
+     "Tự lực tự cường giúp nâng cao vị thế và thực lực để đoàn kết bình đẳng, còn thống nhất mục tiêu giúp mở rộng liên minh mà không tổn hại đến độc lập dân tộc",
+     "Thống nhất mục tiêu đòi hỏi quốc gia phải chấp nhận sự điều hành từ trung tâm quốc tế",
+     "Hai nguyên tắc này loại trừ lẫn nhau trong quá trình thực thi chính sách đối ngoại"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-42",
+    "prompt": "Đánh giá ý nghĩa lịch sử của tư tưởng bốn tầng mặt trận đoàn kết quốc tế do Hồ Chí Minh khởi xướng đối với thắng lợi của cách mạng Việt Nam?",
+    "options": [
+     "Thay thế hoàn toàn lực lượng vũ trang trong nước bằng quân tình nguyện quốc tế",
+     "Tạo nên một trận tuyến nhân dân thế giới rộng lớn bao vây, cô lập kẻ thù, tranh thủ tối đa sự hỗ trợ tinh thần và vật chất cho kháng chiến",
+     "Thu hẹp phạm vi đối ngoại của Việt Nam trong khu vực Đông Nam Á",
+     "Làm cho cách mạng Việt Nam trở thành lực lượng chi phối các tổ chức quốc tế"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-43",
+    "prompt": "Nghị quyết nào của Bộ Chính trị Trung ương Đảng khóa VII đã kế thừa và phát triển tư tưởng Hồ Chí Minh về đại đoàn kết dân tộc trong thời kỳ đổi mới?",
+    "options": [
+     "Nghị quyết số 05-NQ/TW ngày 5/5/1995",
+     "Nghị quyết số 07-NQ/TW ngày 17/11/1993",
+     "Nghị quyết số 10-NQ/TW ngày 10/10/2000",
+     "Nghị quyết số 01-NQ/TW ngày 1/1/1990"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-44",
+    "prompt": "Trong giai đoạn hiện nay, sức mạnh của khối đại đoàn kết toàn dân tộc cần tập trung vào mục tiêu chủ yếu nào?",
+    "options": [
+     "Tập trung mọi nguồn lực cho quân sự bên ngoài",
+     "Xóa bỏ hoàn toàn thành phần kinh tế tư nhân",
+     "Chiến thắng nghèo nàn, lạc hậu, thực hiện dân giàu, nước mạnh, dân chủ, công bằng, văn minh",
+     "Duy trì nền kinh tế tự cấp tự túc khép kín"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-45",
+    "prompt": "Nền tảng của khối đại đoàn kết toàn dân tộc trong giai đoạn hiện nay dưới sự lãnh đạo của Đảng là gì?",
+    "options": [
+     "Liên minh thương gia - thanh niên - phụ nữ",
+     "Khối liên kết các doanh nghiệp nước ngoài",
+     "Liên minh tư sản - địa chủ - trí thức",
+     "Liên minh công nhân - nông dân - trí thức"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-46",
+    "prompt": "Đường lối đối ngoại hiện nay của Đảng và Nhà nước ta vận dụng tư tưởng đoàn kết quốc tế của Hồ Chí Minh bao gồm nội dung nào?",
+    "options": [
+     "Liên minh quân sự khép kín với các nước láng giềng",
+     "Chỉ mở rộng quan hệ thương mại với các nước phát triển",
+     "Khép kín đối ngoại để tự bảo vệ an ninh quốc gia",
+     "Độc lập, tự chủ, hòa bình, hợp tác và phát triển; đa phương hóa, đa dạng hóa quan hệ"
+    ],
+    "answer": 3,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-47",
+    "prompt": "Yêu cầu quán triệt tư tưởng Hồ Chí Minh về đại đoàn kết toàn dân tộc trong việc hoạch định chủ trương, đường lối của Đảng giai đoạn hiện nay là gì?",
+    "options": [
+     "Ưu tiên phát triển lợi ích của nhóm doanh nghiệp lớn",
+     "Đặt lợi ích cá nhân của người lao động độc lập với lợi ích quốc gia",
+     "Lấy lợi ích dân tộc, đất nước lên hàng đầu, làm cơ sở xây dựng các chính sách kinh tế - xã hội",
+     "Áp dụng rập khuôn chính sách của các nước phát triển"
+    ],
+    "answer": 2,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-48",
+    "prompt": "Vai trò của Mặt trận Tổ quốc Việt Nam và các đoàn thể nhân dân trong việc phát huy khối đại đoàn kết toàn dân tộc hiện nay được thể hiện ra sao?",
+    "options": [
+     "Giảm bớt các hoạt động vận động quần chúng để tập trung kinh doanh",
+     "Đổi mới nội dung và phương thức hoạt động, đại diện quyền và lợi ích hợp pháp của nhân dân, làm nòng cốt đoàn kết",
+     "Chỉ chú trọng công tác đối ngoại với các tổ chức phi chính phủ",
+     "Chuyển sang thực hiện các chức năng quản lý nhà nước thay các bộ ngành"
+    ],
+    "answer": 1,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-49",
+    "prompt": "Mối quan hệ biện chứng giữa đại đoàn kết toàn dân tộc và đoàn kết quốc tế trong thời kỳ hội nhập quốc tế hiện nay được thể hiện như thế nào?",
+    "options": [
+     "Đại đoàn kết toàn dân tộc là cơ sở phát huy nội lực để hội nhập thành công, còn đoàn kết quốc tế giúp tranh thủ ngoại lực để tăng cường sức mạnh dân tộc",
+     "Đoàn kết quốc tế là yếu tố quyết định thay thế cho việc xây dựng đại đoàn kết trong nước",
+     "Đại đoàn kết trong nước chỉ có tác dụng bảo vệ an ninh quốc phòng, không liên quan đến đối ngoại",
+     "Hội nhập quốc tế đòi hỏi phải giảm bớt vai trò lãnh đạo của Đảng đối với khối đại đoàn kết"
+    ],
+    "answer": 0,
+    "explanation": ""
+   },
+   {
+    "id": "thay6-50",
+    "prompt": "Phương châm \"Việt Nam là bạn, là đối tác tin cậy và là thành viên có trách nhiệm của cộng đồng quốc tế\" thể hiện sự vận dụng sáng tạo tư tưởng Hồ Chí Minh nào?",
+    "options": [
+     "Tư tưởng đặt lợi ích quốc tế lên trên lợi ích tối cao của dân tộc",
+     "Tư tưởng phụ thuộc vào các nước lớn để đảm bảo an ninh",
+     "Tư tưởng đoàn kết quốc tế trên cơ sở bình đẳng, cùng có lợi, kết hợp chủ nghĩa yêu nước với chủ nghĩa quốc tế chân chính",
+     "Tư tưởng biệt lập và khép kín quốc gia để giữ vững bản sắc"
+    ],
+    "answer": 2,
+    "explanation": ""
+   }
+  ]
+ }
+]
