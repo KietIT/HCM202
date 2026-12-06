@@ -1,8 +1,9 @@
 import { allGames, officialId, quizletUrl, newSession, isCorrect, readState, state, sessionKey, rememberSession, archiveSession, markStudied, recordMistake, collectMistakes, syncChange } from './engine.js';
 import { back, chapters, esc, heading, icon } from './ui.js';
+import { createQuestionSearch } from './search.js';
 
 const main = document.querySelector('main');
-let games, official, questions, catalog, timer, chapterSets;
+let games, official, questions, catalog, timer, chapterSets, searchPage;
 const route = () => location.hash.slice(1) || 'home';
 const currentKey = () => route().split('/')[1] || state.last;
 const label = source => catalog.get(source)?.title || 'Bộ câu hỏi';
@@ -165,7 +166,7 @@ function tick() {
 }
 function render() {
   const [page,id]=route().split('/');
-  const pages={home,main:home,games:gamesPage,chapters:chapterPage,exam:()=>examPage(id),official:()=>officialPage(id),set:()=>games.some(g=>g.id===id)?setPage(catalog.get(id)):gamesPage(),study:questionPage,history:historyPage,
+  const pages={home,main:home,games:gamesPage,chapters:chapterPage,search:searchPage,exam:()=>examPage(id),official:()=>officialPage(id),set:()=>games.some(g=>g.id===id)?setPage(catalog.get(id)):gamesPage(),study:questionPage,history:historyPage,
     result:()=>{const s=state.history.find(h=>h.id===id);return s?resultPage(s):historyPage();}};
   main.innerHTML=(Object.hasOwn(pages,page)?pages[page]:home)();
   if(!state.saved) main.insertAdjacentHTML('afterbegin','<p role="status">Trình duyệt chưa lưu được tiến độ. Hãy giữ trang này mở trong lúc làm bài.</p>');
@@ -259,6 +260,7 @@ try {
   const combined={id:allGames,title:'Tất cả mini game',questions:games.flatMap(s=>s.questions)};
   catalog=new Map([combined,...games,official,...chapterSets,...chapterSets.flatMap(c=>c.parts)].map(s=>[s.id,s]));
   questions=new Map([...combined.questions,...cards].map(q=>[q.id,q]));
+  searchPage=createQuestionSearch(main,chapterSets,games,answerText,answerNotes);
   const usable=s=>s && catalog.has(s.source) && Array.isArray(s.ids) && s.ids.length && s.ids.every(id=>questions.has(id));
   readState(usable,questions);
   window.addEventListener('storage',event=>{if(syncChange(event,usable))render();});
