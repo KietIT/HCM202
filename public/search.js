@@ -35,7 +35,7 @@ export function createQuestionSearch(main, chapterSets, games, answerText, answe
   }
   function result({q,location}) {
     const options = q.options ? '<ol type="A">'+q.options.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ol>' : '';
-    return '<details class="search-hit"><summary><small>'+esc(location)+'</small>'+esc(q.prompt)+'</summary>'+
+    return '<details class="search-hit" open><summary><small>'+esc(location)+'</small>'+esc(q.prompt)+'</summary>'+
       options+'<p class="search-answer"><strong>Đáp án: '+esc(answerText(q,q.answer))+'</strong></p>'+answerNotes(q)+'</details>';
   }
   function resultsMarkup() {
@@ -68,7 +68,7 @@ export function createQuestionSearch(main, chapterSets, games, answerText, answe
     main.querySelector('#search-results').focus();
   });
   return function searchPage() {
-    return back()+heading('Tìm kiếm câu hỏi','Tra theo từ khóa trong câu hỏi, phương án hoặc lời giải. Chọn một kết quả để xem đáp án.')+
+    return back()+heading('Tìm kiếm câu hỏi','Tra theo từ khóa trong câu hỏi, phương án hoặc lời giải.')+
       '<div class="panel"><div class="fields"><label class="field">Từ khóa<input type="search" id="question-query" placeholder="Ví dụ: đại đoàn kết" value="'+esc(query)+'"></label>'+
       '<label class="field">Nguồn câu hỏi<select id="question-source">'+[['all','Cả hai nguồn'],['quizlet','Quizlet'],['games','Mini game']].map(([id,name])=>
         '<option value="'+id+'" '+(source===id?'selected':'')+'>'+name+'</option>').join('')+'</select></label></div></div>'+
