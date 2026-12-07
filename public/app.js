@@ -130,15 +130,15 @@ function answerText(q,value) {
   if (Array.isArray(value)) return value.map(i=>answerText(q,i)).join('\n');
   return q.options ? String.fromCharCode(65+value)+'. '+q.options[value] : value;
 }
-function answerNotes(q) {
+function answerNotes(q, renderText=esc) {
   const chars=Array.from(q.explanation || '');
   const fragments=[];
   let cursor=0;
   for (const [start,end] of q.explanationBold || []) {
-    fragments.push(esc(chars.slice(cursor,start).join('')), '<strong>'+esc(chars.slice(start,end).join(''))+'</strong>');
+    fragments.push(renderText(chars.slice(cursor,start).join('')), '<strong>'+renderText(chars.slice(start,end).join(''))+'</strong>');
     cursor=end;
   }
-  fragments.push(esc(chars.slice(cursor).join('')));
+  fragments.push(renderText(chars.slice(cursor).join('')));
   return (chars.length?'<p class="source-note">'+fragments.join('')+'</p>':'')+
     (q.reviewedAlternative?'<small class="meta">Phương án in đậm được đối chiếu theo nội dung đáp án của câu chính.</small>':'')+
     (q.answerImages || []).map(url=>'<p><a class="text-link" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Xem ảnh kèm đáp án trên Quizlet ↗</a></p>').join('');

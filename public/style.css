@@ -29,6 +29,7 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.15;text-wrap
 .search-hit ol{padding-left:32px}
 .search-hit li{padding:3px 0}
 .search-answer{white-space:pre-line}
+.search-hit mark{background:#ffe399;color:inherit;border-radius:2px}
 @media(min-width:651px) and (max-width:1050px){.bar{gap:16px}nav{gap:12px}}
 
 .study-layout {

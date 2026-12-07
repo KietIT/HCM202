@@ -1,8 +1,45 @@
 import { back, esc, heading } from './ui.js';
 
+function fold(text) {
+  return text.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
+}
+
 function normalize(text) {
-  return text.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu, '')
-    .replace(/đ/g, 'd').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  return fold(text).replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+
+function highlight(text, words) {
+  if (!words.length) return esc(text);
+  const folded = fold(text);
+  const ranges = [];
+  for (const word of words) {
+    let start = folded.indexOf(word);
+    while (start !== -1) {
+      ranges.push([start, start + word.length]);
+      start = folded.indexOf(word, start + 1);
+    }
+  }
+  if (!ranges.length) return esc(text);
+
+  // Keep combining accents attached to the original character when slicing.
+  const offsets = [];
+  for (const {0: cluster, index} of text.matchAll(/\P{M}\p{M}*|\p{M}+/gu)) {
+    for (let i = 0; i < fold(cluster).length; i++) offsets.push(index);
+  }
+  offsets.push(text.length);
+  ranges.sort((a,b) => a[0]-b[0]);
+  const merged = [];
+  for (const range of ranges) {
+    const last = merged.at(-1);
+    if (last && range[0] <= last[1]) last[1] = Math.max(last[1], range[1]);
+    else merged.push(range);
+  }
+  let cursor = 0, html = '';
+  for (const [start,end] of merged) {
+    html += esc(text.slice(cursor, offsets[start])) + '<mark>' + esc(text.slice(offsets[start], offsets[end])) + '</mark>';
+    cursor = offsets[end];
+  }
+  return html + esc(text.slice(cursor));
 }
 
 export function createQuestionSearch(main, chapterSets, games, answerText, answerNotes) {
@@ -24,22 +61,23 @@ export function createQuestionSearch(main, chapterSets, games, answerText, answe
 
   let query = '', source = 'all', page = 0;
   const pageSize = 20;
-  function matches() {
-    const phrase = normalize(query);
-    const words = phrase.split(' ').filter(Boolean);
+  function matches(phrase,words) {
     const results = entries.filter(entry => (source === 'all' || entry.source === source)
       && words.every(word => entry.text.includes(word)));
     if (!phrase) return results;
     const rank = entry => entry.prompt.includes(phrase) ? 0 : words.every(word => entry.prompt.includes(word)) ? 1 : 2;
     return results.sort((a,b) => rank(a)-rank(b));
   }
-  function result({q,location}) {
-    const options = q.options ? '<ol type="A">'+q.options.map(o=>'<li>'+esc(o)+'</li>').join('')+'</ol>' : '';
-    return '<details class="search-hit" open><summary><small>'+esc(location)+'</small>'+esc(q.prompt)+'</summary>'+
-      options+'<p class="search-answer"><strong>Đáp án: '+esc(answerText(q,q.answer))+'</strong></p>'+answerNotes(q)+'</details>';
+  function result({q,location}, renderText) {
+    const options = q.options ? '<ol type="A">'+q.options.map(o=>'<li>'+renderText(o)+'</li>').join('')+'</ol>' : '';
+    return '<details class="search-hit" open><summary><small>'+renderText(location)+'</small>'+renderText(q.prompt)+'</summary>'+
+      options+'<p class="search-answer"><strong>Đáp án: '+renderText(answerText(q,q.answer))+'</strong></p>'+answerNotes(q,renderText)+'</details>';
   }
   function resultsMarkup() {
-    const items = matches();
+    const phrase = normalize(query);
+    const words = [...new Set(phrase.split(' ').filter(Boolean))];
+    const items = matches(phrase,words);
+    const renderText = text => highlight(text, words);
     if (!items.length) return '<p role="status">Không tìm thấy câu hỏi. Hãy thử từ khóa ngắn hơn hoặc chọn cả hai nguồn.</p>';
     const start = page*pageSize, end = Math.min(start+pageSize,items.length);
     const pager = items.length <= pageSize ? '' : '<div class="actions" aria-label="Phân trang">'+
@@ -47,7 +85,7 @@ export function createQuestionSearch(main, chapterSets, games, answerText, answe
       '<span>Trang '+(page+1)+' / '+Math.ceil(items.length/pageSize)+'</span>'+
       '<button class="secondary" data-search-page="1" '+(end===items.length?'disabled':'')+'>Trang sau</button></div>';
     return '<p class="meta" role="status">Hiển thị '+(start+1)+'–'+end+' trong '+items.length+' câu hỏi</p>'+
-      items.slice(start,end).map(result).join('')+pager;
+      items.slice(start,end).map(item=>result(item,renderText)).join('')+pager;
   }
   function refresh() {
     main.querySelector('#search-results').innerHTML = resultsMarkup();
