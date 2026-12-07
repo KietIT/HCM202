@@ -41,21 +41,27 @@ function practiceButton(set) {
   const s=state.sessions[sessionKey(set.id,'practice')];
   return '<button class="primary" data-practice="'+set.id+'">'+(s?'Tiếp tục · Câu '+(s.index+1):'Bắt đầu ôn tập')+'</button>';
 }
+function partArrow(part, direction, verb) {
+  const target = esc(verb+' '+part.title);
+  return '<button type="button" class="secondary part-arrow" data-practice="'+esc(part.id)+'" aria-label="'+target+'" title="'+target+'">'+icon(direction)+'</button>';
+}
 function partNavigation(session) {
   if (session.mode !== 'practice') return '';
   const index = orderedParts.indexOf(catalog.get(session.source));
   if (index < 0) return '';
   const previous = orderedParts[index - 1];
   const next = orderedParts[index + 1];
-  const backButton = previous ? '<button class="secondary" data-practice="'+previous.id+'">Quay lại '+esc(previous.title)+'</button>' : '';
-  const forwardButton = next ? '<button class="secondary" data-practice="'+next.id+'">Sang '+esc(next.title)+'</button>' : '<a class="secondary button" href="#official">Chọn chương để ôn lại</a>';
+  const backButton = previous ? partArrow(previous,'back','Quay lại') : '';
+  const forwardButton = next ? partArrow(next,'next','Sang') : '';
   const groups = chapterSets.map(chapter => {
     const options = chapter.parts.map(part =>
       '<option value="'+esc(part.id)+'"'+(part.id === session.source ? ' selected' : '')+'>'+esc(part.title)+'</option>'
     ).join('');
     return '<optgroup label="Chương '+esc(chapter.chapter)+'">'+options+'</optgroup>';
   }).join('');
-  return backButton + forwardButton + '<label class="field">Chọn nhanh chương và phần<select name="practice-part">'+groups+'</select></label>';
+  const picker = '<select name="practice-part" aria-label="Chọn nhanh chương và phần" title="Chọn nhanh chương và phần">'+groups+'</select>';
+  return '<div class="part-navigation">'+backButton+picker+forwardButton+'</div>'+
+    (next ? '' : '<a class="secondary button" href="#official">Chọn chương để ôn lại</a>');
 }
 function mistakeReview(set) {
   const count=set.questions.filter(q=>state.mistakes.has(q.id)).length;
