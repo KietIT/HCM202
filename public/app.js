@@ -106,19 +106,22 @@ function examPage(source) {
   const chosen = available.find(s=>s.id===source) || official;
   return back()+heading('Luyện đề','Chọn nguồn và số câu. Mỗi câu tương ứng một phút làm bài. Bạn có thể đổi đáp án trước khi nộp.')+
     '<form id="exam-form" class="panel"><div class="fields"><label class="field">Nguồn câu hỏi<select name="source">'+available.map(s=>'<option value="'+s.id+'" '+(s.id===chosen.id?'selected':'')+'>'+esc(s.title)+' ('+s.questions.length+')</option>').join('')+
-    '</select></label><label class="field">Số câu<input type="number" required min="1" max="'+chosen.questions.length+'" name="count" value="'+Math.min(20,chosen.questions.length)+'"></label></div><div class="actions"><button class="primary">Bắt đầu làm đề</button></div></form>'+resume(['exam']);
+    '</select></label><label class="field">Số câu<input type="number" required min="1" max="'+chosen.questions.length+'" name="count" value="'+Math.min(20,chosen.questions.length)+'"></label></div>'+
+    '<label class="exam-shuffle"><input type="checkbox" name="shuffleOptions"> Đảo vị trí đáp án</label>'+
+    '<div class="actions"><button class="primary">Bắt đầu làm đề</button></div></form>'+resume(['exam']);
 }
 function chapterPage() {
   return back()+heading('Mục lục giáo trình','Nội dung tham khảo từ slide bài giảng HCM202, bản cập nhật SP24.')+
     '<div class="panel">'+chapters.map(([roman,title,sessions,desc])=>'<details><summary>Chương '+roman+' · '+esc(title)+'</summary><p>'+esc(desc)+'</p><p class="meta">Slide bài giảng · Session '+sessions+'</p></details>').join('')+'</div>';
 }
 
-function start(source,mode,count,ids) {
+function start(source,mode,{count,ids,shuffleOptions=false}={}) {
   const key=sessionKey(source,mode,!!ids);
   const existing=state.sessions[key];
   if(existing && (mode==='exam' || ids) && !confirm('Bạn muốn thay '+(ids?'lượt ôn câu sai':'đề thi')+' đang dở bằng lượt mới?')) return;
   const items = ids ? ids.map(id=>questions.get(id)) : catalog.get(source).questions;
   const session=mode==='practice' && !ids && existing ? existing : newSession(source,mode,items,count);
+  if(mode==='exam') session.shuffleOptions=shuffleOptions;
   rememberSession(key,session);
   location.hash='study/'+key;
 }
@@ -133,10 +136,11 @@ function finish(auto=false, key=currentKey()) {
   if(!auto || (route().split('/')[0]==='study' && currentKey()===key)) location.hash='result/'+result.id;
   else render();
 }
-function reviewOptionOrder(key, session, question) {
+function sessionOptionOrder(key, session, question) {
   const saved = session.optionOrders?.[question.id];
   if (saved) return saved;
-  if (!question.options || (!session.mistakeReview && !key.startsWith('review-'))) return;
+  const shuffle = session.shuffleOptions || session.mistakeReview || key.startsWith('review-');
+  if (!question.options || !shuffle) return;
   // Keep the letters already shown in a review saved before shuffling was added.
   if (Object.hasOwn(session.responses, question.id)) return;
   const order = [...question.options.keys()];
@@ -164,7 +168,7 @@ function questionPage() {
   const title=label(s.source);
   const set=catalog.get(s.source);
   const parent=set.chapter ? back('official/'+set.chapter,'Bộ đề Quizlet') : s.source===officialId ? back('official','Bộ đề Quizlet') : s.source===allGames ? back('games','Mini game') : back('set/'+s.source,'Mini game');
-  const order=reviewOptionOrder(key,s,q);
+  const order=sessionOptionOrder(key,s,q);
   const options=q.options ? '<div class="choices" role="group" aria-label="Các phương án">'+(order || [...q.options.keys()]).map((i,position)=>{
     const selected=Array.isArray(value) ? value.includes(i) : value===i;
     const correct=Array.isArray(q.answer) ? q.answer.includes(i) : q.answer===i;
@@ -239,7 +243,7 @@ main.addEventListener('click',e=>{
   if(b.dataset.mistakes) return startMistakeReview(b.dataset.mistakes);
   if(b.dataset.retry) {
     const s=state.history.find(h=>h.id===b.dataset.retry);
-    return start(s.source,'practice',null,s.ids.filter(id=>!isCorrect(questions.get(id),s.responses[id])));
+    return start(s.source,'practice',{ids:s.ids.filter(id=>!isCorrect(questions.get(id),s.responses[id]))});
   }
   const key=currentKey(), s=state.sessions[key];
   if(!s || route().split('/')[0]!=='study')return;
@@ -292,7 +296,9 @@ main.addEventListener('change',e=>{
 });
 main.addEventListener('submit',e=>{
   if(e.target.id!=='exam-form')return;
-  e.preventDefault();start(e.target.elements.source.value,'exam',Number(e.target.elements.count.value));
+  e.preventDefault();
+  const {source,count,shuffleOptions}=e.target.elements;
+  start(source.value,'exam',{count:Number(count.value),shuffleOptions:shuffleOptions.checked});
 });
 async function load(name) {
   const response=await fetch(name);

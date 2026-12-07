@@ -19,6 +19,8 @@ h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.15;text-wrap
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 .chapter-count,.part small{display:block;font:400 13px/1.5 var(--sans);color:var(--muted)}
 .part-navigation {display:inline-flex;align-items:center;gap:6px;max-width:100%}
+.exam-shuffle {display:inline-flex;align-items:center;gap:8px;margin-top:16px;cursor:pointer}
+.exam-shuffle input {width:18px;height:18px;margin:0;accent-color:var(--wine)}
 .part-navigation .part-arrow {width:44px;height:44px;padding:0;flex:none}
 .part-arrow:hover {background:#f8ebee}
 .part-navigation select {min-width:0;height:44px;padding:0 10px;border:1px solid var(--line);border-radius:7px;background:white;color:var(--ink);font-size:14px;font-weight:600;cursor:pointer}
