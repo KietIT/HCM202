@@ -18,8 +18,8 @@ function resume(keys) {
     return '<div class="resume"><span>'+esc(label(s.source))+' · '+modeLabel(s)+' · Câu '+(s.index+1)+'/'+s.ids.length+'</span><a class="text-link" href="#study/'+esc(k)+'">Tiếp tục</a></div>';
   }).join('');
 }
-const progressRatio = set => set.questions.filter(q=>state.seen.has(q.id)).length+'/'+set.questions.length;
-const progressText = set => progressRatio(set)+' câu đã ôn';
+const studiedCount = set => set.questions.filter(q=>state.seen.has(q.id)).length;
+const progressText = set => studiedCount(set)+'/'+set.questions.length+' câu đã ôn';
 
 function home() {
   return '<section class="hero"><div class="hero-copy"><div class="kicker">Sổ tay học phần HCM202</div><h1>Tư tưởng<br>Hồ Chí Minh</h1><p>Ôn theo chương, học từng mini game hoặc thử sức với một đề ngẫu nhiên có tính giờ.</p><div class="hero-actions"><a class="light-btn" href="#official">'+icon('book')+'Ôn theo chương</a><a class="ghost-btn" href="#exam">'+icon('play')+'Luyện đề</a></div></div><figure class="portrait"><img src="assets/tu-lieu.webp" alt="Chủ tịch Hồ Chí Minh đang đọc tài liệu"><figcaption>Ảnh tư liệu từ bài giảng HCM202</figcaption></figure></section>'+
@@ -55,12 +55,19 @@ function partNavigation(session) {
   const backButton = previous ? partArrow(previous,'back','Quay lại') : '';
   const forwardButton = next ? partArrow(next,'next','Sang') : '';
   const groups = chapterSets.map(chapter => {
-    const options = chapter.parts.map(part =>
-      '<option value="'+esc(part.id)+'"'+(part.id === session.source ? ' selected' : '')+'>'+esc(part.title)+' ('+progressRatio(part)+')</option>'
-    ).join('');
+    const options = chapter.parts.map(part => {
+      const studied = studiedCount(part);
+      const total = part.questions.length;
+      const [symbol, status] = studied === 0 ? ['○','Chưa ôn'] :
+        studied === total ? ['✓','Đã ôn hết'] : ['◐','Đang ôn dở'];
+      const title = esc(part.title);
+      const ratio = studied+'/'+total;
+      return '<option value="'+esc(part.id)+'" aria-label="'+title+', '+status+', '+ratio+' câu đã ôn"'+
+        (part.id === session.source ? ' selected' : '')+'>'+symbol+' '+title+' ('+ratio+')</option>';
+    }).join('');
     return '<optgroup label="Chương '+esc(chapter.chapter)+'">'+options+'</optgroup>';
   }).join('');
-  const picker = '<select name="practice-part" aria-label="Chọn nhanh chương và phần (số câu đã ôn trên tổng số câu)" title="Số câu đã ôn / tổng số câu của phần">'+groups+'</select>';
+  const picker = '<select name="practice-part" aria-label="Chọn nhanh chương và phần (số câu đã ôn trên tổng số câu)" title="○ Chưa ôn · ◐ Đang ôn dở · ✓ Đã ôn hết">'+groups+'</select>';
   return '<div class="part-navigation">'+backButton+picker+forwardButton+'</div>'+
     (next ? '' : '<a class="secondary button" href="#official">Chọn chương để ôn lại</a>');
 }
