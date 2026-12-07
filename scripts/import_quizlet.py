@@ -26,6 +26,12 @@ def clean_card(card):
     return card
 
 
+CORRECTED_ANSWERS = {
+    "quizlet-1878721670692864": "Tư bản/không đến nơi/4 lần rồi.",
+    "quizlet-1878732065320960": "Củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị.",
+}
+
+
 # Alternate options checked against the answer text on these five unformatted cards.
 # Match the wording so a later edit or reordering cannot silently select an old letter.
 REVIEWED_ALTERNATIVES = {
@@ -176,6 +182,10 @@ def main():
         if not previous or previous.get("chapter") not in range(1, 7):
             raise ValueError(f"Cần phân chương cho thẻ {card['id']} trước khi cập nhật bộ đề.")
         card["chapter"] = previous["chapter"]
+        correction = CORRECTED_ANSWERS.get(previous["id"])
+        if correction is not None:
+            card["id"] = previous["id"]
+            card["answer"] = card["options"].index(correction)
         if not html_source and previous.get("explanation") == card.get("explanation"):
             for field in ("explanationBold", "reviewedAlternative"):
                 if field in previous:
