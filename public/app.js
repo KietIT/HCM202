@@ -41,13 +41,15 @@ function practiceButton(set) {
   const s=state.sessions[sessionKey(set.id,'practice')];
   return '<button class="primary" data-practice="'+set.id+'">'+(s?'Tiếp tục · Câu '+(s.index+1):'Bắt đầu ôn tập')+'</button>';
 }
-function nextPartButton(session) {
+function partNavigation(session) {
   if (session.mode !== 'practice') return '';
   const index = orderedParts.indexOf(catalog.get(session.source));
   if (index < 0) return '';
+  const previous = orderedParts[index - 1];
   const next = orderedParts[index + 1];
-  if (!next) return '<a class="secondary button" href="#official">Chọn chương để ôn lại</a>';
-  return '<button class="secondary" data-practice="'+next.id+'">Sang '+esc(next.title)+'</button>';
+  const backButton = previous ? '<button class="secondary" data-practice="'+previous.id+'">Quay lại '+esc(previous.title)+'</button>' : '';
+  const forwardButton = next ? '<button class="secondary" data-practice="'+next.id+'">Sang '+esc(next.title)+'</button>' : '<a class="secondary button" href="#official">Chọn chương để ôn lại</a>';
+  return backButton + forwardButton;
 }
 function mistakeReview(set) {
   const count=set.questions.filter(q=>state.mistakes.has(q.id)).length;
@@ -131,7 +133,7 @@ function questionPage() {
   return '<div class="reading">'+(practice?parent:back('exam','Luyện đề'))+heading(title,modeLabel(s))+'<div class="panel"><div class="quiz-top"><span>Câu '+(s.index+1)+' / '+s.ids.length+'</span><span class="clock">'+(practice?'Ôn theo thứ tự':'')+'</span></div><progress aria-label="Vị trí hiện tại" value="'+(s.index+1)+'" max="'+s.ids.length+'"></progress><h2 class="prompt">'+esc(q.prompt)+'</h2>'+instruction+options+feedback+
     '<div class="quiz-nav"><button class="secondary" data-action="prev" '+(s.index===0?'disabled':'')+'>Câu trước</button><div class="actions">'+
     (s.index<s.ids.length-1 ? action('next','Câu tiếp',practice&&!checked?'secondary':'primary') : action('finish',practice?'Kết thúc':'Nộp bài'))+
-    '</div></div></div><div class="score-line note"><span>Đã trả lời '+countAnswered(s)+' / '+s.ids.length+' câu</span><div class="actions">'+nextPartButton(s)+(s.index<s.ids.length-1?action('finish',practice?'Kết thúc lượt ôn':'Nộp bài','secondary'):'')+'</div></div></div>';
+    '</div></div></div><div class="score-line note"><span>Đã trả lời '+countAnswered(s)+' / '+s.ids.length+' câu</span><div class="actions">'+partNavigation(s)+(s.index<s.ids.length-1?action('finish',practice?'Kết thúc lượt ôn':'Nộp bài','secondary'):'')+'</div></div></div>';
 }
 function answerText(q,value) {
   if (value===undefined) return 'Chưa trả lời';
@@ -154,7 +156,7 @@ function answerNotes(q, renderText=esc) {
 function resultPage(s) {
   const correct=score(s);
   return '<div class="reading">'+back('history','Lịch sử')+heading('Kết quả '+modeLabel(s).toLowerCase(),label(s.source))+
-    '<div class="panel"><div class="big-score">'+correct+' / '+s.ids.length+'</div><p>Số câu đúng · '+Math.round(100*correct/s.ids.length)+'%</p><p class="note">'+(s.expired?'Đã hết giờ. ':'')+'Đã trả lời '+countAnswered(s)+' câu.</p><div class="actions">'+nextPartButton(s)+(correct<s.ids.length?'<button class="primary" data-retry="'+s.id+'">Ôn lại '+(s.ids.length-correct)+' câu sai hoặc bỏ trống</button>':'')+'<a class="secondary button" href="#exam/'+s.source+'">Tạo đề khác</a></div></div>'+
+    '<div class="panel"><div class="big-score">'+correct+' / '+s.ids.length+'</div><p>Số câu đúng · '+Math.round(100*correct/s.ids.length)+'%</p><p class="note">'+(s.expired?'Đã hết giờ. ':'')+'Đã trả lời '+countAnswered(s)+' câu.</p><div class="actions">'+partNavigation(s)+(correct<s.ids.length?'<button class="primary" data-retry="'+s.id+'">Ôn lại '+(s.ids.length-correct)+' câu sai hoặc bỏ trống</button>':'')+'<a class="secondary button" href="#exam/'+s.source+'">Tạo đề khác</a></div></div>'+
     '<section class="section"><h2>Xem lại bài làm</h2><div class="panel">'+s.ids.map((id,i)=>{
       const q=questions.get(id),value=s.responses[id];
       return '<details><summary>Câu '+(i+1)+' · '+(value===undefined?'Bỏ trống':isCorrect(q,value)?'Đúng':'Sai')+'</summary><p class="prompt">'+esc(q.prompt)+'</p><p>Bạn chọn: '+esc(answerText(q,value))+'</p><p><strong>Đáp án: '+esc(answerText(q,q.answer))+'</strong></p>'+answerNotes(q)+'</details>';
