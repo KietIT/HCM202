@@ -49,7 +49,13 @@ function partNavigation(session) {
   const next = orderedParts[index + 1];
   const backButton = previous ? '<button class="secondary" data-practice="'+previous.id+'">Quay lại '+esc(previous.title)+'</button>' : '';
   const forwardButton = next ? '<button class="secondary" data-practice="'+next.id+'">Sang '+esc(next.title)+'</button>' : '<a class="secondary button" href="#official">Chọn chương để ôn lại</a>';
-  return backButton + forwardButton;
+  const groups = chapterSets.map(chapter => {
+    const options = chapter.parts.map(part =>
+      '<option value="'+esc(part.id)+'"'+(part.id === session.source ? ' selected' : '')+'>'+esc(part.title)+'</option>'
+    ).join('');
+    return '<optgroup label="Chương '+esc(chapter.chapter)+'">'+options+'</optgroup>';
+  }).join('');
+  return backButton + forwardButton + '<label class="field">Chọn nhanh chương và phần<select name="practice-part">'+groups+'</select></label>';
 }
 function mistakeReview(set) {
   const count=set.questions.filter(q=>state.mistakes.has(q.id)).length;
@@ -232,6 +238,7 @@ main.addEventListener('input',e=>{
   rememberSession(key,s);
 });
 main.addEventListener('change',e=>{
+  if(e.target.name==='practice-part') return start(e.target.value,'practice');
   if(e.target.matches('.response')) {
     const key=currentKey(),s=state.sessions[key],id=s.ids[s.index];
     if(s.mode==='practice' && Object.hasOwn(s.responses,id)) {
