@@ -1,5 +1,5 @@
 import { allGames, officialId, quizletUrl, newSession, isCorrect, readState, state, sessionKey, rememberSession, archiveSession, markStudied, recordMistake, collectMistakes, syncChange } from './engine.js';
-import { back, chapters, esc, heading, icon } from './ui.js';
+import { back, chapters, esc, heading, icon, renderPrompt } from './ui.js';
 import { createQuestionSearch } from './search.js';
 
 const main = document.querySelector('main');
@@ -179,7 +179,7 @@ function questionPage() {
   let feedback='';
   if (checked) feedback='<div class="feedback" role="status"><strong>'+(isCorrect(q,value)?'Chính xác':'Cần ôn lại')+'</strong><p>Đáp án: '+esc(answerText(q,q.answer,order))+'</p>'+answerNotes(q)+'</div>';
   const instruction=Array.isArray(q.answer)?'<p class="note">'+(practice?'Chọn '+q.answer.length+' phương án. Kết quả sẽ hiện khi bạn chọn đủ.':'Chọn tất cả phương án đúng.')+'</p>':'';
-  return '<div class="reading">'+(practice?parent:back('exam','Luyện đề'))+heading(title,modeLabel(s))+'<div class="panel"><div class="quiz-top"><span>Câu '+(s.index+1)+' / '+s.ids.length+'</span><span class="clock">'+(practice?'Ôn theo thứ tự':'')+'</span></div><progress aria-label="Vị trí hiện tại" value="'+(s.index+1)+'" max="'+s.ids.length+'"></progress><h2 class="prompt">'+esc(q.prompt)+'</h2>'+instruction+options+feedback+
+  return '<div class="reading">'+(practice?parent:back('exam','Luyện đề'))+heading(title,modeLabel(s))+'<div class="panel"><div class="quiz-top"><span>Câu '+(s.index+1)+' / '+s.ids.length+'</span><span class="clock">'+(practice?'Ôn theo thứ tự':'')+'</span></div><progress aria-label="Vị trí hiện tại" value="'+(s.index+1)+'" max="'+s.ids.length+'"></progress><h2 class="prompt">'+renderPrompt(q.prompt)+'</h2>'+instruction+options+feedback+
     '<div class="quiz-nav"><button class="secondary" data-action="prev" '+(s.index===0?'disabled':'')+'>Câu trước</button><div class="actions">'+
     (s.index<s.ids.length-1 ? action('next','Câu tiếp',practice&&!checked?'secondary':'primary') : action('finish',practice?'Kết thúc':'Nộp bài'))+
     '</div></div></div><div class="score-line note"><span>Đã trả lời '+countAnswered(s)+' / '+s.ids.length+' câu</span><div class="actions">'+partNavigation(s)+(s.index<s.ids.length-1?action('finish',practice?'Kết thúc lượt ôn':'Nộp bài','secondary'):'')+'</div></div></div>';
@@ -208,7 +208,7 @@ function resultPage(s) {
     '<div class="panel"><div class="big-score">'+correct+' / '+s.ids.length+'</div><p>Số câu đúng · '+Math.round(100*correct/s.ids.length)+'%</p><p class="note">'+(s.expired?'Đã hết giờ. ':'')+'Đã trả lời '+countAnswered(s)+' câu.</p><div class="actions">'+partNavigation(s)+(correct<s.ids.length?'<button class="primary" data-retry="'+s.id+'">Ôn lại '+(s.ids.length-correct)+' câu sai hoặc bỏ trống</button>':'')+'<a class="secondary button" href="#exam/'+s.source+'">Tạo đề khác</a></div></div>'+
     '<section class="section"><h2>Xem lại bài làm</h2><div class="panel">'+s.ids.map((id,i)=>{
       const q=questions.get(id),value=s.responses[id],order=s.optionOrders?.[id];
-      return '<details><summary>Câu '+(i+1)+' · '+(value===undefined?'Bỏ trống':isCorrect(q,value)?'Đúng':'Sai')+'</summary><p class="prompt">'+esc(q.prompt)+'</p><p>Bạn chọn: '+esc(answerText(q,value,order))+'</p><p><strong>Đáp án: '+esc(answerText(q,q.answer,order))+'</strong></p>'+answerNotes(q)+'</details>';
+      return '<details><summary>Câu '+(i+1)+' · '+(value===undefined?'Bỏ trống':isCorrect(q,value)?'Đúng':'Sai')+'</summary><p class="prompt">'+renderPrompt(q.prompt)+'</p><p>Bạn chọn: '+esc(answerText(q,value,order))+'</p><p><strong>Đáp án: '+esc(answerText(q,q.answer,order))+'</strong></p>'+answerNotes(q)+'</details>';
     }).join('')+'</div></section></div>';
 }
 function historyPage() {

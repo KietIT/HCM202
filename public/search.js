@@ -1,4 +1,4 @@
-import { back, esc, heading } from './ui.js';
+import { back, esc, heading, renderPrompt } from './ui.js';
 
 function fold(text) {
   return text.toLocaleLowerCase('vi').normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd');
@@ -70,7 +70,7 @@ export function createQuestionSearch(main, chapterSets, games, answerText, answe
   }
   function result({q,location}, renderText) {
     const options = q.options ? '<ol type="A">'+q.options.map(o=>'<li>'+renderText(o)+'</li>').join('')+'</ol>' : '';
-    return '<details class="search-hit" open><summary><small>'+renderText(location)+'</small>'+renderText(q.prompt)+'</summary>'+
+    return '<details class="search-hit" open><summary><small>'+renderText(location)+'</small>'+renderPrompt(q.prompt,renderText)+'</summary>'+
       options+'<p class="search-answer"><strong>Đáp án: '+renderText(answerText(q,q.answer))+'</strong></p>'+answerNotes(q,renderText)+'</details>';
   }
   function resultsMarkup() {

@@ -12,6 +12,7 @@ from unicodedata import normalize
 
 def clean_text(text):
     text = normalize("NFC", text)
+    text = re.sub(r"\(\s*073[- ]?356[- ]?8678\s*\)|(?<!\d)073[- ]?356[- ]?8678(?!\d)", "", text)
     name = r"\bnhung\s+h[oò][aà]ng\b"
     text = re.sub(r"\(\s*" + name + r"\s*\)|" + name, "", text, flags=re.I)
     return "\n".join(line.rstrip() for line in text.splitlines()).strip()
@@ -27,6 +28,7 @@ def clean_card(card):
 
 
 CORRECTED_ANSWERS = {
+    "quizlet-1826492241691125": "Phong trào yêu nước",
     "quizlet-1878721670692864": "Tư bản/không đến nơi/4 lần rồi.",
     "quizlet-1878732065320960": "Củng cố, kiện toàn, phát huy sức mạnh và hiệu quả hoạt động của toàn bộ hệ thống chính trị.",
 }

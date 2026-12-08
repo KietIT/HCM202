@@ -2,6 +2,16 @@ export const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
 })[char]);
 
+export function renderPrompt(text, renderText=esc) {
+  let html = '', cursor = 0;
+  for (const match of text.matchAll(/(?<![\p{L}\p{M}])không\s+đúng(?![\p{L}\p{M}])/giu)) {
+    html += renderText(text.slice(cursor, match.index))+
+      '<strong class="prompt-negation">'+renderText(match[0])+'</strong>';
+    cursor = match.index + match[0].length;
+  }
+  return html + renderText(text.slice(cursor));
+}
+
 const shapes = {
   book: '<path d="M3 5q5-1 9 2 4-3 9-2v14q-5-1-9 2-4-3-9-2zM12 7v14"/>',
   layers: '<path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/>',
